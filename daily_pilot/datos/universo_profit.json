@@ -2,7 +2,7 @@
   "generado": "2026-11-25",
   "criterio": "Solo pares con esperanza positiva validada (null sintetico + walk-forward)",
   "universo_original": 34,
-  "pares_con_profit_positivo": 14,
+  "pares_con_profit_positivo": 18,
   "estrategias": [
     {
       "clave": "pullback",
@@ -53,7 +53,11 @@
         "INJUSDT",
         "DOGEUSDT",
         "DOTUSDT",
-        "USDBRL"
+        "USDBRL",
+        "BOVA11",
+        "COPX",
+        "DIA",
+        "ECH"
       ],
       "cartera": {
         "n": 768,
@@ -161,11 +165,39 @@
         "bos"
       ],
       "estado": "VALIDADA"
+    },
+    {
+      "par": "BOVA11",
+      "estrategias": [
+        "bos"
+      ],
+      "estado": "VALIDADA"
+    },
+    {
+      "par": "COPX",
+      "estrategias": [
+        "bos"
+      ],
+      "estado": "VALIDADA"
+    },
+    {
+      "par": "DIA",
+      "estrategias": [
+        "bos"
+      ],
+      "estado": "VALIDADA"
+    },
+    {
+      "par": "ECH",
+      "estrategias": [
+        "bos"
+      ],
+      "estado": "VALIDADA"
     }
   ],
   "tablero": {
     "total_estrategias": 2,
-    "pares_unicos": 14,
+    "pares_unicos": 18,
     "nota": "Los 25 pares restantes no tienen estrategia validada: no mostrar en el tablero."
   }
 }

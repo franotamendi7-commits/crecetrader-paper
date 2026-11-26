@@ -83,7 +83,11 @@
         "INJUSDT",
         "DOGEUSDT",
         "DOTUSDT",
-        "USDBRL"
+        "USDBRL",
+        "BOVA11",
+        "COPX",
+        "DIA",
+        "ECH"
       ],
       "validacion": "20 seeds doble verificación, p=0.048, WF test positivo en 3 pares"
     }
@@ -257,6 +261,50 @@
       "dd_R": -19.0,
       "pf": 1.2,
       "nota": "Division Quantfury. BOS 4h+1h: 148 ops, +35.25R, doble verificacion p=0.048, null -4.05."
+    },
+    {
+      "par": "BOVA11",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.0,
+      "E_R": 0.128,
+      "acierto_pct": 44.7,
+      "dd_R": -7.0,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 47 ops, +6.0R, doble verificacion p=0.048."
+    },
+    {
+      "par": "COPX",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.1,
+      "E_R": 0.172,
+      "acierto_pct": 51.0,
+      "dd_R": -12.5,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 51 ops, +8.75R, doble verificacion p=0.048."
+    },
+    {
+      "par": "DIA",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.9,
+      "E_R": 0.121,
+      "acierto_pct": 45.7,
+      "dd_R": -4.5,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 70 ops, +8.5R, doble verificacion p=0.048."
+    },
+    {
+      "par": "ECH",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.0,
+      "E_R": 0.34,
+      "acierto_pct": 57.4,
+      "dd_R": -4.75,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 47 ops, +16.0R, doble verificacion p=0.048."
     }
   ],
   "tracker_paper": {

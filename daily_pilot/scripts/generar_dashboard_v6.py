@@ -27,7 +27,7 @@ sys.path.insert(0, str(PILOT / 'core'))
 sys.path.insert(0, str(PILOT / 'scripts'))
 
 PARES_QUANTFURY = [
-    'ARBUSDT', 'AVAXUSDT', 'BTCUSDT', 'DOGEUSDT', 'DOTUSDT', 'ETCUSDT', 'FILUSDT', 'HBARUSDT', 'INJUSDT', 'LINKUSDT', 'NEARUSDT', 'THETAUSDT', 'XRPUSDT', 'USDBRL',
+    'ARBUSDT', 'AVAXUSDT', 'BTCUSDT', 'DOGEUSDT', 'DOTUSDT', 'ETCUSDT', 'FILUSDT', 'HBARUSDT', 'INJUSDT', 'LINKUSDT', 'NEARUSDT', 'THETAUSDT', 'XRPUSDT', 'USDBRL', 'BOVA11', 'COPX', 'DIA', 'ECH',
 ]
 STATUS_ESPERADO = {'SUSDT': 'TRADING', 'TONUSDT': 'BREAK'}
 
@@ -399,12 +399,16 @@ def main() -> int:
     DIVISAS_NOMBRES = {'USDBRL', 'EURUSD', 'GBPUSD', 'AUDUSD', 'NZDUSD',
                        'USDCAD', 'USDCHF', 'USDCNY', 'USDHKD', 'USDJPY',
                        'USDMXN', 'USDNOK'}
-    crip = [x for x in mer if x['par'] not in DIVISAS_NOMBRES]
+    ETFS_NOMBRES = {'BOVA11', 'COPX', 'DIA', 'ECH'}
+    crip = [x for x in mer if x['par'] not in DIVISAS_NOMBRES | ETFS_NOMBRES]
     div = [x for x in mer if x['par'] in DIVISAS_NOMBRES]
+    etf = [x for x in mer if x['par'] in ETFS_NOMBRES]
     cards = (f'<div class="grupo"><div class="gtit">CRIPTOS · {len(crip)} pares</div>'
              f'<div class="grid">{"".join(mcard(x) for x in crip)}</div></div>'
              f'<div class="grupo"><div class="gtit">DIVISAS · {len(div)} {"par" if len(div)==1 else "pares"}</div>'
-             f'<div class="grid">{"".join(mcard(x) for x in div) or "<div class=nota>sin divisas activas</div>"}</div></div>')
+             f'<div class="grid">{"".join(mcard(x) for x in div) or "<div class=nota>sin divisas activas</div>"}</div></div>'
+             f'<div class="grupo"><div class="gtit">ETFS · {len(etf)}</div>'
+             f'<div class="grid">{"".join(mcard(x) for x in etf) or "<div class=nota>sin etfs activos</div>"}</div></div>')
     secciones_pdetalles = _pdetalles(mer, niveles, cargar(PILOT / 'datos' / 'cartera_mixta.json'))
 
     ev = ''.join(f'<span class="chip">{esc(e)}</span>' for e in lec['evidencia'])
