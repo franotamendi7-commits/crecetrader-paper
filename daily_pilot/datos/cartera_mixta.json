@@ -87,7 +87,11 @@
         "BOVA11",
         "COPX",
         "DIA",
-        "ECH"
+        "ECH",
+        "EWY",
+        "GDX",
+        "GLD",
+        "SLV"
       ],
       "validacion": "20 seeds doble verificación, p=0.048, WF test positivo en 3 pares"
     }
@@ -305,6 +309,50 @@
       "dd_R": -4.75,
       "pf": 1.2,
       "nota": "ETF. BOS 4h+1h: 47 ops, +16.0R, doble verificacion p=0.048."
+    },
+    {
+      "par": "EWY",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.1,
+      "E_R": 0.23,
+      "acierto_pct": 54.9,
+      "dd_R": -6.0,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 51 ops, +11.75R, doble verificacion p=0.048, null negativo."
+    },
+    {
+      "par": "GDX",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.3,
+      "E_R": 0.67,
+      "acierto_pct": 78.6,
+      "dd_R": -4.0,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 56 ops, +37.5R, doble verificacion p=0.048, null negativo."
+    },
+    {
+      "par": "GLD",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.6,
+      "E_R": 0.401,
+      "acierto_pct": 58.7,
+      "dd_R": -5.5,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 63 ops, +25.25R, doble verificacion p=0.048, null negativo."
+    },
+    {
+      "par": "SLV",
+      "estrategia": "bos",
+      "estado": "VALIDADA",
+      "por_mes": 2.2,
+      "E_R": 0.556,
+      "acierto_pct": 68.5,
+      "dd_R": -6.25,
+      "pf": 1.2,
+      "nota": "ETF. BOS 4h+1h: 54 ops, +30.0R, doble verificacion p=0.048, null negativo."
     }
   ],
   "tracker_paper": {

@@ -27,7 +27,7 @@ sys.path.insert(0, str(PILOT / 'core'))
 sys.path.insert(0, str(PILOT / 'scripts'))
 
 PARES_QUANTFURY = [
-    'ARBUSDT', 'AVAXUSDT', 'BTCUSDT', 'DOGEUSDT', 'DOTUSDT', 'ETCUSDT', 'FILUSDT', 'HBARUSDT', 'INJUSDT', 'LINKUSDT', 'NEARUSDT', 'THETAUSDT', 'XRPUSDT', 'USDBRL', 'BOVA11', 'COPX', 'DIA', 'ECH',
+    'ARBUSDT', 'AVAXUSDT', 'BTCUSDT', 'DOGEUSDT', 'DOTUSDT', 'ETCUSDT', 'FILUSDT', 'HBARUSDT', 'INJUSDT', 'LINKUSDT', 'NEARUSDT', 'THETAUSDT', 'XRPUSDT', 'USDBRL', 'BOVA11', 'COPX', 'DIA', 'ECH', 'EWY', 'GDX', 'GLD', 'SLV',
 ]
 STATUS_ESPERADO = {'SUSDT': 'TRADING', 'TONUSDT': 'BREAK'}
 
@@ -70,7 +70,7 @@ def mercado() -> list:
     OUT = PILOT / 'datos' / 'velas'
     DIV = {'USDBRL','EURUSD','GBPUSD','AUDUSD','NZDUSD','USDCAD','USDCHF',
            'USDCNY','USDHKD','USDJPY','USDMXN','USDNOK'}
-    ETF = {'BOVA11','COPX','DIA','ECH'}
+    ETF = {'BOVA11','COPX','DIA','ECH','EWY','GDX','GLD','SLV'}
     out = []
     for par in PARES_QUANTFURY:
         disp = par.replace('USDT', '')
@@ -435,7 +435,7 @@ def main() -> int:
     DIVISAS_NOMBRES = {'USDBRL', 'EURUSD', 'GBPUSD', 'AUDUSD', 'NZDUSD',
                        'USDCAD', 'USDCHF', 'USDCNY', 'USDHKD', 'USDJPY',
                        'USDMXN', 'USDNOK'}
-    ETFS_NOMBRES = {'BOVA11', 'COPX', 'DIA', 'ECH'}
+    ETFS_NOMBRES = {'BOVA11', 'COPX', 'DIA', 'ECH', 'EWY', 'GDX', 'GLD', 'SLV'}
     crip = [x for x in mer if x['par'] not in DIVISAS_NOMBRES | ETFS_NOMBRES]
     div = [x for x in mer if x['par'] in DIVISAS_NOMBRES]
     etf = [x for x in mer if x['par'] in ETFS_NOMBRES]
