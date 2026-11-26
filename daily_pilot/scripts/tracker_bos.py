@@ -13,7 +13,7 @@ import test_bos as T  # noqa: E402
 
 D = B / 'daily_pilot' / 'datos'
 J = D / 'tracker_bos.json'
-PARES = ['INJUSDT', 'DOGEUSDT', 'DOTUSDT', 'USDBRL']
+PARES = ['INJUSDT','DOGEUSDT','DOTUSDT','USDBRL','BOVA11','COPX','DIA','ECH']
 
 
 def iso():
