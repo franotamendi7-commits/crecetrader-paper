@@ -19012,13 +19012,13 @@
     }
   ],
   "desde_ts": 1795435200000,
-  "generado": "2026-11-28T20:56:04Z",
+  "generado": "2026-11-28T21:21:28Z",
   "resumen": {
-    "n": 1268,
+    "n": 1267,
     "win": 52.6,
-    "total_R": 198.0,
+    "total_R": 196.0,
     "dd_R": -27.5,
-    "forward_n": 2
+    "forward_n": 1
   },
   "config": {
     "estrategia": "BOS 4h+1h long",
