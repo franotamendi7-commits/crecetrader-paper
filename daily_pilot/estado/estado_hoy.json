@@ -2,10 +2,10 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "ANALISIS PENDIENTE",
-  "ultima_revision": "2026-11-28T20:30:47Z",
+  "estado": "VIDEO NUEVO ANALIZADO",
+  "ultima_revision": "2026-11-28T23:57:47Z",
   "deteccion_at": "2026-11-28T16:30:43Z",
-  "analisis_at": null,
+  "analisis_at": "2026-11-28T23:54:43Z",
   "video": {
     "video_id": "DTdABF5Fggw",
     "titulo": "Bitcoin cierra su primera semana verde tras 7 caídas: ¿suelo o trampa?",
@@ -14,7 +14,7 @@
     "fuente": "RSS CreceTrader"
   },
   "situacion": {
-    "frase": "Último análisis real: cwLaYdJqpfU · 873 cues · instrumentos ['BTC', 'NQ', 'XAUUSD', 'ETH']",
+    "frase": "Último análisis real: DTdABF5Fggw · 1375 cues · instrumentos ['BTC', 'NQ', 'XAUUSD', 'ETH']",
     "instrumento": [
       "BTC",
       "NQ",
@@ -23,41 +23,41 @@
     ],
     "temporalidad": "NO DISPONIBLE",
     "evidencia": {
-      "video_id": "cwLaYdJqpfU",
-      "analizado_at": "2026-11-26T11:20:03Z",
-      "sha256_transcript": "f00f1ef615b96cc46304672d389acdafbd6982c495d4f0ce3204911ce893b667"
+      "video_id": "DTdABF5Fggw",
+      "analizado_at": "2026-11-28T23:54:43Z",
+      "sha256_transcript": "8c73340a84e284e70f1f07570febc3e51985f4514a54c78f3edff65f0c67105d"
     },
     "limitaciones": [
       "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
       "Los numeros provienen de la transcripcion; no contrastados con feed.",
       "No se infirieron niveles: solo se transcribio lo dicho."
     ],
-    "fuente": "analisis/cwLaYdJqpfU_analisis.json"
+    "fuente": "analisis/DTdABF5Fggw_analisis.json"
   },
   "escenarios": {
-    "video_id": "cwLaYdJqpfU",
+    "video_id": "DTdABF5Fggw",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "macro": {
-    "video_id": "cwLaYdJqpfU",
+    "video_id": "DTdABF5Fggw",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "ultimo_analizado": {
-    "video_id": "cwLaYdJqpfU",
-    "analizado_at": "2026-11-26T11:20:03Z",
-    "n_cues": 873,
-    "sha256_transcript": "f00f1ef615b96cc46304672d389acdafbd6982c495d4f0ce3204911ce893b667",
-    "archivo": "daily_pilot/analisis/cwLaYdJqpfU_analisis.json"
+    "video_id": "DTdABF5Fggw",
+    "analizado_at": "2026-11-28T23:54:43Z",
+    "n_cues": 1375,
+    "sha256_transcript": "8c73340a84e284e70f1f07570febc3e51985f4514a54c78f3edff65f0c67105d",
+    "archivo": "daily_pilot/analisis/DTdABF5Fggw_analisis.json"
   },
   "errores": [],
   "ultimo_analisis_completo": {
-    "video_id": "cwLaYdJqpfU",
-    "analizado_at": "2026-11-26T11:20:03Z",
-    "n_cues": 873,
-    "sha256_transcript": "f00f1ef615b96cc46304672d389acdafbd6982c495d4f0ce3204911ce893b667",
-    "archivo": "daily_pilot/analisis/cwLaYdJqpfU_analisis.json"
+    "video_id": "DTdABF5Fggw",
+    "analizado_at": "2026-11-28T23:54:43Z",
+    "n_cues": 1375,
+    "sha256_transcript": "8c73340a84e284e70f1f07570febc3e51985f4514a54c78f3edff65f0c67105d",
+    "archivo": "daily_pilot/analisis/DTdABF5Fggw_analisis.json"
   },
   "escenarios_estado": null
 }
