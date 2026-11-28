@@ -8,3 +8,5 @@
 ::ffff:127.0.0.1 - - [28/Nov/2026 11:41:02] "GET /index.html HTTP/1.1" 200 -
 ::ffff:127.0.0.1 - - [28/Nov/2026 11:41:02] code 404, message File not found
 ::ffff:127.0.0.1 - - [28/Nov/2026 11:41:02] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [28/Nov/2026 11:46:04] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [28/Nov/2026 11:46:35] "GET /index.html HTTP/1.1" 200 -
