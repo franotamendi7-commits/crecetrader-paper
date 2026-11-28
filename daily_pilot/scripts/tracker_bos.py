@@ -24,16 +24,30 @@ def fecha(ts):
     return datetime.datetime.utcfromtimestamp(ts / 1000).strftime('%Y-%m-%d %H:%M')
 
 
+def _ms_ahora() -> int:
+    return int(datetime.datetime.now(datetime.timezone.utc).timestamp() * 1000)
+
+
+def _v_sin_abierta(v: list, tf_ms: int) -> list:
+    """Descarta la ultima vela si todavia esta abierta (cierre no alcanzado)."""
+    if v and v[-1]['ts'] + tf_ms > _ms_ahora():
+        v = v[:-1]
+    return v
+
+
 def actualizar(verbose=False):
     j = json.loads(J.read_text()) if J.exists() else {
         'version': 1, 'paper_only': True, 'creado': iso(), 'operaciones': []}
     ops = j['operaciones']
     idx = {(o['par'], o['senal_ts']): o for o in ops}
     nuevas = 0
+    ahora_ms = _ms_ahora()
     for par in PARES:
         v4, v1 = T.cargar(par, '4h'), T.cargar(par, '1h')
         if not v4 or not v1:
             continue
+        v4 = _v_sin_abierta(v4, 4 * 3600 * 1000)
+        v1 = _v_sin_abierta(v1, 3600 * 1000)
         for s in T.detectar(v4, v1, 'long'):
             ts = int(v4[s['i4']]['ts'])
             key = (par, ts)
@@ -41,13 +55,16 @@ def actualizar(verbose=False):
                 rec = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
                        'senal_fecha': fecha(ts),
                        'origen': 'replay' if not j.get('desde_ts') or ts <= j['desde_ts'] else 'forward'}
+                rr = T.simular(v4, [s])[0]
+                rec.update({
+                    'estrategia': 'bos_long', 'entrada': round(s['entry'], 4),
+                    'stop': round(s['stop'], 4), 'target': round(s['target'], 4),
+                    'resultado_R': round(rr, 3), 'estado': 'CERRADA_BOS',
+                    'cierre_fecha': fecha(ts), 'emitida': iso(),
+                    'congelada': True, 'actualizado': iso()})
                 ops.append(rec); idx[key] = rec; nuevas += 1
-            rr = T.simular(v4, [s])[0]
-            idx[key].update({
-                'estrategia': 'bos_long', 'entrada': round(s['entry'], 4),
-                'stop': round(s['stop'], 4), 'target': round(s['target'], 4),
-                'resultado_R': round(rr, 3), 'estado': 'CERRADA_BOS',
-                'cierre_fecha': fecha(ts), 'actualizado': iso()})
+            # Las señales CONGELADAS nunca se reescriben: el snapshot de velas
+            # puede cambiar con la descarga incremental y falsear la entrada.
     if not j.get('desde_ts'):
         j['desde_ts'] = max([o['senal_ts'] for o in ops], default=0)
     ops.sort(key=lambda o: (o['senal_ts'], o['par']))
