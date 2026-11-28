@@ -1159,6 +1159,15 @@
       "detectado": "2026-11-27T14:02:52Z",
       "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/xN563fOmWZE/xN563fOmWZE_transcript.json",
       "estado": "transcrito"
+    },
+    "DTdABF5Fggw": {
+      "video_id": "DTdABF5Fggw",
+      "titulo": "",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=DTdABF5Fggw",
+      "detectado": "2026-11-28T16:30:43Z",
+      "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/DTdABF5Fggw/DTdABF5Fggw_transcript.json",
+      "estado": "transcrito"
     }
   }
 }
