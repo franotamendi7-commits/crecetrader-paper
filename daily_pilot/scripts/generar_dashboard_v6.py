@@ -128,6 +128,11 @@ def lectura_agente(info: dict, niveles: list) -> dict:
 
 
 # ------------------------------------------------------------------ HTML
+def _e(x) -> str:
+    """Alias de esc usado por el panel de señales unificado."""
+    return esc(x)
+
+
 from panel_operativo import CSS as CSS_OPERATIVO, html as html_operativo
 from panel_pro import CSS as CSS_PRO, html as html_pro
 from tracker_paper import actualizar as actualizar_tracker
