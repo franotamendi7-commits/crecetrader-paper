@@ -54,7 +54,10 @@ def actualizar(verbose=False):
             continue
         v1 = json.loads(a.read_text())['velas']
         v4 = json.loads(b.read_text())['velas']
-        if v1[-1]['ts'] + 3600 * 1000 > int(datetime.datetime.utcnow().timestamp() * 1000):
+        ahora_ms = int(datetime.datetime.now(datetime.timezone.utc).timestamp() * 1000)
+        if v4 and v4[-1]['ts'] + 4 * 3600 * 1000 > ahora_ms:
+            v4 = v4[:-1]
+        if v1[-1]['ts'] + 3600 * 1000 > ahora_ms:
             v1 = v1[:-1]
         for o in S.detectar_validados(v1, v4):
             ts = o['ts']
