@@ -19006,17 +19006,19 @@
       "resultado_R": 0.0,
       "estado": "CERRADA_BOS",
       "cierre_fecha": "2026-11-27 04:00",
-      "actualizado": "2026-11-28T20:03:04Z"
+      "actualizado": "2026-11-28T20:03:04Z",
+      "valida": false,
+      "motivo": "entrada no coincide con vela cerrada (hallazgo 28/11)"
     }
   ],
   "desde_ts": 1795435200000,
-  "generado": "2026-11-28T20:03:05Z",
+  "generado": "2026-11-28T20:56:04Z",
   "resumen": {
-    "n": 1267,
+    "n": 1268,
     "win": 52.6,
-    "total_R": 196.0,
+    "total_R": 198.0,
     "dd_R": -27.5,
-    "forward_n": 1
+    "forward_n": 2
   },
   "config": {
     "estrategia": "BOS 4h+1h long",

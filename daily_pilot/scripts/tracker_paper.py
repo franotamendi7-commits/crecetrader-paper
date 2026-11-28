@@ -226,21 +226,25 @@ def actualizar(verbose: bool = False) -> dict:
 
             tipo = 'reversion' if par in EV.REVERSION else 'pullback'
             risk = s['entry'] - s['stop']
-            sz = EV.size_position(s['entry'], s['stop']) or {}
-            o.update({
-                'estrategia': tipo,
-                'entrada': round(s['entry'], 8),
-                'stop_inicial': round(s['stop'], 8),
-                'target': round(s['target'], 8),
-                'riesgo_unidad': round(risk, 8),
-                'R_objetivo': round((s['target'] - s['entry']) / risk, 3)
-                if risk > 0 else None,
-                'be_trigger': round(s['entry'] + s['be_at'] * risk, 8)
-                if s.get('be_at') and risk > 0 else None,
-                'unidades': sz.get('unidades'),
-                'notional_usd': sz.get('notional'),
-                'margen_20x_usd': sz.get('margen_20x'),
-            })
+            # PLAN CONGELADO: entrada/stop/target/sizing se escriben UNA SOLA VEZ.
+            # Solo el resultado (_replay) se actualiza con velas nuevas.
+            if not o.get('congelado'):
+                sz = EV.size_position(s['entry'], s['stop']) or {}
+                o.update({
+                    'estrategia': tipo,
+                    'entrada': round(s['entry'], 8),
+                    'stop_inicial': round(s['stop'], 8),
+                    'target': round(s['target'], 8),
+                    'riesgo_unidad': round(risk, 8),
+                    'R_objetivo': round((s['target'] - s['entry']) / risk, 3)
+                    if risk > 0 else None,
+                    'be_trigger': round(s['entry'] + s['be_at'] * risk, 8)
+                    if s.get('be_at') and risk > 0 else None,
+                    'unidades': sz.get('unidades'),
+                    'notional_usd': sz.get('notional'),
+                    'margen_20x_usd': sz.get('margen_20x'),
+                    'congelado': True,
+                })
             o.update(_replay(v, s))
             o['actualizado'] = ahora
             actualizadas += 1
