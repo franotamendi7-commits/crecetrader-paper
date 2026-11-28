@@ -66,20 +66,21 @@ def actualizar(verbose=False):
                 rec = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
                        'senal_fecha': fecha(ts),
                        'origen': 'replay' if not j.get('desde_ts') or ts <= j['desde_ts'] else 'forward'}
+                rec.update({'estrategia': 'scalein_fibo', 'legs': o['legs'],
+                            'entrada': round(o.get('entry', o['stop']), 2),
+                            'stop': round(o['stop'], 2), 'target': round(o['target'], 2),
+                            'R': round(o.get('R', 0), 4),
+                            'estado': 'CERRADA_SCALEIN',
+                            'cierre_fecha': fecha(ts), 'emitida': ahora,
+                            'congelada': True,
+                            'resultado_usd': round(o['pnl'], 2),
+                            'capital': S.CAPITAL, 'riesgo_pct': 2.0,
+                            'riesgo_usd': round(S.CAPITAL * 0.02, 2),
+                            'actualizado': ahora})
                 ops.append(rec)
                 idx[key] = rec
                 nuevas += 1
-            rec = idx[key]
-            rec.update({'estrategia': 'scalein_fibo', 'legs': o['legs'],
-                        'entrada': round(o.get('entry', o['stop']), 2),
-                        'stop': round(o['stop'], 2), 'target': round(o['target'], 2),
-                        'R': round(o.get('R', 0), 4),
-                        'estado': 'CERRADA_SCALEIN',
-                        'cierre_fecha': fecha(ts),
-                        'resultado_usd': round(o['pnl'], 2),
-                        'capital': S.CAPITAL, 'riesgo_pct': 2.0,
-                        'riesgo_usd': round(S.CAPITAL * 0.02, 2),
-                        'actualizado': ahora})
+            # señal congelada: NO reescribir (evita falsear entrada con velas ya cambiadas)
 
     if not j.get('desde_ts'):
         j['desde_ts'] = max([o['senal_ts'] for o in ops], default=0)

@@ -301,7 +301,8 @@
       "barras": 7,
       "cierre_ts": 1785470400000,
       "cierre_fecha": "2026-07-31 04:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1785398400000",
@@ -331,7 +332,8 @@
       "barras": 7,
       "cierre_ts": 1785499200000,
       "cierre_fecha": "2026-07-31 12:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1785902400000",
@@ -420,8 +422,9 @@
       "barras": 84,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786003200000",
@@ -450,8 +453,9 @@
       "barras": 8,
       "cierre_ts": 1786118400000,
       "cierre_fecha": "2026-08-07 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786017600000",
@@ -480,8 +484,9 @@
       "barras": 7,
       "cierre_ts": 1786118400000,
       "cierre_fecha": "2026-08-07 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786032000000",
@@ -510,8 +515,9 @@
       "barras": 4,
       "cierre_ts": 1786089600000,
       "cierre_fecha": "2026-08-07 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786089600000",
@@ -540,8 +546,9 @@
       "barras": 15,
       "cierre_ts": 1786305600000,
       "cierre_fecha": "2026-08-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786118400000",
@@ -570,8 +577,9 @@
       "barras": 18,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786147200000",
@@ -600,8 +608,9 @@
       "barras": 16,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786176000000",
@@ -630,8 +639,9 @@
       "barras": 14,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786190400000",
@@ -660,8 +670,9 @@
       "barras": 13,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786204800000",
@@ -690,8 +701,9 @@
       "barras": 12,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786219200000",
@@ -720,8 +732,9 @@
       "barras": 11,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786262400000",
@@ -750,8 +763,9 @@
       "barras": 1,
       "cierre_ts": 1786276800000,
       "cierre_fecha": "2026-08-09 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786276800000",
@@ -780,8 +794,9 @@
       "barras": 2,
       "cierre_ts": 1786305600000,
       "cierre_fecha": "2026-08-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786291200000",
@@ -810,8 +825,9 @@
       "barras": 1,
       "cierre_ts": 1786305600000,
       "cierre_fecha": "2026-08-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786320000000",
@@ -840,8 +856,9 @@
       "barras": 1,
       "cierre_ts": 1786334400000,
       "cierre_fecha": "2026-08-10 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786334400000",
@@ -870,8 +887,9 @@
       "barras": 2,
       "cierre_ts": 1786363200000,
       "cierre_fecha": "2026-08-10 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1786348800000",
@@ -900,8 +918,9 @@
       "barras": 1,
       "cierre_ts": 1786363200000,
       "cierre_fecha": "2026-08-10 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786392000000",
@@ -930,8 +949,9 @@
       "barras": 4,
       "cierre_ts": 1786449600000,
       "cierre_fecha": "2026-08-11 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786406400000",
@@ -960,8 +980,9 @@
       "barras": 3,
       "cierre_ts": 1786449600000,
       "cierre_fecha": "2026-08-11 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786852800000",
@@ -990,8 +1011,9 @@
       "barras": 25,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786867200000",
@@ -1020,8 +1042,9 @@
       "barras": 24,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786881600000",
@@ -1050,8 +1073,9 @@
       "barras": 23,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786924800000",
@@ -1080,8 +1104,9 @@
       "barras": 6,
       "cierre_ts": 1787011200000,
       "cierre_fecha": "2026-08-18 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1786939200000",
@@ -1110,8 +1135,9 @@
       "barras": 5,
       "cierre_ts": 1787011200000,
       "cierre_fecha": "2026-08-18 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787040000000",
@@ -1140,8 +1166,9 @@
       "barras": 2,
       "cierre_ts": 1787068800000,
       "cierre_fecha": "2026-08-18 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787054400000",
@@ -1170,8 +1197,9 @@
       "barras": 6,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787097600000",
@@ -1200,8 +1228,9 @@
       "barras": 3,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787112000000",
@@ -1230,8 +1259,9 @@
       "barras": 2,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787126400000",
@@ -1260,8 +1290,9 @@
       "barras": 1,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787126400000",
@@ -1290,8 +1321,9 @@
       "barras": 1,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787140800000",
@@ -1320,8 +1352,9 @@
       "barras": 5,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787371200000",
@@ -1350,8 +1383,9 @@
       "barras": 119,
       "cierre_ts": 1789084800000,
       "cierre_fecha": "2026-09-11 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787385600000",
@@ -1380,8 +1414,9 @@
       "barras": 10,
       "cierre_ts": 1787529600000,
       "cierre_fecha": "2026-08-24 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787414400000",
@@ -1410,8 +1445,9 @@
       "barras": 19,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787428800000",
@@ -1440,8 +1476,9 @@
       "barras": 7,
       "cierre_ts": 1787529600000,
       "cierre_fecha": "2026-08-24 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787443200000",
@@ -1470,8 +1507,9 @@
       "barras": 119,
       "cierre_ts": 1789156800000,
       "cierre_fecha": "2026-09-11 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787443200000",
@@ -1500,8 +1538,9 @@
       "barras": 2,
       "cierre_ts": 1787472000000,
       "cierre_fecha": "2026-08-23 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787443200000",
@@ -1530,8 +1569,9 @@
       "barras": 119,
       "cierre_ts": 1789156800000,
       "cierre_fecha": "2026-09-11 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787457600000",
@@ -1560,8 +1600,9 @@
       "barras": 119,
       "cierre_ts": 1789171200000,
       "cierre_fecha": "2026-09-12 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787457600000",
@@ -1590,8 +1631,9 @@
       "barras": 119,
       "cierre_ts": 1789171200000,
       "cierre_fecha": "2026-09-12 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787472000000",
@@ -1620,8 +1662,9 @@
       "barras": 28,
       "cierre_ts": 1787875200000,
       "cierre_fecha": "2026-08-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787472000000",
@@ -1650,8 +1693,9 @@
       "barras": 15,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787472000000",
@@ -1680,8 +1724,9 @@
       "barras": 10,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787486400000",
@@ -1710,8 +1755,9 @@
       "barras": 14,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787529600000",
@@ -1740,8 +1786,9 @@
       "barras": 2,
       "cierre_ts": 1787558400000,
       "cierre_fecha": "2026-08-24 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787529600000",
@@ -1770,8 +1817,9 @@
       "barras": 6,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787544000000",
@@ -1800,8 +1848,9 @@
       "barras": 23,
       "cierre_ts": 1787875200000,
       "cierre_fecha": "2026-08-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787558400000",
@@ -1830,8 +1879,9 @@
       "barras": 22,
       "cierre_ts": 1787875200000,
       "cierre_fecha": "2026-08-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787558400000",
@@ -1860,8 +1910,9 @@
       "barras": 4,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787558400000",
@@ -1890,8 +1941,9 @@
       "barras": 4,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787558400000",
@@ -1920,8 +1972,9 @@
       "barras": 5,
       "cierre_ts": 1787630400000,
       "cierre_fecha": "2026-08-25 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787572800000",
@@ -1950,8 +2003,9 @@
       "barras": 3,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787587200000",
@@ -1980,8 +2034,9 @@
       "barras": 2,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787601600000",
@@ -2010,8 +2065,9 @@
       "barras": 1,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787616000000",
@@ -2040,8 +2096,9 @@
       "barras": 5,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787616000000",
@@ -2070,8 +2127,9 @@
       "barras": 21,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1787616000000",
@@ -2100,8 +2158,9 @@
       "barras": 3,
       "cierre_ts": 1787659200000,
       "cierre_fecha": "2026-08-25 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787630400000",
@@ -2130,8 +2189,9 @@
       "barras": 4,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787630400000",
@@ -2160,8 +2220,9 @@
       "barras": 20,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787644800000",
@@ -2190,8 +2251,9 @@
       "barras": 3,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787644800000",
@@ -2220,8 +2282,9 @@
       "barras": 19,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787659200000",
@@ -2250,8 +2313,9 @@
       "barras": 119,
       "cierre_ts": 1789372800000,
       "cierre_fecha": "2026-09-14 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787659200000",
@@ -2280,8 +2344,9 @@
       "barras": 2,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787659200000",
@@ -2310,8 +2375,9 @@
       "barras": 18,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787673600000",
@@ -2340,8 +2406,9 @@
       "barras": 119,
       "cierre_ts": 1789387200000,
       "cierre_fecha": "2026-09-14 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787702400000",
@@ -2370,8 +2437,9 @@
       "barras": 119,
       "cierre_ts": 1789416000000,
       "cierre_fecha": "2026-09-14 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787716800000",
@@ -2400,8 +2468,9 @@
       "barras": 119,
       "cierre_ts": 1789430400000,
       "cierre_fecha": "2026-09-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787774400000",
@@ -2430,8 +2499,9 @@
       "barras": 4,
       "cierre_ts": 1787832000000,
       "cierre_fecha": "2026-08-27 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787788800000",
@@ -2460,8 +2530,9 @@
       "barras": 9,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787803200000",
@@ -2490,8 +2561,9 @@
       "barras": 2,
       "cierre_ts": 1787832000000,
       "cierre_fecha": "2026-08-27 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787817600000",
@@ -2520,8 +2592,9 @@
       "barras": 6,
       "cierre_ts": 1787904000000,
       "cierre_fecha": "2026-08-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787817600000",
@@ -2550,8 +2623,9 @@
       "barras": 7,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787832000000",
@@ -2580,8 +2654,9 @@
       "barras": 7,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1787832000000",
@@ -2610,8 +2685,9 @@
       "barras": 7,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787832000000",
@@ -2640,8 +2716,9 @@
       "barras": 6,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787846400000",
@@ -2670,8 +2747,9 @@
       "barras": 5,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1787860800000",
@@ -2700,8 +2778,9 @@
       "barras": 4,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787889600000",
@@ -2730,8 +2809,9 @@
       "barras": 3,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1787904000000",
@@ -2760,8 +2840,9 @@
       "barras": 2,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788177600000",
@@ -2790,8 +2871,9 @@
       "barras": 7,
       "cierre_ts": 1788278400000,
       "cierre_fecha": "2026-09-01 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788192000000",
@@ -2820,8 +2902,9 @@
       "barras": 6,
       "cierre_ts": 1788278400000,
       "cierre_fecha": "2026-09-01 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788393600000",
@@ -2850,8 +2933,9 @@
       "barras": 3,
       "cierre_ts": 1788436800000,
       "cierre_fecha": "2026-09-03 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788393600000",
@@ -2880,8 +2964,9 @@
       "barras": 2,
       "cierre_ts": 1788422400000,
       "cierre_fecha": "2026-09-03 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788408000000",
@@ -2910,8 +2995,9 @@
       "barras": 2,
       "cierre_ts": 1788436800000,
       "cierre_fecha": "2026-09-03 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788422400000",
@@ -2940,8 +3026,9 @@
       "barras": 1,
       "cierre_ts": 1788436800000,
       "cierre_fecha": "2026-09-03 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788523200000",
@@ -2970,8 +3057,9 @@
       "barras": 30,
       "cierre_ts": 1788955200000,
       "cierre_fecha": "2026-09-09 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788537600000",
@@ -3000,8 +3088,9 @@
       "barras": 21,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788537600000",
@@ -3030,8 +3119,9 @@
       "barras": 1,
       "cierre_ts": 1788552000000,
       "cierre_fecha": "2026-09-04 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788552000000",
@@ -3060,8 +3150,9 @@
       "barras": 27,
       "cierre_ts": 1788940800000,
       "cierre_fecha": "2026-09-09 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1788566400000",
@@ -3090,8 +3181,9 @@
       "barras": 12,
       "cierre_ts": 1788739200000,
       "cierre_fecha": "2026-09-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788566400000",
@@ -3120,8 +3212,9 @@
       "barras": 9,
       "cierre_ts": 1788696000000,
       "cierre_fecha": "2026-09-06 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788580800000",
@@ -3150,8 +3243,9 @@
       "barras": 18,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1788580800000",
@@ -3180,8 +3274,9 @@
       "barras": 11,
       "cierre_ts": 1788739200000,
       "cierre_fecha": "2026-09-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788580800000",
@@ -3210,8 +3305,9 @@
       "barras": 8,
       "cierre_ts": 1788696000000,
       "cierre_fecha": "2026-09-06 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788609600000",
@@ -3240,8 +3336,9 @@
       "barras": 16,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788609600000",
@@ -3270,8 +3367,9 @@
       "barras": 6,
       "cierre_ts": 1788696000000,
       "cierre_fecha": "2026-09-06 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788624000000",
@@ -3300,8 +3398,9 @@
       "barras": 15,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788638400000",
@@ -3330,8 +3429,9 @@
       "barras": 14,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788652800000",
@@ -3360,8 +3460,9 @@
       "barras": 13,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788667200000",
@@ -3390,8 +3491,9 @@
       "barras": 12,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788681600000",
@@ -3420,8 +3522,9 @@
       "barras": 11,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1788696000000",
@@ -3450,8 +3553,9 @@
       "barras": 3,
       "cierre_ts": 1788739200000,
       "cierre_fecha": "2026-09-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788696000000",
@@ -3480,8 +3584,9 @@
       "barras": 20,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788710400000",
@@ -3510,8 +3615,9 @@
       "barras": 9,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1788710400000",
@@ -3540,8 +3646,9 @@
       "barras": 1,
       "cierre_ts": 1788724800000,
       "cierre_fecha": "2026-09-06 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788710400000",
@@ -3570,8 +3677,9 @@
       "barras": 19,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1788724800000",
@@ -3600,8 +3708,9 @@
       "barras": 8,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788724800000",
@@ -3630,8 +3739,9 @@
       "barras": 18,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788739200000",
@@ -3661,7 +3771,8 @@
       "barras": 1,
       "cierre_ts": 1788753600000,
       "cierre_fecha": "2026-09-07 04:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788739200000",
@@ -3690,8 +3801,9 @@
       "barras": 17,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788753600000",
@@ -3721,7 +3833,8 @@
       "barras": 1,
       "cierre_ts": 1788768000000,
       "cierre_fecha": "2026-09-07 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1788753600000",
@@ -3750,8 +3863,9 @@
       "barras": 1,
       "cierre_ts": 1788768000000,
       "cierre_fecha": "2026-09-07 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788753600000",
@@ -3780,8 +3894,9 @@
       "barras": 16,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788753600000",
@@ -3810,8 +3925,9 @@
       "barras": 1,
       "cierre_ts": 1788768000000,
       "cierre_fecha": "2026-09-07 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788768000000",
@@ -3841,7 +3957,8 @@
       "barras": 5,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788768000000",
@@ -3870,8 +3987,9 @@
       "barras": 1,
       "cierre_ts": 1788782400000,
       "cierre_fecha": "2026-09-07 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788782400000",
@@ -3901,7 +4019,8 @@
       "barras": 4,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788782400000",
@@ -3930,8 +4049,9 @@
       "barras": 4,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788796800000",
@@ -3961,7 +4081,8 @@
       "barras": 4,
       "cierre_ts": 1788854400000,
       "cierre_fecha": "2026-09-08 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788796800000",
@@ -3990,8 +4111,9 @@
       "barras": 4,
       "cierre_ts": 1788854400000,
       "cierre_fecha": "2026-09-08 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788811200000",
@@ -4020,8 +4142,9 @@
       "barras": 16,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788825600000",
@@ -4050,8 +4173,9 @@
       "barras": 15,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1788868800000",
@@ -4080,8 +4204,9 @@
       "barras": 1,
       "cierre_ts": 1788883200000,
       "cierre_fecha": "2026-09-08 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1788926400000",
@@ -4110,8 +4235,9 @@
       "barras": 8,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1788940800000",
@@ -4140,8 +4266,9 @@
       "barras": 8,
       "cierre_ts": 1789056000000,
       "cierre_fecha": "2026-09-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788955200000",
@@ -4171,7 +4298,8 @@
       "barras": 1,
       "cierre_ts": 1788969600000,
       "cierre_fecha": "2026-09-09 16:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788969600000",
@@ -4201,7 +4329,8 @@
       "barras": 1,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1788984000000",
@@ -4231,7 +4360,8 @@
       "barras": 1,
       "cierre_ts": 1788998400000,
       "cierre_fecha": "2026-09-10 00:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1789012800000",
@@ -4261,7 +4391,8 @@
       "barras": 1,
       "cierre_ts": 1789027200000,
       "cierre_fecha": "2026-09-10 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1789027200000",
@@ -4291,7 +4422,8 @@
       "barras": 1,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1789041600000",
@@ -4321,7 +4453,8 @@
       "barras": 2,
       "cierre_ts": 1789070400000,
       "cierre_fecha": "2026-09-10 20:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789099200000",
@@ -4350,8 +4483,9 @@
       "barras": 1,
       "cierre_ts": 1789113600000,
       "cierre_fecha": "2026-09-11 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1789185600000",
@@ -4380,8 +4514,9 @@
       "barras": 10,
       "cierre_ts": 1789329600000,
       "cierre_fecha": "2026-09-13 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1789200000000",
@@ -4410,8 +4545,9 @@
       "barras": 9,
       "cierre_ts": 1789329600000,
       "cierre_fecha": "2026-09-13 20:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789228800000",
@@ -4440,8 +4576,9 @@
       "barras": 15,
       "cierre_ts": 1789444800000,
       "cierre_fecha": "2026-09-15 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789243200000",
@@ -4470,8 +4607,9 @@
       "barras": 14,
       "cierre_ts": 1789444800000,
       "cierre_fecha": "2026-09-15 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789257600000",
@@ -4500,8 +4638,9 @@
       "barras": 14,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789358400000",
@@ -4530,8 +4669,9 @@
       "barras": 7,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789372800000",
@@ -4560,8 +4700,9 @@
       "barras": 6,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789430400000",
@@ -4590,8 +4731,9 @@
       "barras": 2,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1789444800000",
@@ -4620,8 +4762,9 @@
       "barras": 2,
       "cierre_ts": 1789473600000,
       "cierre_fecha": "2026-09-15 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1789459200000",
@@ -4650,8 +4793,9 @@
       "barras": 1,
       "cierre_ts": 1789473600000,
       "cierre_fecha": "2026-09-15 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1789473600000",
@@ -4680,8 +4824,9 @@
       "barras": 6,
       "cierre_ts": 1789560000000,
       "cierre_fecha": "2026-09-16 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "XRPUSDT-1789502400000",
@@ -4711,7 +4856,8 @@
       "barras": 4,
       "cierre_ts": 1789560000000,
       "cierre_fecha": "2026-09-16 12:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789689600000",
@@ -4740,8 +4886,9 @@
       "barras": 9,
       "cierre_ts": 1789819200000,
       "cierre_fecha": "2026-09-19 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1789689600000",
@@ -4770,8 +4917,9 @@
       "barras": 3,
       "cierre_ts": 1789732800000,
       "cierre_fecha": "2026-09-18 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1789804800000",
@@ -4800,8 +4948,9 @@
       "barras": 4,
       "cierre_ts": 1789862400000,
       "cierre_fecha": "2026-09-20 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789862400000",
@@ -4830,8 +4979,9 @@
       "barras": 9,
       "cierre_ts": 1789992000000,
       "cierre_fecha": "2026-09-21 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1789862400000",
@@ -4860,8 +5010,9 @@
       "barras": 3,
       "cierre_ts": 1789905600000,
       "cierre_fecha": "2026-09-20 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789876800000",
@@ -4890,8 +5041,9 @@
       "barras": 1,
       "cierre_ts": 1789891200000,
       "cierre_fecha": "2026-09-20 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789876800000",
@@ -4920,8 +5072,9 @@
       "barras": 119,
       "cierre_ts": 1791590400000,
       "cierre_fecha": "2026-10-10 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789891200000",
@@ -4950,8 +5103,9 @@
       "barras": 1,
       "cierre_ts": 1789905600000,
       "cierre_fecha": "2026-09-20 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1789891200000",
@@ -4980,8 +5134,9 @@
       "barras": 16,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1789891200000",
@@ -5010,8 +5165,9 @@
       "barras": 1,
       "cierre_ts": 1789905600000,
       "cierre_fecha": "2026-09-20 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789891200000",
@@ -5040,8 +5196,9 @@
       "barras": 119,
       "cierre_ts": 1791604800000,
       "cierre_fecha": "2026-10-10 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789905600000",
@@ -5070,8 +5227,9 @@
       "barras": 3,
       "cierre_ts": 1789948800000,
       "cierre_fecha": "2026-09-21 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1789905600000",
@@ -5100,8 +5258,9 @@
       "barras": 15,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789920000000",
@@ -5130,8 +5289,9 @@
       "barras": 14,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789934400000",
@@ -5160,8 +5320,9 @@
       "barras": 3,
       "cierre_ts": 1789977600000,
       "cierre_fecha": "2026-09-21 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1789934400000",
@@ -5190,8 +5351,9 @@
       "barras": 13,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789934400000",
@@ -5220,8 +5382,9 @@
       "barras": 1,
       "cierre_ts": 1789948800000,
       "cierre_fecha": "2026-09-21 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1789948800000",
@@ -5250,8 +5413,9 @@
       "barras": 2,
       "cierre_ts": 1789977600000,
       "cierre_fecha": "2026-09-21 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789948800000",
@@ -5280,8 +5444,9 @@
       "barras": 12,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789963200000",
@@ -5310,8 +5475,9 @@
       "barras": 1,
       "cierre_ts": 1789977600000,
       "cierre_fecha": "2026-09-21 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1789977600000",
@@ -5340,8 +5506,9 @@
       "barras": 10,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790049600000",
@@ -5370,8 +5537,9 @@
       "barras": 5,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790049600000",
@@ -5400,8 +5568,9 @@
       "barras": 5,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790064000000",
@@ -5430,8 +5599,9 @@
       "barras": 4,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790064000000",
@@ -5460,8 +5630,9 @@
       "barras": 4,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790078400000",
@@ -5490,8 +5661,9 @@
       "barras": 1,
       "cierre_ts": 1790092800000,
       "cierre_fecha": "2026-09-22 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1790150400000",
@@ -5520,8 +5692,9 @@
       "barras": 119,
       "cierre_ts": 1791864000000,
       "cierre_fecha": "2026-10-13 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790150400000",
@@ -5550,8 +5723,9 @@
       "barras": 30,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790150400000",
@@ -5580,8 +5754,9 @@
       "barras": 1,
       "cierre_ts": 1790164800000,
       "cierre_fecha": "2026-09-23 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1790193600000",
@@ -5611,7 +5786,8 @@
       "barras": 3,
       "cierre_ts": 1790236800000,
       "cierre_fecha": "2026-09-24 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1790208000000",
@@ -5641,7 +5817,8 @@
       "barras": 1,
       "cierre_ts": 1790222400000,
       "cierre_fecha": "2026-09-24 04:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790208000000",
@@ -5670,8 +5847,9 @@
       "barras": 3,
       "cierre_ts": 1790251200000,
       "cierre_fecha": "2026-09-24 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1790222400000",
@@ -5701,7 +5879,8 @@
       "barras": 1,
       "cierre_ts": 1790236800000,
       "cierre_fecha": "2026-09-24 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790222400000",
@@ -5730,8 +5909,9 @@
       "barras": 2,
       "cierre_ts": 1790251200000,
       "cierre_fecha": "2026-09-24 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1790236800000",
@@ -5761,7 +5941,8 @@
       "barras": 6,
       "cierre_ts": 1790323200000,
       "cierre_fecha": "2026-09-25 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790251200000",
@@ -5790,8 +5971,9 @@
       "barras": 49,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790251200000",
@@ -5820,8 +6002,9 @@
       "barras": 24,
       "cierre_ts": 1790596800000,
       "cierre_fecha": "2026-09-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790265600000",
@@ -5850,8 +6033,9 @@
       "barras": 22,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790280000000",
@@ -5880,8 +6064,9 @@
       "barras": 47,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790280000000",
@@ -5910,8 +6095,9 @@
       "barras": 21,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790294400000",
@@ -5940,8 +6126,9 @@
       "barras": 46,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790308800000",
@@ -5970,8 +6157,9 @@
       "barras": 45,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790308800000",
@@ -6000,8 +6188,9 @@
       "barras": 20,
       "cierre_ts": 1790596800000,
       "cierre_fecha": "2026-09-28 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1790323200000",
@@ -6030,8 +6219,9 @@
       "barras": 17,
       "cierre_ts": 1790568000000,
       "cierre_fecha": "2026-09-28 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790323200000",
@@ -6060,8 +6250,9 @@
       "barras": 18,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790323200000",
@@ -6090,8 +6281,9 @@
       "barras": 70,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790337600000",
@@ -6120,8 +6312,9 @@
       "barras": 17,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790352000000",
@@ -6150,8 +6343,9 @@
       "barras": 42,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790352000000",
@@ -6180,8 +6374,9 @@
       "barras": 16,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790366400000",
@@ -6210,8 +6405,9 @@
       "barras": 41,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790380800000",
@@ -6240,8 +6436,9 @@
       "barras": 40,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790395200000",
@@ -6270,8 +6467,9 @@
       "barras": 39,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790395200000",
@@ -6300,8 +6498,9 @@
       "barras": 13,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790409600000",
@@ -6330,8 +6529,9 @@
       "barras": 38,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790409600000",
@@ -6360,8 +6560,9 @@
       "barras": 12,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790424000000",
@@ -6390,8 +6591,9 @@
       "barras": 37,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790424000000",
@@ -6420,8 +6622,9 @@
       "barras": 11,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790452800000",
@@ -6450,8 +6653,9 @@
       "barras": 70,
       "cierre_ts": 1791460800000,
       "cierre_fecha": "2026-10-08 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790467200000",
@@ -6480,8 +6684,9 @@
       "barras": 1,
       "cierre_ts": 1790481600000,
       "cierre_fecha": "2026-09-27 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790481600000",
@@ -6510,8 +6715,9 @@
       "barras": 5,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790481600000",
@@ -6540,8 +6746,9 @@
       "barras": 6,
       "cierre_ts": 1790568000000,
       "cierre_fecha": "2026-09-28 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790481600000",
@@ -6570,8 +6777,9 @@
       "barras": 5,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790496000000",
@@ -6600,8 +6808,9 @@
       "barras": 4,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790524800000",
@@ -6630,8 +6839,9 @@
       "barras": 2,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790524800000",
@@ -6660,8 +6870,9 @@
       "barras": 2,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1790539200000",
@@ -6690,8 +6901,9 @@
       "barras": 1,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790539200000",
@@ -6720,8 +6932,9 @@
       "barras": 1,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1790596800000",
@@ -6751,7 +6964,8 @@
       "barras": 1,
       "cierre_ts": 1790611200000,
       "cierre_fecha": "2026-09-28 16:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1790640000000",
@@ -6781,7 +6995,8 @@
       "barras": 2,
       "cierre_ts": 1790668800000,
       "cierre_fecha": "2026-09-29 08:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1790668800000",
@@ -6810,8 +7025,9 @@
       "barras": 17,
       "cierre_ts": 1790913600000,
       "cierre_fecha": "2026-10-02 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790668800000",
@@ -6840,8 +7056,9 @@
       "barras": 14,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790740800000",
@@ -6870,8 +7087,9 @@
       "barras": 2,
       "cierre_ts": 1790769600000,
       "cierre_fecha": "2026-09-30 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790755200000",
@@ -6900,8 +7118,9 @@
       "barras": 14,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790755200000",
@@ -6930,8 +7149,9 @@
       "barras": 8,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1790769600000",
@@ -6960,8 +7180,9 @@
       "barras": 9,
       "cierre_ts": 1790899200000,
       "cierre_fecha": "2026-10-02 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790769600000",
@@ -6990,8 +7211,9 @@
       "barras": 7,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790784000000",
@@ -7020,8 +7242,9 @@
       "barras": 12,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1790856000000",
@@ -7050,8 +7273,9 @@
       "barras": 1,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1790870400000",
@@ -7080,8 +7304,9 @@
       "barras": 3,
       "cierre_ts": 1790913600000,
       "cierre_fecha": "2026-10-02 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "HBARUSDT-1790928000000",
@@ -7110,8 +7335,9 @@
       "barras": 2,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1790985600000",
@@ -7140,8 +7366,9 @@
       "barras": 20,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791014400000",
@@ -7170,8 +7397,9 @@
       "barras": 18,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791028800000",
@@ -7200,8 +7428,9 @@
       "barras": 21,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791028800000",
@@ -7230,8 +7459,9 @@
       "barras": 17,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791043200000",
@@ -7260,8 +7490,9 @@
       "barras": 20,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791043200000",
@@ -7290,8 +7521,9 @@
       "barras": 16,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791057600000",
@@ -7320,8 +7552,9 @@
       "barras": 19,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791057600000",
@@ -7350,8 +7583,9 @@
       "barras": 15,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791072000000",
@@ -7380,8 +7614,9 @@
       "barras": 18,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791072000000",
@@ -7410,8 +7645,9 @@
       "barras": 14,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791086400000",
@@ -7440,8 +7676,9 @@
       "barras": 9,
       "cierre_ts": 1791216000000,
       "cierre_fecha": "2026-10-05 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791100800000",
@@ -7470,8 +7707,9 @@
       "barras": 7,
       "cierre_ts": 1791201600000,
       "cierre_fecha": "2026-10-05 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791115200000",
@@ -7500,8 +7738,9 @@
       "barras": 6,
       "cierre_ts": 1791201600000,
       "cierre_fecha": "2026-10-05 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791115200000",
@@ -7530,8 +7769,9 @@
       "barras": 11,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791129600000",
@@ -7560,8 +7800,9 @@
       "barras": 3,
       "cierre_ts": 1791172800000,
       "cierre_fecha": "2026-10-05 04:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791129600000",
@@ -7590,8 +7831,9 @@
       "barras": 10,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791144000000",
@@ -7620,8 +7862,9 @@
       "barras": 13,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791158400000",
@@ -7650,8 +7893,9 @@
       "barras": 8,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791172800000",
@@ -7680,8 +7924,9 @@
       "barras": 11,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791172800000",
@@ -7710,8 +7955,9 @@
       "barras": 7,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791187200000",
@@ -7740,8 +7986,9 @@
       "barras": 10,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791216000000",
@@ -7770,8 +8017,9 @@
       "barras": 8,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791216000000",
@@ -7800,8 +8048,9 @@
       "barras": 4,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791230400000",
@@ -7830,8 +8079,9 @@
       "barras": 4,
       "cierre_ts": 1791288000000,
       "cierre_fecha": "2026-10-06 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1791230400000",
@@ -7860,8 +8110,9 @@
       "barras": 1,
       "cierre_ts": 1791244800000,
       "cierre_fecha": "2026-10-06 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791259200000",
@@ -7890,8 +8141,9 @@
       "barras": 1,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791273600000",
@@ -7920,8 +8172,9 @@
       "barras": 4,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ETCUSDT-1791273600000",
@@ -7950,8 +8203,9 @@
       "barras": 2,
       "cierre_ts": 1791302400000,
       "cierre_fecha": "2026-10-06 16:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791273600000",
@@ -7980,8 +8234,9 @@
       "barras": 7,
       "cierre_ts": 1791374400000,
       "cierre_fecha": "2026-10-07 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791288000000",
@@ -8010,8 +8265,9 @@
       "barras": 3,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791302400000",
@@ -8040,8 +8296,9 @@
       "barras": 5,
       "cierre_ts": 1791374400000,
       "cierre_fecha": "2026-10-07 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791316800000",
@@ -8070,8 +8327,9 @@
       "barras": 4,
       "cierre_ts": 1791374400000,
       "cierre_fecha": "2026-10-07 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "THETAUSDT-1791763200000",
@@ -8100,8 +8358,9 @@
       "barras": 2,
       "cierre_ts": 1791792000000,
       "cierre_fecha": "2026-10-12 08:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791849600000",
@@ -8130,8 +8389,9 @@
       "barras": 12,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791864000000",
@@ -8160,8 +8420,9 @@
       "barras": 11,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791878400000",
@@ -8190,8 +8451,9 @@
       "barras": 10,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791892800000",
@@ -8220,8 +8482,9 @@
       "barras": 9,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791907200000",
@@ -8250,8 +8513,9 @@
       "barras": 8,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791936000000",
@@ -8280,8 +8544,9 @@
       "barras": 6,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791950400000",
@@ -8310,8 +8575,9 @@
       "barras": 5,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1791964800000",
@@ -8340,8 +8606,9 @@
       "barras": 4,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "BTCUSDT-1792555200000",
@@ -8370,8 +8637,9 @@
       "barras": 2,
       "cierre_ts": 1792584000000,
       "cierre_fecha": "2026-10-21 12:00",
-      "actualizado": "2026-11-28T20:47:09Z",
-      "estrategia": "pullback"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "estrategia": "pullback",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1794312000000",
@@ -8401,7 +8669,8 @@
       "barras": 1,
       "cierre_ts": 1794326400000,
       "cierre_fecha": "2026-11-10 16:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1794326400000",
@@ -8431,7 +8700,8 @@
       "barras": 2,
       "cierre_ts": 1794355200000,
       "cierre_fecha": "2026-11-11 00:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1794340800000",
@@ -8461,7 +8731,8 @@
       "barras": 1,
       "cierre_ts": 1794355200000,
       "cierre_fecha": "2026-11-11 00:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1794686400000",
@@ -8491,7 +8762,8 @@
       "barras": 1,
       "cierre_ts": 1794700800000,
       "cierre_fecha": "2026-11-15 00:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1795190400000",
@@ -8521,7 +8793,8 @@
       "barras": 2,
       "cierre_ts": 1795219200000,
       "cierre_fecha": "2026-11-21 00:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1795219200000",
@@ -8551,7 +8824,8 @@
       "barras": 1,
       "cierre_ts": 1795233600000,
       "cierre_fecha": "2026-11-21 04:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     },
     {
       "id": "ARBUSDT-1795233600000",
@@ -8581,12 +8855,13 @@
       "barras": 2,
       "cierre_ts": 1795262400000,
       "cierre_fecha": "2026-11-21 12:00",
-      "actualizado": "2026-11-28T20:47:09Z"
+      "actualizado": "2026-11-28T20:54:28Z",
+      "congelado": true
     }
   ],
   "desde_ts": 1795608000000,
   "desde": "2026-11-25 12:00",
-  "generado": "2026-11-28T20:47:09Z",
+  "generado": "2026-11-28T20:54:28Z",
   "estrategia": {
     "nombre": "Cartera mixta 6 pares",
     "timeframe": "4h",
