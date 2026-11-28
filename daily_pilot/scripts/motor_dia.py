@@ -87,7 +87,7 @@ def main() -> int:
 
     # regenerar informe + dashboard
     subprocess.run([sys.executable, str(PILOT / 'scripts' / 'informe_dia.py')], check=False)
-    subprocess.run([sys.executable, str(PILOT / 'scripts' / 'generar_dashboard.py')], check=False)
+    subprocess.run([sys.executable, str(PILOT / 'scripts' / 'generar_dashboard_v6.py')], check=False)
 
     n = vis.get('n_frames') if vis else 0
     g = sum(1 for r in (vis or {}).get('frames', []) if r['data'].get('es_grafico'))
