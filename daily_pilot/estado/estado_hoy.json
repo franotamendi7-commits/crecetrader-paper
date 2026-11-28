@@ -2,15 +2,15 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "ERROR DE ANALISIS",
-  "ultima_revision": "2026-11-26T21:31:20Z",
-  "deteccion_at": "2026-11-26T10:04:03Z",
-  "analisis_at": "2026-11-26T11:20:03Z",
+  "estado": "ANALISIS PENDIENTE",
+  "ultima_revision": "2026-11-28T09:13:18Z",
+  "deteccion_at": "2026-11-27T14:02:52Z",
+  "analisis_at": null,
   "video": {
-    "video_id": "cwLaYdJqpfU",
-    "titulo": "Bitcoin en Acción de Gracias: menos liquidez, más trampas",
-    "url": "https://www.youtube.com/watch?v=cwLaYdJqpfU",
-    "publicado": "2026-11-26T09:57:51+00:00",
+    "video_id": "xN563fOmWZE",
+    "titulo": "Bitcoin frena en 62.142: la barrera que pocos ven",
+    "url": "https://www.youtube.com/watch?v=xN563fOmWZE",
+    "publicado": "2026-11-27T10:00:24+00:00",
     "fuente": "RSS CreceTrader"
   },
   "situacion": {
