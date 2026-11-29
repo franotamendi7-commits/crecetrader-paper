@@ -2,8 +2,8 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "VIDEO NUEVO ANALIZADO",
-  "ultima_revision": "2026-11-28T23:57:47Z",
+  "estado": "SIN VIDEO NUEVO",
+  "ultima_revision": "2026-11-29T00:30:53Z",
   "deteccion_at": "2026-11-28T16:30:43Z",
   "analisis_at": "2026-11-28T23:54:43Z",
   "video": {
