@@ -19008,7 +19008,8 @@
       "cierre_fecha": "2026-11-27 04:00",
       "actualizado": "2026-11-28T20:03:04Z",
       "valida": false,
-      "motivo": "entrada no coincide con vela cerrada (hallazgo 28/11)"
+      "motivo": "entrada no coincide con vela cerrada (hallazgo 28/11) | plan congelado retroactivo 29/11",
+      "congelada": true
     }
   ],
   "desde_ts": 1795435200000,
