@@ -1,40 +1,40 @@
 {
-  "video_id": "DTdABF5Fggw",
-  "titulo": "Bitcoin cierra su primera semana verde tras 7 caídas: ¿suelo o trampa?",
-  "url": "https://www.youtube.com/watch?v=DTdABF5Fggw",
-  "publicado": "2026-11-28T14:00:39+00:00",
-  "duracion_min": null,
-  "fuente": "transcript real (1375 cues, VTT es) + analisis DTdABF5Fggw_analisis.json",
-  "sesgo": "CAUTELOSO — primera semana verde tras 7 caídas; ¿suelo o trampa? esperar confirmación",
-  "tesis": "CreceTrader analiza la primera semana verde de BTC después de 7 caídas y se pregunta si es suelo o trampa. Sigue hablando de bajar a buscar liquidez a 56.750 si no la encuentra. Timeframes Weekly (23) / Daily (15) / 4H (8) / intradía (5). Conceptos: liquidez (21), entradas (17), estructura (6), tendencia (6), rango (5).",
+  "video_id": "DTmS7zDo6TE",
+  "titulo": "DICIEMBRE: Un rango para Bitcoin que MARCARÁ su HISTORIA",
+  "url": "https://www.youtube.com/watch?v=DTmS7zDo6TE",
+  "publicado": "2026-11-29T00:00:00+00:00",
+  "duracion_min": 25.0,
+  "fuente": "transcript real (1440 cues, VTT es, 1503s) + analisis DTmS7zDo6TE_analisis.json",
+  "sesgo": "RANGO LATERAL para diciembre: base 55.000, techo 67.000. Desviación arriba = venta; desviación abajo = compra. No alcista decidido.",
+  "tesis": "CreceTrader proyecta diciembre como un mes lateral en BTC, con rango 55.000-67.000 tras las caídas de octubre y noviembre. Describe el escenario base (precio cerca de 60.000 gran parte del mes, a veces abajo y mayormente arriba), una desviación bajista hacia 42.000 como escenario de riesgo, y el oro por encima de 4.000. Timeframes: Intradía (63), Weekly (17), Daily (6). Conceptos: rango (63), estructura (56), volumen (37), liquidez (9), resistencia (15), objetivo (21), divergencia (6).",
   "niveles": [
-    {"precio": 56750, "tipo": "liquidez / zona de compras", "detalle": "18 menciones. 'bajar a buscar liquidez a los 56,750 si no la encontraba' (00:10)."},
-    {"precio": 61247, "tipo": "objetivo mediano plazo", "detalle": "9 menciones."},
-    {"precio": 55150, "tipo": "soporte", "detalle": "6 menciones."},
-    {"precio": 69000, "tipo": "objetivo", "detalle": "6 menciones."},
-    {"precio": 62142, "tipo": "referencia", "detalle": "6 menciones."},
-    {"precio": 58799, "tipo": "referencia intradía", "detalle": "3 menciones."},
-    {"precio": 64480, "tipo": "objetivo intermedio", "detalle": "3 menciones."},
-    {"precio": 57330, "tipo": "referencia intradía", "detalle": "3 menciones."},
-    {"precio": 58851, "tipo": "referencia intradía", "detalle": "3 menciones."},
-    {"precio": 66860, "tipo": "objetivo alejado", "detalle": "3 menciones."}
+    {"precio": 55000, "tipo": "base del rango / compra", "detalle": "3+ menciones. 'la base será los 55,000 y el posible techo en los $67,000' (00:01)."},
+    {"precio": 67000, "tipo": "techo del rango / venta", "detalle": "18 menciones. 'será los 55,000 y el posible techo en los $67,000' (00:01)."},
+    {"precio": 60000, "tipo": "zona central esperada", "detalle": "3 menciones. 'Bitcoin cercano a niveles de los $60,000 en ocasiones por encima y probablemente arriba la mayor parte'."},
+    {"precio": 42000, "tipo": "escenario bajista / riesgo", "detalle": "3 menciones. 'nos lleve a niveles cercanos a los 42,000, no será...'."},
+    {"precio": 70000, "tipo": "referencia alcista lejana", "detalle": "3 menciones. 'Bitcoin a los 70,000 es o algo'."},
+    {"precio": 62000, "tipo": "precio promedio / referencia", "detalle": "3 menciones. 'precio promedio entre los 66 y los $62,000'."},
+    {"precio": 100000, "tipo": "referencia histórica", "detalle": "3 menciones. 'cuando todo el mundo apuntaba hacia los $100,000'."},
+    {"precio": 50000, "tipo": "referencia histórica", "detalle": "3 menciones. 'perdemos los $50,000'."},
+    {"precio": 4000, "tipo": "oro (XAUUSD)", "detalle": "3 menciones. 'el oro vuelve a niveles por encima de los 4,000'."}
   ],
   "escenarios": [
-    {"nombre": "Suelo confirmado", "probabilidad": "vigilada", "detalle": "Semana verde sostiene sobre 56.750 y apunta a 61.247 / 64.480."},
-    {"nombre": "Trampa / búsqueda de liquidez", "probabilidad": "bastante notable", "detalle": "Vuelve a 56.750 a buscar liquidez; aparecen compras, mismo plan."},
-    {"nombre": "Invalidación", "probabilidad": "vigilada", "detalle": "Cierre semanal por debajo de 56.750 abre 55.150 / 53.994."}
+    {"nombre": "Rango base (más probable)", "probabilidad": "escenario base", "detalle": "BTC lateral 55.000-67.000 durante diciembre, con precio cerca de 60.000."},
+    {"nombre": "Desviación alcista", "probabilidad": "vigilada", "detalle": "Si sube de 67.000 → el canal lo toma como venta."},
+    {"nombre": "Desviación bajista", "probabilidad": "riesgo", "detalle": "Si baja de 55.000 → compra; escenario extremo hacia 42.000."}
   ],
   "macro": [
-    "Primera semana verde de BTC tras 7 semanas caídas.",
-    "El canal mantiene el sesgo cauteloso: esperar confirmación antes de comprar.",
-    "Timeframes citados: Weekly (23), Daily (15), 4H (8), intradía (5)."
+    "Proyección de diciembre: rango lateral 55.000-67.000 en BTC.",
+    "Contexto: grandes caídas de octubre y noviembre en BTC, cripto, SP500 y Nasdaq.",
+    "El oro vuelve a niveles por encima de 4.000.",
+    "Timeframes citados: Intradía (63), Weekly (17), Daily (6)."
   ],
   "frases_clave": [
-    "Primera semana verde después de 7 caídas.",
-    "¿Suelo o trampa?",
-    "Bajar a buscar liquidez a los 56,750 si no la encontraba."
+    "Diciembre será un rango, movimiento lateral, base 55.000 y techo posible 67.000.",
+    "Cualquier desviación por encima sería venta; por debajo de 55K sería compra.",
+    "Bitcoin cerca de 60.000 gran parte del mes."
   ],
-  "conexion_estrategia": "El video refuerza esperar cierre de vela (Weekly/Daily/4H) antes de entrar. Coincide con el fix P0 de señales congeladas y el guard de vela cerrada de los trackers. No cambia las 4 estrategias validadas. PAPER_ONLY.",
-  "veredicto": "CAUTELOSO — no altera la cartera. Refuerza la regla de esperar cierre de vela, ya implementada.",
-  "analizado_at": "2026-11-28T22:00:00Z"
+  "conexion_estrategia": "El sesgo de rango lateral coincide con la estrategia RANGO_SHY que recién se agregó a cartera (detectar_rango). Refuerza no perseguir rupturas: esperar cierre de vela y operar extremes del rango con 20x y riesgo 2%. No cambia las estrategias validadas. PAPER_ONLY.",
+  "veredicto": "RANGO LATERAL DICIEMBRE — no altera la cartera. Confirma el criterio de comprar soporte / vender techo; alinea con SHY rango.",
+  "analizado_at": "2026-11-29T19:00:00Z"
 }
