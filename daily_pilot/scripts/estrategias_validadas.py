@@ -26,14 +26,14 @@ BASE = Path(__file__).resolve().parents[2]
 VELAS = BASE / 'daily_pilot' / 'datos' / 'velas'
 
 PULLBACK = {
-    'BTCUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.5, be_at=1.0),
-    'THETAUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.5, be_at=1.0),
-    'HBARUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.5, be_at=1.0),
-    'ETCUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.5, be_at=1.0),
+    'BTCUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
+    'THETAUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
+    'HBARUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
+    'ETCUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
 }
 REVERSION = {
-    'ARBUSDT': dict(caida=0.12, rebote=0.30),
-    'XRPUSDT': dict(caida=0.12, rebote=0.30),
+    'ARBUSDT': dict(caida=0.12, rebote=0.45),
+    'XRPUSDT': dict(caida=0.12, rebote=0.45),
 }
 RIESGO_PCT = 0.0035
 CAPITAL = 300.0
