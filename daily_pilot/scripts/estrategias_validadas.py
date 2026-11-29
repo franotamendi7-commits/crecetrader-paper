@@ -35,6 +35,12 @@ REVERSION = {
     'ARBUSDT': dict(caida=0.12, rebote=0.45),
     'XRPUSDT': dict(caida=0.12, rebote=0.45),
 }
+# SHY: rango lateral validado 29/11 (n=194, E=+1.234, 15/20 seeds, 3 WF +).
+# NO es la reversion caida/rebote de arriba: usa detectar_rango de
+# estrategias_frecuencia con los parametros con que se valido.
+RANGO_SHY = dict(lookback=30, max_rango_pct=0.12, tol=0.001,
+                 target_k=0.5, swing_n=3, max_bars=60)
+RIESGO_SHY = 0.02   # riesgo acordado 29/11 para el ETF (2%, nunca mas)
 RIESGO_PCT = 0.0035
 CAPITAL = 300.0
 
@@ -105,6 +111,17 @@ def senales_reversion(v, cfg):
         target=entry+(ref-entry)*cfg['rebote']
         if target<=entry: continue
         out.append({'i':i,'entry':entry,'stop':stop,'target':target,'be_at':None,'max_bars':60})
+    return out
+
+
+def senales_rango(v, cfg):
+    """Rango lateral (SHY). Parametros identicos a los validados en el backtest."""
+    import estrategias_frecuencia as EF
+    kw = {k: val for k, val in cfg.items() if k != 'max_bars'}
+    out = EF.detectar_rango(v, **kw)
+    max_bars = cfg['max_bars']
+    for s in out:                      # el backtest usaba salida a 60 barras
+        s['max_bars'] = max_bars
     return out
 
 

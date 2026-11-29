@@ -353,6 +353,20 @@
       "dd_R": -6.25,
       "pf": 1.2,
       "nota": "ETF. BOS 4h+1h: 54 ops, +30.0R, doble verificacion p=0.048, null negativo."
+    },
+    {
+      "par": "SHY",
+      "estado": "VALIDADA",
+      "estrategia": "rango_shy",
+      "por_mes": 8.6,
+      "E_R": 1.234,
+      "acierto_pct": 39.2,
+      "dd_R": -28.0,
+      "pf": 1.45,
+      "null_p": 0.0,
+      "seeds": "15/20",
+      "wf_test": 0.838,
+      "nota": "ETF. Rango lateral 4h: n=194, E=+1.234R, 15/20 seeds p<0.05, WF 3 splits +. Riesgo 2%."
     }
   ],
   "tracker_paper": {
