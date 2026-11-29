@@ -225,11 +225,19 @@
         "bos"
       ],
       "estado": "VALIDADA"
+    },
+    {
+      "par": "SHY",
+      "estrategias": [
+        "rango_shy"
+      ],
+      "estado": "VALIDADA"
     }
   ],
   "tablero": {
     "total_estrategias": 2,
-    "pares_unicos": 22,
+    "pares_unicos": 23,
     "nota": "Los 25 pares restantes no tienen estrategia validada: no mostrar en el tablero."
-  }
+  },
+  "nota": "SHY agregada 29/11: rango lateral, n=194, E=+1.234, 15/20 seeds, riesgo 2%"
 }
