@@ -389,6 +389,37 @@ def _pdetalles(mer: list, niveles: list, est: dict) -> str:
     return ''.join(bloques)
 
 
+def _futuros_cards() -> str:
+    """Grupo FUTUROS con los 8 pares de cartera_futuros_final.json."""
+    cartera = cargar(PILOT / 'datos' / 'cartera_futuros_final.json') or []
+    if not cartera:
+        return ('<div class="grupo"><div class="gtit">FUTUROS · 0</div>'
+                '<div class="grid"><div class=nota>sin futuros en cartera</div></div></div>')
+    cards = []
+    for f in cartera:
+        par = f.get('par', '')
+        p = PILOT / 'datos' / 'velas' / f'{par}_4h.json'
+        precio = cambio = None
+        if p.exists():
+            v = cargar(p).get('velas') or []
+            if len(v) >= 2:
+                precio = float(v[-1]['close'])
+                if len(v) >= 26 and v[-26]['close']:
+                    cambio = round((precio - float(v[-26]['close'])) / float(v[-26]['close']) * 100, 2)
+        pr = fmt_precio(precio) if precio else '—'
+        ch = f'{cambio:+.2f}%' if cambio is not None else '—'
+        cls = 'up' if (cambio or 0) > 0 else ('down' if (cambio or 0) < 0 else '')
+        cards.append(
+            f'<div class="mcard"><div class="mcard-head"><b>{esc(par)}</b>'
+            f'<span class="pill">{esc(f.get("est", ""))}</span></div>'
+            f'<div class="mcard-price">{pr}</div>'
+            f'<div class="mcard-chg {cls}">{ch}</div>'
+            f'<div class="mcard-foot">profit +{f.get("profit", 0):.2f}% · DD {f.get("dd", 0):.2f}% · ${f.get("capital", 0):.1f}</div>'
+            f'</div>')
+    return (f'<div class="grupo"><div class="gtit">FUTUROS · {len(cartera)} pares</div>'
+            f'<div class="grid">{"".join(cards)}</div></div>')
+
+
 def html_senales_unificado() -> str:
     """Panel de señales unificado — SOLO operaciones con origen == 'forward'."""
     ops_fwd = []
@@ -453,12 +484,14 @@ def main() -> int:
     def key(x):
         s = sem.get(x['par'], {})
         return (orden.get(s.get('color','rojo'),2), s.get('dist') if s.get('dist') is not None else 999)
+    cards_fut = _futuros_cards()
     cards = (f'<div class="grupo"><div class="gtit">CRIPTOS · {len(crip)} pares</div>'
              f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(crip,key=key))}</div></div>'
              f'<div class="grupo"><div class="gtit">DIVISAS · {len(div)} {"par" if len(div)==1 else "pares"}</div>'
              f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(div,key=key)) or "<div class=nota>sin divisas activas</div>"}</div></div>'
              f'<div class="grupo"><div class="gtit">ETFS · {len(etf)}</div>'
-             f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(etf,key=key)) or "<div class=nota>sin etfs activos</div>"}</div></div>')
+             f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(etf,key=key)) or "<div class=nota>sin etfs activos</div>"}</div></div>'
+             + cards_fut)
     secciones_pdetalles = _pdetalles(mer, niveles, cargar(PILOT / 'datos' / 'cartera_mixta.json'))
 
     ev = ''.join(f'<span class="chip">{esc(e)}</span>' for e in lec['evidencia'])
