@@ -20,8 +20,10 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
     Cartera: GCG7 $27.3 · RTYZ6 $20.4 · HGH7 $18.6 · PLF7 $9.6 · BRNG7 $8.8 ·
     ZWH7bos $7.9 · RBF7 $4.1 · DXZ6bos $3.3 = $100 exactos.
     Fuera: ESZ6 (ruido), DXZ6 pullback (DD142%), ZWH7 pullback (duplicado), profit<0.
-    **SIGUIENTE FRENTE: ACCIONES.** El usuario menciona "casi 2000" — confirmar
-    si es capital o cantidad de acciones antes de correr. Traer captura/listado.
+    **ACCIONES — EN CURSO**: "casi 2000" = 1.936 acciones en el listado (no capital).
+    Se procesan POR LOTES con el mismo pipeline. Lote 1 (14 visibles de la captura)
+    cerrado: 56 pruebas → 4 OK (AAPL, A, AALB). Detalle: `ACCIONES_LOTE1.md`.
+    Faltan ~1.922 acciones. Sufijos Yahoo para no-US: 8TRA.DE, A5G.IR, AALB.AS, ABCB4.SA.
 - Flint respondio: P1 era falso positivo (dos pipelines), resuelto en
   `RESPUESTA_FLINT_FUTUROS_20261130.md`. GCG7 titular confirmado (20/20 seeds).
   ESZ6 reversion NO usar (5/20 = ruido). NO migrar VPS.
