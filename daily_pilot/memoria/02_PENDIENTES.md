@@ -26,6 +26,15 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
     Lote 2 cerrado: 52 pruebas → 1 OK (ABN pullback +4.55%, DD 3.91%).
   AC ambiguo resuelto por pais (AC_MX Arca, AC_PA Accor); ABI SIN_VELAS.
   Acumulado acciones: AAPL, A, AALB, ABN = 4. Faltan ~1.908.
+- **MAÑANA (1/12): 100 CAPTURAS JUNTAS.** Francisco las pasa y se procesan
+  en UNA corrida con `scripts/procesar_capturas_batch.py`. Procedimiento:
+  1) pegar tickers en `datos/capturas_100_tickers.txt` (TICKER=SIMBOLO_YAHOO,
+     resolver sufijos de extranjeros antes); 2) correr con /usr/bin/python3;
+  3) el batch verifica velas, corre 4 estrategias con gate, calcula profit%/DD%
+     sobre $100 al 0.17%, deduplica 1 par=1 estrategia y escribe
+     `resultados_batch.jsonl` + `batch_resumen.md`; 4) correr doble verificación
+     (splits + 20 seeds) sobre los finales; 5) Risk Manager y asignación.
+  PRUEBA REAL del batch: 28/28 velas, 42 profit>0, 22 pares finales en 105s.
 - Flint respondio: P1 era falso positivo (dos pipelines), resuelto en
   `RESPUESTA_FLINT_FUTUROS_20261130.md`. GCG7 titular confirmado (20/20 seeds).
   ESZ6 reversion NO usar (5/20 = ruido). NO migrar VPS.
