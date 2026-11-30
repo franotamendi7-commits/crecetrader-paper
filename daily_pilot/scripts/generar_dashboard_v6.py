@@ -444,12 +444,12 @@ def _color_futuro(pct):
     return 'rojo', 'lejos del nivel'
 
 
-def _futuros_cards() -> str:
-    """Grupo FUTUROS: misma cards + semaforo + modal que el resto del dash."""
-    cartera = cargar(PILOT / 'datos' / 'cartera_futuros_final.json') or []
+def _cartera_cards(titulo: str, archivo: str) -> str:
+    """Grupo generico de cartera: cards + semaforo + modal con plan real."""
+    cartera = cargar(PILOT / 'datos' / archivo) or []
     if not cartera:
-        return ('<div class="grupo"><div class="gtit">FUTUROS · 0</div>'
-                '<div class="grid"><div class=nota>sin futuros en cartera</div></div></div>')
+        return (f'<div class="grupo"><div class="gtit">{titulo} · 0</div>'
+                '<div class="grid"><div class=nota>sin pares en cartera</div></div></div>')
     cards, detalles = [], []
     for f in cartera:
         par = f.get('par', '')
@@ -509,7 +509,7 @@ def _futuros_cards() -> str:
             f'<div class="meta">profit +{f.get("profit", 0):.2f}% · DD {f.get("dd", 0):.2f}% · '
             f'seeds {f.get("seeds", "—")}/20 · riesgo $0.17 · PAPER ONLY</div>'
             f'</div></section>')
-    return (f'<div class="grupo"><div class="gtit">FUTUROS · {len(cartera)} pares</div>'
+    return (f'<div class="grupo"><div class="gtit">{titulo} · {len(cartera)} pares</div>'
             f'<div class="grid">{"".join(cards)}</div></div>' + ''.join(detalles))
 
 
@@ -606,14 +606,15 @@ def main() -> int:
     def key(x):
         s = sem.get(x['par'], {})
         return (orden.get(s.get('color','rojo'),2), s.get('dist') if s.get('dist') is not None else 999)
-    cards_fut = _futuros_cards()
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+    cards_acc = _cartera_cards('ACCIONES', 'acciones_cartera.json')
     cards = (f'<div class="grupo"><div class="gtit">CRIPTOS · {len(crip)} pares</div>'
              f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(crip,key=key))}</div></div>'
              f'<div class="grupo"><div class="gtit">DIVISAS · {len(div)} {"par" if len(div)==1 else "pares"}</div>'
              f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(div,key=key)) or "<div class=nota>sin divisas activas</div>"}</div></div>'
              f'<div class="grupo"><div class="gtit">ETFS · {len(etf)}</div>'
              f'<div class="grid">{"".join(mcard(x, sem.get(x["par"])) for x in sorted(etf,key=key)) or "<div class=nota>sin etfs activos</div>"}</div></div>'
-             + cards_fut)
+             + cards_fut + cards_acc)
     secciones_pdetalles = _pdetalles(mer, niveles, cargar(PILOT / 'datos' / 'cartera_mixta.json'))
 
     ev = ''.join(f'<span class="chip">{esc(e)}</span>' for e in lec['evidencia'])
