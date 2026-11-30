@@ -19,6 +19,7 @@
 | — | TradingView `KeyError: 'RSI(14)'` | Claves reales: `RSI`, `RSI[1]`, `EMA10`, `close` |
 | — | Browser `ModuleNotFoundError: hermes_tools` | Verificar pestañas leyendo HTML con Python |
 | 30/11 | Checkpoint marcó Pages 404 durante workflow | Falso positivo transitorio: verificar de nuevo antes de actuar |
+| 30/11 | DOGE reapareció en Discord | `alertas_senales.py` no filtraba `valida`; agregado guard + clave inválida removida del estado |
 
 ## Regla
 
