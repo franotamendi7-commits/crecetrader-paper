@@ -1,6 +1,0 @@
-# Pegar abajo los TICKERS de las 100 capturas de mañana.
-# Formato: TICKER=SIMBOLO_YAHOO  (el sufijo se resuelve antes de pegar)
-# Si es US, alcanza con el ticker: AAPL
-# Si es extranjero, poner sufijo: 8TRA=8TRA.DE · A5G=A5G.IR · ABCB4=ABCB4.SA
-# Luego correr: /usr/bin/python3 scripts/procesar_capturas_batch.py
-#
