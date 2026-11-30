@@ -19,6 +19,11 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
   y `crecetrader-paper` (8a275194) por doble pushurl + timeouts HTTP 408 de GitHub.
   El CONTENIDO está sincronizado por API (video + futuros en el link, HTTP 200).
   Alinear con un force-push puntual cuando GitHub responda. No bloquea nada.
+- **UNIVERSO CURADO HECHO 30/11**: 79 acciones (top market cap + IA/semis +
+  energía + financieras), 316 pruebas, 8 en cartera final (`acciones_cartera.json`):
+  AAPL $19.7 · PSX $16.1 · VLO $15.8 · TSM $14.1 · MSFT $10.5 · TMO $9.3 · NOW $8.4 · CRWD $6.1.
+  AAPL es la mejor (score 2.51, igual que en lote 1). Detalle: `ACCIONES_CURADAS.md`.
+  Quedan ~1.817 acciones del listado original.
 - **VIDEO VIGENTE 30/11**: `P3sAcTVAgxA` (PREPARANDO DICIEMBRE, rango 56.750-61.247).
   Dash regenerado con grupo FUTUROS · 8 pares. Generador v6 con `_futuros_cards()`.
 - **FUTUROS CERRADO 30/11**: 27 contratos únicos, 8 en cartera final.

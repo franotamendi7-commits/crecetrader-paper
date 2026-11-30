@@ -1,0 +1,258 @@
+[
+  {
+    "par": "AAPL",
+    "est": "pullback",
+    "profit": 4.7,
+    "dd": 1.87,
+    "wr": 47.3,
+    "E": 0.504,
+    "score": 2.51,
+    "seeds": 17,
+    "splits": [
+      0.188,
+      0.431,
+      0.386
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "TSM",
+    "est": "pullback",
+    "profit": 4.27,
+    "dd": 2.38,
+    "wr": 47.5,
+    "E": 0.432,
+    "score": 1.79,
+    "seeds": 18,
+    "splits": [
+      0.6,
+      0.667,
+      0.435
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "VLO",
+    "est": "pullback",
+    "profit": 3.41,
+    "dd": 1.7,
+    "wr": 47.7,
+    "E": 0.44,
+    "score": 2.01,
+    "seeds": 19,
+    "splits": [
+      0.522,
+      0.568,
+      0.909
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "MSFT",
+    "est": "pullback",
+    "profit": 3.2,
+    "dd": 2.38,
+    "wr": 51.2,
+    "E": 0.536,
+    "score": 1.34,
+    "seeds": 19,
+    "splits": [
+      0.457,
+      0.545,
+      0.545
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "PSX",
+    "est": "pullback",
+    "profit": 3.13,
+    "dd": 1.53,
+    "wr": 46.6,
+    "E": 0.427,
+    "score": 2.05,
+    "seeds": 16,
+    "splits": [
+      0.345,
+      0.154,
+      0.227
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "NOW",
+    "est": "pullback",
+    "profit": 2.92,
+    "dd": 2.72,
+    "wr": 50.6,
+    "E": 0.519,
+    "score": 1.07,
+    "seeds": 18,
+    "splits": [
+      1.25,
+      1.25,
+      1.286
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "BRK-B",
+    "est": "pullback",
+    "profit": 2.56,
+    "dd": 7.31,
+    "wr": 38.3,
+    "E": 0.197,
+    "score": 0.35,
+    "seeds": 13,
+    "splits": [
+      0.273,
+      1.0,
+      1.0
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "TMO",
+    "est": "pullback",
+    "profit": 2.35,
+    "dd": 3.57,
+    "wr": 39.2,
+    "E": 0.264,
+    "score": 0.66,
+    "seeds": 18,
+    "splits": [
+      0.286,
+      0.615,
+      0.615
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "CRWD",
+    "est": "pullback",
+    "profit": 2.13,
+    "dd": 2.72,
+    "wr": 42.1,
+    "E": 0.263,
+    "score": 0.78,
+    "seeds": 15,
+    "splits": [
+      0.098,
+      0.5,
+      0.304
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "TMO",
+    "est": "bos",
+    "profit": 1.7,
+    "dd": 1.43,
+    "wr": 61.4,
+    "E": 0.237,
+    "score": 1.19,
+    "seeds": 14,
+    "splits": [
+      0.328,
+      0.328,
+      0.397
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "MPC",
+    "est": "pullback",
+    "profit": 1.42,
+    "dd": 2.21,
+    "wr": 40.7,
+    "E": 0.22,
+    "score": 0.64,
+    "seeds": 13,
+    "splits": [
+      -0.022,
+      0.077,
+      0.2
+    ],
+    "estado": "CONDICIONAL"
+  },
+  {
+    "par": "BAC",
+    "est": "pullback",
+    "profit": 1.14,
+    "dd": 2.04,
+    "wr": 37.2,
+    "E": 0.124,
+    "score": 0.56,
+    "seeds": 8,
+    "splits": [
+      0.267,
+      0.2,
+      0.385
+    ],
+    "estado": "CONDICIONAL"
+  },
+  {
+    "par": "OXY",
+    "est": "pullback",
+    "profit": 0.85,
+    "dd": 2.04,
+    "wr": 39.4,
+    "E": 0.182,
+    "score": 0.42,
+    "seeds": 13,
+    "splits": [
+      0.222,
+      -0.045,
+      0.125
+    ],
+    "estado": "CONDICIONAL"
+  },
+  {
+    "par": "XOM",
+    "est": "pullback",
+    "profit": 0.78,
+    "dd": 5.27,
+    "wr": 36.0,
+    "E": 0.079,
+    "score": 0.15,
+    "seeds": 8,
+    "splits": [
+      0.261,
+      0.102,
+      0.826
+    ],
+    "estado": "CONDICIONAL"
+  },
+  {
+    "par": "EOG",
+    "est": "pullback",
+    "profit": 0.43,
+    "dd": 5.27,
+    "wr": 34.1,
+    "E": 0.071,
+    "score": 0.08,
+    "seeds": 10,
+    "splits": [
+      0.373,
+      0.271,
+      0.759
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "LLY",
+    "est": "bos",
+    "profit": 0.35,
+    "dd": 3.28,
+    "wr": 52.4,
+    "E": 0.058,
+    "score": 0.11,
+    "seeds": 7,
+    "splits": [
+      0.634,
+      0.725,
+      0.917
+    ],
+    "estado": "CONDICIONAL"
+  }
+]

@@ -1,9 +1,9 @@
 # 00 · ESTADO REAL DEL SISTEMA
-Generado: 2026-11-30T03:28:00Z por `checkpoint.py` — datos verificados, no recordados.
+Generado: 2026-11-30T14:59:46Z por `checkpoint.py` — datos verificados, no recordados.
 
 ## Repo
-- HEAD: `e6e9f33c` · rama: `crecetrader-limpio`
-- archivos sin commitear: 5
+- HEAD: `baf84c3e` · rama: `crecetrader-limpio`
+- archivos sin commitear: 90
 - `.env` en índice: NO trackeado
 - GitHub Pages HTTP: REVISAR (404/404/404)
 
@@ -16,9 +16,9 @@ Generado: 2026-11-30T03:28:00Z por `checkpoint.py` — datos verificados, no rec
 - THETAUSDT, BTCUSDT, HBARUSDT, ETCUSDT, ARBUSDT, XRPUSDT, LINKUSDT, AVAXUSDT, FILUSDT, NEARUSDT, INJUSDT, DOGEUSDT, DOTUSDT, USDBRL, BOVA11, COPX, DIA, ECH, EWY, GDX, GLD, SLV, SHY
 
 ## Video vigente
-- ID: DTmS7zDo6TE · DICIEMBRE: Un rango para Bitcoin que MARCARÁ su HISTORIA
-- estado diario: SIN VIDEO NUEVO
-- cues: 1440
+- ID: P3sAcTVAgxA · PREPARANDO DICIEMBRE: Bitcoin aguanta los 60.000 pese a la salida
+- estado diario: VIDEO NUEVO ANALIZADO
+- cues: 1185
 
 ## Trackers (forward real)
 - tracker_paper: forward_n=0
