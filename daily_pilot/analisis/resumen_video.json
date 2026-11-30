@@ -1,40 +1,41 @@
 {
-  "video_id": "DTdABF5Fggw",
-  "titulo": "Bitcoin cierra su primera semana verde tras 7 caídas: ¿suelo o trampa?",
-  "url": "https://www.youtube.com/watch?v=DTdABF5Fggw",
-  "publicado": "2026-11-28T14:00:39+00:00",
-  "duracion_min": null,
-  "fuente": "transcript real (1375 cues, VTT es) + analisis DTdABF5Fggw_analisis.json",
-  "sesgo": "CAUTELOSO — primera semana verde tras 7 caídas; ¿suelo o trampa? esperar confirmación",
-  "tesis": "CreceTrader analiza la primera semana verde de BTC después de 7 caídas y se pregunta si es suelo o trampa. Sigue hablando de bajar a buscar liquidez a 56.750 si no la encuentra. Timeframes Weekly (23) / Daily (15) / 4H (8) / intradía (5). Conceptos: liquidez (21), entradas (17), estructura (6), tendencia (6), rango (5).",
+  "video_id": "P3sAcTVAgxA",
+  "titulo": "PREPARANDO DICIEMBRE: Bitcoin aguanta los 60.000 pese a la salida",
+  "url": "https://www.youtube.com/watch?v=P3sAcTVAgxA",
+  "publicado": "2026-11-30T10:26:00+00:00",
+  "duracion_min": 23.4,
+  "fuente": "transcript real (1185 cues, VTT es, 1404s) + analisis P3sAcTVAgxA_analisis.json",
+  "sesgo": "LATERAL / RANGO 56.750-61.247. BTC aguanta 60.000 pese a salidas de ETF. Precaucion: no perseguir, esperar cierre.",
+  "tesis": "CreceTrader prepara diciembre con Bitcoin sosteniendo la zona de 60.000 a pesar de las salidas de ETF. El rango 56.750-61.247 sigue vigente: desde que hizo el calculo, el precio vuelve a 56.750 y vuelve a subir. Los ultimos 4 dias se movio entre 59.300 y 60.500. Niveles citados: 56.750 (36 menciones), 61.247 (15), 60.000/61.000/62.000 (9), 59.300-60.500, 51.585 como referencia bajista. Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6. Instrumentos: BTC 81, XAUUSD 12, ETH 9, NQ 8.",
   "niveles": [
-    {"precio": 56750, "tipo": "liquidez / zona de compras", "detalle": "18 menciones. 'bajar a buscar liquidez a los 56,750 si no la encontraba' (00:10)."},
-    {"precio": 61247, "tipo": "objetivo mediano plazo", "detalle": "9 menciones."},
-    {"precio": 55150, "tipo": "soporte", "detalle": "6 menciones."},
-    {"precio": 69000, "tipo": "objetivo", "detalle": "6 menciones."},
-    {"precio": 62142, "tipo": "referencia", "detalle": "6 menciones."},
-    {"precio": 58799, "tipo": "referencia intradía", "detalle": "3 menciones."},
-    {"precio": 64480, "tipo": "objetivo intermedio", "detalle": "3 menciones."},
-    {"precio": 57330, "tipo": "referencia intradía", "detalle": "3 menciones."},
-    {"precio": 58851, "tipo": "referencia intradía", "detalle": "3 menciones."},
-    {"precio": 66860, "tipo": "objetivo alejado", "detalle": "3 menciones."}
+    {"precio": 56750, "tipo": "soporte / base del rango", "detalle": "36 menciones. 'desde que hice el calculo, cuando el precio llego a los 56,750' (00:01)."},
+    {"precio": 61247, "tipo": "techo del rango", "detalle": "15 menciones. 'mantenerlo enredado dentro de este contexto de los 61,247' (00:01)."},
+    {"precio": 60000, "tipo": "zona actual", "detalle": "9 menciones. 'moviendose por ahi alrededor de los 60,000, 61,000, 62,000' (00:03)."},
+    {"precio": 60527, "tipo": "referencia intradia", "detalle": "9 menciones. 'ha visitado hasta los 60,527' (00:21)."},
+    {"precio": 59300, "tipo": "bajo de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
+    {"precio": 60500, "tipo": "alto de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
+    {"precio": 62000, "tipo": "referencia", "detalle": "6 menciones. 'alrededor de los 60,000, 61,000, 62,000' (00:03)."},
+    {"precio": 51585, "tipo": "referencia bajista", "detalle": "6 menciones. 'tenemos los 51,585' (00:09)."},
+    {"precio": 59927, "tipo": "punto de partida", "detalle": "6 menciones. 'punto de partida 59,927' (00:21)."},
+    {"precio": 60493, "tipo": "referencia intradia Europa", "detalle": "6 menciones. 'ha tocado durante la jornada los 60,493' (00:21)."}
   ],
   "escenarios": [
-    {"nombre": "Suelo confirmado", "probabilidad": "vigilada", "detalle": "Semana verde sostiene sobre 56.750 y apunta a 61.247 / 64.480."},
-    {"nombre": "Trampa / búsqueda de liquidez", "probabilidad": "bastante notable", "detalle": "Vuelve a 56.750 a buscar liquidez; aparecen compras, mismo plan."},
-    {"nombre": "Invalidación", "probabilidad": "vigilada", "detalle": "Cierre semanal por debajo de 56.750 abre 55.150 / 53.994."}
+    {"nombre": "Rango vigente", "probabilidad": "escenario base", "detalle": "BTC oscila 56.750-61.247, con foco en la zona 60.000."},
+    {"nombre": "Ruptura de techo", "probabilidad": "vigilada", "detalle": "Si supera 61.247, cambia el contexto del rango."},
+    {"nombre": "Perdida de soporte", "probabilidad": "riesgo", "detalle": "Si cede 56.750, referencia bajista 51.585."}
   ],
   "macro": [
-    "Primera semana verde de BTC tras 7 semanas caídas.",
-    "El canal mantiene el sesgo cauteloso: esperar confirmación antes de comprar.",
-    "Timeframes citados: Weekly (23), Daily (15), 4H (8), intradía (5)."
+    "Bitcoin aguanta 60.000 pese a salidas de ETF.",
+    "Preparacion de diciembre tras las caidas de octubre y noviembre.",
+    "Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6.",
+    "Instrumentos: BTC 81, oro 12, ETH 9, NQ 8."
   ],
   "frases_clave": [
-    "Primera semana verde después de 7 caídas.",
-    "¿Suelo o trampa?",
-    "Bajar a buscar liquidez a los 56,750 si no la encontraba."
+    "Bitcoin aguanta los 60.000 pese a la salida.",
+    "Desde que hice el calculo, cuando el precio llego a los 56,750 vuelve a subir.",
+    "Los ultimos 4 dias entre 59,300 y 60,500."
   ],
-  "conexion_estrategia": "El video refuerza esperar cierre de vela (Weekly/Daily/4H) antes de entrar. Coincide con el fix P0 de señales congeladas y el guard de vela cerrada de los trackers. No cambia las 4 estrategias validadas. PAPER_ONLY.",
-  "veredicto": "CAUTELOSO — no altera la cartera. Refuerza la regla de esperar cierre de vela, ya implementada.",
-  "analizado_at": "2026-11-28T22:00:00Z"
+  "conexion_estrategia": "Confirma el sesgo de rango lateral del video anterior (DTmS7zDo6TE, 55k-67k). No cambia cartera. Refuerza operar extremos del rango y esperar cierre de vela. Las estrategias RANGO_SHY y pullback de GCG7/HGH7 siguen vigentes. PAPER_ONLY.",
+  "veredicto": "RANGO 56.750-61.247 — no altera la cartera. Confirma cautela y espera de cierre.",
+  "analizado_at": "2026-11-30T09:20:00Z"
 }
