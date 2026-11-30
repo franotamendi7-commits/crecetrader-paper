@@ -2,7 +2,16 @@
 
 Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
 
-## P0 — FUTUROS (siguiente frente,folios ETF cerrado)
+## Futuros — HECHO (30/11)
+
+- 14 contratos de la captura: **todos con velas reales** (Yahoo `XX=F` / `^INDICE`).
+- 56 pruebas: 12 VALIDAR · 17 DECAY_TEST · 16 MUESTRA_CORTA · 11 DESCARTAR.
+- Doble verificacion multi-split: **6 solidos** (BRNG7 pullback, DXZ6 bos+pullback,
+  ESZ6 reversion, GCG7 pullback, HGH7 pullback) y 6 debiles.
+- No agregados a cartera: pendiente auditoria Flint + decision de Francisco.
+- Detalle: `BACKTEST_FUTUROS.md`. Hallazgo: gate de un solo split no basta.
+
+## ~~P0 — FUTUROS~~ (cerrado, reemplazado por arriba)
 
 - Francisco confirmo que los 11 ETFs SPDR de la captura eran los ultimos.
   Backtest completo: 44 pruebas, **0 VALIDAR** → capitulo ETF CERRADO.
