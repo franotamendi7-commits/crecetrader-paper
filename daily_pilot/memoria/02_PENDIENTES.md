@@ -2,9 +2,15 @@
 
 Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
 
-## P0 — Backtests de pares (Solar falló, lo hacemos nosotros)
+## P0 — Backtests de pares (resultado de Solar recuperado)
 
-- Ejecutar `PROMPT_SOLAR_QUANTFURY_CONTINUACION.md` con nuestros propios tools.
+- **Novedades**: Solar dejó `8d0c0d40` con `backtest_quantfury.py` (222 líneas)
+  y `resultados_quantfury.jsonl` (68 filas, 17 pares) antes de caer.
+- Auditoría propia: 65 DESCARTAR · 2 DECAY_TEST · 1 MUESTRA_CORTA ·
+  **0 VALIDAR** · 0 falsos (test.n=0) · gate aplicado correctamente.
+- Conclusión: **ningún par nuevo pasó**. No agregar nada a cartera.
+- Tarea restante: verificar con las capturas de Quantfury que Francisco pasó,
+  y confirmar que no falte ningún par del listado.
 - Francisco va a pasar **capturas de Quantfury**: leerlas, normalizar tickers,
   clasificar `YA_VALIDADO / PENDIENTE / SIN_VELAS / NUEVO`.
 - 17 pares pendientes con velas 1h+4h:
