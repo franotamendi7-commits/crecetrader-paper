@@ -1,9 +1,9 @@
 # 00 · ESTADO REAL DEL SISTEMA
-Generado: 2026-11-30T02:40:04Z por `checkpoint.py` — datos verificados, no recordados.
+Generado: 2026-11-30T02:56:03Z por `checkpoint.py` — datos verificados, no recordados.
 
 ## Repo
-- HEAD: `00e742bd` · rama: `crecetrader-limpio`
-- archivos sin commitear: 5
+- HEAD: `a4fb7590` · rama: `crecetrader-limpio`
+- archivos sin commitear: 21
 - `.env` en índice: NO trackeado
 - GitHub Pages HTTP: REVISAR (404/404/404)
 
