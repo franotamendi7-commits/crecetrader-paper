@@ -1168,6 +1168,15 @@
       "detectado": "2026-11-28T16:30:43Z",
       "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/DTdABF5Fggw/DTdABF5Fggw_transcript.json",
       "estado": "transcrito"
+    },
+    "P3sAcTVAgxA": {
+      "video_id": "P3sAcTVAgxA",
+      "titulo": "",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=P3sAcTVAgxA",
+      "detectado": "2026-11-30T12:25:05Z",
+      "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/P3sAcTVAgxA/P3sAcTVAgxA_transcript.json",
+      "estado": "transcrito"
     }
   }
 }

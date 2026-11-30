@@ -1,40 +1,41 @@
 {
-  "video_id": "DTmS7zDo6TE",
-  "titulo": "DICIEMBRE: Un rango para Bitcoin que MARCARÁ su HISTORIA",
-  "url": "https://www.youtube.com/watch?v=DTmS7zDo6TE",
-  "publicado": "2026-11-29T00:00:00+00:00",
-  "duracion_min": 25.0,
-  "fuente": "transcript real (1440 cues, VTT es, 1503s) + analisis DTmS7zDo6TE_analisis.json",
-  "sesgo": "RANGO LATERAL para diciembre: base 55.000, techo 67.000. Desviación arriba = venta; desviación abajo = compra. No alcista decidido.",
-  "tesis": "CreceTrader proyecta diciembre como un mes lateral en BTC, con rango 55.000-67.000 tras las caídas de octubre y noviembre. Describe el escenario base (precio cerca de 60.000 gran parte del mes, a veces abajo y mayormente arriba), una desviación bajista hacia 42.000 como escenario de riesgo, y el oro por encima de 4.000. Timeframes: Intradía (63), Weekly (17), Daily (6). Conceptos: rango (63), estructura (56), volumen (37), liquidez (9), resistencia (15), objetivo (21), divergencia (6).",
+  "video_id": "P3sAcTVAgxA",
+  "titulo": "PREPARANDO DICIEMBRE: Bitcoin aguanta los 60.000 pese a la salida",
+  "url": "https://www.youtube.com/watch?v=P3sAcTVAgxA",
+  "publicado": "2026-11-30T10:26:00+00:00",
+  "duracion_min": 23.4,
+  "fuente": "transcript real (1185 cues, VTT es, 1404s) + analisis P3sAcTVAgxA_analisis.json",
+  "sesgo": "LATERAL / RANGO 56.750-61.247. BTC aguanta 60.000 pese a salidas de ETF. Precaucion: no perseguir, esperar cierre.",
+  "tesis": "CreceTrader prepara diciembre con Bitcoin sosteniendo la zona de 60.000 a pesar de las salidas de ETF. El rango 56.750-61.247 sigue vigente: desde que hizo el calculo, el precio vuelve a 56.750 y vuelve a subir. Los ultimos 4 dias se movio entre 59.300 y 60.500. Niveles citados: 56.750 (36 menciones), 61.247 (15), 60.000/61.000/62.000 (9), 59.300-60.500, 51.585 como referencia bajista. Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6. Instrumentos: BTC 81, XAUUSD 12, ETH 9, NQ 8.",
   "niveles": [
-    {"precio": 55000, "tipo": "base del rango / compra", "detalle": "3+ menciones. 'la base será los 55,000 y el posible techo en los $67,000' (00:01)."},
-    {"precio": 67000, "tipo": "techo del rango / venta", "detalle": "18 menciones. 'será los 55,000 y el posible techo en los $67,000' (00:01)."},
-    {"precio": 60000, "tipo": "zona central esperada", "detalle": "3 menciones. 'Bitcoin cercano a niveles de los $60,000 en ocasiones por encima y probablemente arriba la mayor parte'."},
-    {"precio": 42000, "tipo": "escenario bajista / riesgo", "detalle": "3 menciones. 'nos lleve a niveles cercanos a los 42,000, no será...'."},
-    {"precio": 70000, "tipo": "referencia alcista lejana", "detalle": "3 menciones. 'Bitcoin a los 70,000 es o algo'."},
-    {"precio": 62000, "tipo": "precio promedio / referencia", "detalle": "3 menciones. 'precio promedio entre los 66 y los $62,000'."},
-    {"precio": 100000, "tipo": "referencia histórica", "detalle": "3 menciones. 'cuando todo el mundo apuntaba hacia los $100,000'."},
-    {"precio": 50000, "tipo": "referencia histórica", "detalle": "3 menciones. 'perdemos los $50,000'."},
-    {"precio": 4000, "tipo": "oro (XAUUSD)", "detalle": "3 menciones. 'el oro vuelve a niveles por encima de los 4,000'."}
+    {"precio": 56750, "tipo": "soporte / base del rango", "detalle": "36 menciones. 'desde que hice el calculo, cuando el precio llego a los 56,750' (00:01)."},
+    {"precio": 61247, "tipo": "techo del rango", "detalle": "15 menciones. 'mantenerlo enredado dentro de este contexto de los 61,247' (00:01)."},
+    {"precio": 60000, "tipo": "zona actual", "detalle": "9 menciones. 'moviendose por ahi alrededor de los 60,000, 61,000, 62,000' (00:03)."},
+    {"precio": 60527, "tipo": "referencia intradia", "detalle": "9 menciones. 'ha visitado hasta los 60,527' (00:21)."},
+    {"precio": 59300, "tipo": "bajo de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
+    {"precio": 60500, "tipo": "alto de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
+    {"precio": 62000, "tipo": "referencia", "detalle": "6 menciones. 'alrededor de los 60,000, 61,000, 62,000' (00:03)."},
+    {"precio": 51585, "tipo": "referencia bajista", "detalle": "6 menciones. 'tenemos los 51,585' (00:09)."},
+    {"precio": 59927, "tipo": "punto de partida", "detalle": "6 menciones. 'punto de partida 59,927' (00:21)."},
+    {"precio": 60493, "tipo": "referencia intradia Europa", "detalle": "6 menciones. 'ha tocado durante la jornada los 60,493' (00:21)."}
   ],
   "escenarios": [
-    {"nombre": "Rango base (más probable)", "probabilidad": "escenario base", "detalle": "BTC lateral 55.000-67.000 durante diciembre, con precio cerca de 60.000."},
-    {"nombre": "Desviación alcista", "probabilidad": "vigilada", "detalle": "Si sube de 67.000 → el canal lo toma como venta."},
-    {"nombre": "Desviación bajista", "probabilidad": "riesgo", "detalle": "Si baja de 55.000 → compra; escenario extremo hacia 42.000."}
+    {"nombre": "Rango vigente", "probabilidad": "escenario base", "detalle": "BTC oscila 56.750-61.247, con foco en la zona 60.000."},
+    {"nombre": "Ruptura de techo", "probabilidad": "vigilada", "detalle": "Si supera 61.247, cambia el contexto del rango."},
+    {"nombre": "Perdida de soporte", "probabilidad": "riesgo", "detalle": "Si cede 56.750, referencia bajista 51.585."}
   ],
   "macro": [
-    "Proyección de diciembre: rango lateral 55.000-67.000 en BTC.",
-    "Contexto: grandes caídas de octubre y noviembre en BTC, cripto, SP500 y Nasdaq.",
-    "El oro vuelve a niveles por encima de 4.000.",
-    "Timeframes citados: Intradía (63), Weekly (17), Daily (6)."
+    "Bitcoin aguanta 60.000 pese a salidas de ETF.",
+    "Preparacion de diciembre tras las caidas de octubre y noviembre.",
+    "Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6.",
+    "Instrumentos: BTC 81, oro 12, ETH 9, NQ 8."
   ],
   "frases_clave": [
-    "Diciembre será un rango, movimiento lateral, base 55.000 y techo posible 67.000.",
-    "Cualquier desviación por encima sería venta; por debajo de 55K sería compra.",
-    "Bitcoin cerca de 60.000 gran parte del mes."
+    "Bitcoin aguanta los 60.000 pese a la salida.",
+    "Desde que hice el calculo, cuando el precio llego a los 56,750 vuelve a subir.",
+    "Los ultimos 4 dias entre 59,300 y 60,500."
   ],
-  "conexion_estrategia": "El sesgo de rango lateral coincide con la estrategia RANGO_SHY que recién se agregó a cartera (detectar_rango). Refuerza no perseguir rupturas: esperar cierre de vela y operar extremes del rango con 20x y riesgo 2%. No cambia las estrategias validadas. PAPER_ONLY.",
-  "veredicto": "RANGO LATERAL DICIEMBRE — no altera la cartera. Confirma el criterio de comprar soporte / vender techo; alinea con SHY rango.",
-  "analizado_at": "2026-11-29T19:00:00Z"
+  "conexion_estrategia": "Confirma el sesgo de rango lateral del video anterior (DTmS7zDo6TE, 55k-67k). No cambia cartera. Refuerza operar extremos del rango y esperar cierre de vela. Las estrategias RANGO_SHY y pullback de GCG7/HGH7 siguen vigentes. PAPER_ONLY.",
+  "veredicto": "RANGO 56.750-61.247 — no altera la cartera. Confirma cautela y espera de cierre.",
+  "analizado_at": "2026-11-30T09:20:00Z"
 }
