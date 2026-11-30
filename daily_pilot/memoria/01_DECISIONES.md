@@ -15,6 +15,12 @@
 - Se diversifican muchos activos; se filtran después.
 - **NUNCA entra profit negativo.**
 - Toda entrega: capital $100 · riesgo 0.17% · profit% anual · DD% · veredicto.
+- **Separacion de roles (30/11)**: BACKTESTING decide si el par es real (p/null/WF).
+  RISK MANAGER decide cuanto y en que orden: **menor DD → mayor WR → mayor profit → E**.
+  "Mejor WR, menos DD, mas inversion" = GCG7 lleva la ficha principal.
+  Esta logica aplica a TODOS los pares (cripto, ETF, divisas, futuros), no solo futuros.
+- GCG7 pullback = mejor performance hasta ahora (n534, WR49.8%, E+0.534, profit+20.28%, DD3.74%).
+  Prompt Risk Manager: `PROMPT_RISK_MANAGER_20261130.md`.
 - Si DD × riesgo > 100% del capital → sacar el par automáticamente.
   `DXZ6 pullback` (DD 142%) sacado el 30/11 pendiente de auditoría de Flint.
 
