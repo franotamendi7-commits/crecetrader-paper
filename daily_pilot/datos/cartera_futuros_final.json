@@ -1,0 +1,90 @@
+[
+  {
+    "par": "GCG7",
+    "est": "pullback",
+    "profit": 20.28,
+    "dd": 3.74,
+    "score": 5.42,
+    "seeds": 20,
+    "nota": "COND test.n=20",
+    "peso": 2.71,
+    "capital": 27.3
+  },
+  {
+    "par": "RTYZ6",
+    "est": "reversion",
+    "profit": 5.53,
+    "dd": 2.72,
+    "score": 2.03,
+    "seeds": 12,
+    "nota": "OK",
+    "peso": 2.03,
+    "capital": 20.4
+  },
+  {
+    "par": "HGH7",
+    "est": "pullback",
+    "profit": 14.44,
+    "dd": 3.91,
+    "score": 3.69,
+    "seeds": 20,
+    "nota": "COND split60/40=0.013",
+    "peso": 1.845,
+    "capital": 18.6
+  },
+  {
+    "par": "PLF7",
+    "est": "pullback",
+    "profit": 6.33,
+    "dd": 6.63,
+    "score": 0.95,
+    "seeds": 18,
+    "nota": "OK",
+    "peso": 0.95,
+    "capital": 9.6
+  },
+  {
+    "par": "BRNG7",
+    "est": "pullback",
+    "profit": 3.69,
+    "dd": 4.25,
+    "score": 0.87,
+    "seeds": 18,
+    "nota": "OK",
+    "peso": 0.87,
+    "capital": 8.8
+  },
+  {
+    "par": "ZWH7",
+    "est": "bos",
+    "profit": 2.51,
+    "dd": 3.21,
+    "score": 0.78,
+    "seeds": 15,
+    "nota": "OK",
+    "peso": 0.78,
+    "capital": 7.9
+  },
+  {
+    "par": "RBF7",
+    "est": "bos",
+    "profit": 1.8,
+    "dd": 4.44,
+    "score": 0.41,
+    "seeds": 11,
+    "nota": "OK",
+    "peso": 0.41,
+    "capital": 4.1
+  },
+  {
+    "par": "DXZ6",
+    "est": "bos",
+    "profit": 5.36,
+    "dd": 7.92,
+    "score": 0.68,
+    "seeds": 13,
+    "nota": "DEBIL 13/20",
+    "peso": 0.34,
+    "capital": 3.3
+  }
+]
