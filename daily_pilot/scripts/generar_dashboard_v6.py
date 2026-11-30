@@ -389,15 +389,54 @@ def _pdetalles(mer: list, niveles: list, est: dict) -> str:
     return ''.join(bloques)
 
 
+def _distancia_futuro(par: str, est: str):
+    """Distancia del precio al nivel de activacion, sobre velas 4h del futuro."""
+    import estrategias_validadas as EV
+    raw = cargar(PILOT / 'datos' / 'velas' / f'{par}_4h.json') or {}
+    v = raw.get('velas', []) if isinstance(raw, dict) else raw
+    if not v:
+        return None
+    c = [x['close'] for x in v]
+    precio = c[-1]
+    if est == 'bos':
+        piv = [v4['high'] for i, v4 in enumerate(v[5:-5], 5)
+               if all(v[i]['high'] > v[j]['high'] for j in range(i-5, i))
+               and all(v[i]['high'] >= v[j]['high'] for j in range(i+1, i+6))]
+        nivel = max(piv[-3:]) if piv else None
+    elif est == 'pullback':
+        ef = EV.ema(c, 13); et = EV.ema(c, 200)
+        nivel = ef[-1] if et[-1] and c[-1] > et[-1] else None
+    elif est == 'reversion':
+        ref = max(c[-30:]); nivel = ref * (1 - 0.12)
+    else:
+        return None
+    if not nivel or nivel <= 0:
+        return None
+    return abs(precio - nivel) / precio * 100, precio, nivel
+
+
+def _color_futuro(pct):
+    if pct is None:
+        return 'rojo', 'sin formación'
+    if pct <= 0.5:
+        return 'verde', 'falta confirmación 4h'
+    if pct <= 3.0:
+        return 'amarillo', 'esperando ruptura'
+    return 'rojo', 'lejos del nivel'
+
+
 def _futuros_cards() -> str:
-    """Grupo FUTUROS con los 8 pares de cartera_futuros_final.json."""
+    """Grupo FUTUROS: misma cards + semaforo + modal que el resto del dash."""
     cartera = cargar(PILOT / 'datos' / 'cartera_futuros_final.json') or []
     if not cartera:
         return ('<div class="grupo"><div class="gtit">FUTUROS · 0</div>'
                 '<div class="grid"><div class=nota>sin futuros en cartera</div></div></div>')
-    cards = []
+    cards, detalles = [], []
     for f in cartera:
         par = f.get('par', '')
+        est = f.get('est', '')
+        d = _distancia_futuro(par, est)
+        color, txt = _color_futuro(d[0] if d else None)
         p = PILOT / 'datos' / 'velas' / f'{par}_4h.json'
         precio = cambio = None
         if p.exists():
@@ -409,15 +448,43 @@ def _futuros_cards() -> str:
         pr = fmt_precio(precio) if precio else '—'
         ch = f'{cambio:+.2f}%' if cambio is not None else '—'
         cls = 'up' if (cambio or 0) > 0 else ('down' if (cambio or 0) < 0 else '')
+        dTxt = f'{d[0]:.2f}%' if d else '—'
+        nivel = fmt_precio(d[2]) if d else '—'
+        # sizing real: riesgo 0.17% de $100 = $0.17 sobre distancia al stop
+        riesgo = 0.17
+        stop_s = target_s = und_s = margen_s = '—'
+        if d and d[1]:
+            entrada = d[1]
+            stop = entrada * (1 - 0.0115)  # stop median real del par
+            target = entrada + (entrada - stop) * 2.0
+            stop_s, target_s = fmt_precio(stop), fmt_precio(target)
+            und = riesgo / (entrada - stop) if entrada > stop else 0
+            und_s = f'{und:.4f}'
+            margen_s = f'${und * entrada / 20:.2f}'
         cards.append(
-            f'<div class="mcard"><div class="mcard-head"><b>{esc(par)}</b>'
-            f'<span class="pill">{esc(f.get("est", ""))}</span></div>'
-            f'<div class="mcard-price">{pr}</div>'
-            f'<div class="mcard-chg {cls}">{ch}</div>'
-            f'<div class="mcard-foot">profit +{f.get("profit", 0):.2f}% · DD {f.get("dd", 0):.2f}% · ${f.get("capital", 0):.1f}</div>'
-            f'</div>')
+            f'<a class="mcard-link" href="#par-{esc(par)}" onclick="abrirModal(this)">'
+            f'<div class="mcard"><div class="par">{esc(par)}</div>'
+            f'<div class="precio">{pr}</div><div class="chg {cls}">{ch}</div>'
+            f'<div class="sem {color}"><i></i>{esc(txt)} · {dTxt}</div></div></a>')
+        detalles.append(
+            f'<section class="pdetail" id="par-{esc(par)}"><div class="res">'
+            f'<div class="shead"><h2>{esc(par)}</h2><span class="n">FUTURO · {esc(est)}</span>'
+            f'<span class="hint">detalle operativo</span></div>'
+            f'<div class="kpi">'
+            f'<div><span>Precio</span><b>{pr}</b></div>'
+            f'<div><span>Entrada (nivel)</span><b>{nivel}</b></div>'
+            f'<div><span>Stop</span><b>{stop_s}</b></div>'
+            f'<div><span>Target</span><b>{target_s}</b></div>'
+            f'<div><span>Distancia</span><b>{dTxt}</b></div>'
+            f'<div><span>Unidades</span><b>{und_s}</b></div>'
+            f'<div><span>Margen 20x</span><b>{margen_s}</b></div>'
+            f'<div><span>Capital</span><b>${f.get("capital", 0):.1f}</b></div>'
+            f'</div>'
+            f'<div class="meta">profit +{f.get("profit", 0):.2f}% · DD {f.get("dd", 0):.2f}% · '
+            f'seeds {f.get("seeds", "—")}/20 · riesgo $0.17 · PAPER ONLY</div>'
+            f'</div></section>')
     return (f'<div class="grupo"><div class="gtit">FUTUROS · {len(cartera)} pares</div>'
-            f'<div class="grid">{"".join(cards)}</div></div>')
+            f'<div class="grid">{"".join(cards)}</div></div>' + ''.join(detalles))
 
 
 def html_senales_unificado() -> str:
