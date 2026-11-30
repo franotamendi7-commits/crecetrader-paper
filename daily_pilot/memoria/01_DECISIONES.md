@@ -8,6 +8,14 @@
 - Hermes = análisis y decisiones. Flint = auditoría de lectura.
 - Francisco autoriza cada paso; no mover cartera sin su OK.
 
+## ESTÁNDAR DE RESULTADOS (OBLIGATORIO, 30/11)
+
+- Capital de referencia: **$100**. Objetivo: **20% de profit anual**.
+- Toda entrega de resultados incluye: capital $100 · profit% anual · DD% · veredicto.
+- **Autorizar solo si profit positivo.**
+- Si DD × riesgo > 100% del capital → sacar el par automáticamente.
+  `DXZ6 pullback` (DD 142%) sacado el 30/11 pendiente de auditoría de Flint.
+
 ## Reglas duras
 
 - **PAPER_ONLY**: ninguna corrida abre/cierra operaciones reales.
