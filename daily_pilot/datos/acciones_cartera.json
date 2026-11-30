@@ -1,0 +1,138 @@
+[
+  {
+    "par": "AAPL",
+    "est": "pullback",
+    "profit": 4.7,
+    "dd": 1.87,
+    "wr": 47.3,
+    "E": 0.504,
+    "score": 2.51,
+    "seeds": 17,
+    "splits": [
+      0.188,
+      0.431,
+      0.386
+    ],
+    "estado": "OK",
+    "capital": 19.7
+  },
+  {
+    "par": "PSX",
+    "est": "pullback",
+    "profit": 3.13,
+    "dd": 1.53,
+    "wr": 46.6,
+    "E": 0.427,
+    "score": 2.05,
+    "seeds": 16,
+    "splits": [
+      0.345,
+      0.154,
+      0.227
+    ],
+    "estado": "OK",
+    "capital": 16.1
+  },
+  {
+    "par": "VLO",
+    "est": "pullback",
+    "profit": 3.41,
+    "dd": 1.7,
+    "wr": 47.7,
+    "E": 0.44,
+    "score": 2.01,
+    "seeds": 19,
+    "splits": [
+      0.522,
+      0.568,
+      0.909
+    ],
+    "estado": "OK",
+    "capital": 15.8
+  },
+  {
+    "par": "TSM",
+    "est": "pullback",
+    "profit": 4.27,
+    "dd": 2.38,
+    "wr": 47.5,
+    "E": 0.432,
+    "score": 1.79,
+    "seeds": 18,
+    "splits": [
+      0.6,
+      0.667,
+      0.435
+    ],
+    "estado": "OK",
+    "capital": 14.1
+  },
+  {
+    "par": "MSFT",
+    "est": "pullback",
+    "profit": 3.2,
+    "dd": 2.38,
+    "wr": 51.2,
+    "E": 0.536,
+    "score": 1.34,
+    "seeds": 19,
+    "splits": [
+      0.457,
+      0.545,
+      0.545
+    ],
+    "estado": "OK",
+    "capital": 10.5
+  },
+  {
+    "par": "TMO",
+    "est": "bos",
+    "profit": 1.7,
+    "dd": 1.43,
+    "wr": 61.4,
+    "E": 0.237,
+    "score": 1.19,
+    "seeds": 14,
+    "splits": [
+      0.328,
+      0.328,
+      0.397
+    ],
+    "estado": "OK",
+    "capital": 9.3
+  },
+  {
+    "par": "NOW",
+    "est": "pullback",
+    "profit": 2.92,
+    "dd": 2.72,
+    "wr": 50.6,
+    "E": 0.519,
+    "score": 1.07,
+    "seeds": 18,
+    "splits": [
+      1.25,
+      1.25,
+      1.286
+    ],
+    "estado": "OK",
+    "capital": 8.4
+  },
+  {
+    "par": "CRWD",
+    "est": "pullback",
+    "profit": 2.13,
+    "dd": 2.72,
+    "wr": 42.1,
+    "E": 0.263,
+    "score": 0.78,
+    "seeds": 15,
+    "splits": [
+      0.098,
+      0.5,
+      0.304
+    ],
+    "estado": "OK",
+    "capital": 6.1
+  }
+]
