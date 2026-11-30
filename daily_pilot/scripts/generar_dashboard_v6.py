@@ -415,6 +415,25 @@ def _distancia_futuro(par: str, est: str):
     return abs(precio - nivel) / precio * 100, precio, nivel
 
 
+def _plan_futuro(par: str, est: str):
+    """Plan REAL del backtest: ultima señal del detector con entry/stop/target."""
+    import backtest_etfs3 as T
+    v = T.cargar_velas(par, '4h')
+    if not v:
+        return None
+    sig = T.get_signals(est, v)
+    if not sig:
+        return None
+    s = sig[-1]
+    entry, stop, target = s['entry'], s['stop'], s['target']
+    if not (entry > stop > 0):
+        return None
+    dist = abs(v[-1]['close'] - entry) / v[-1]['close'] * 100
+    return {'entry': entry, 'stop': stop, 'target': target,
+            'dist': dist, 'R': (target - entry) / (entry - stop),
+            'precio': v[-1]['close']}
+
+
 def _color_futuro(pct):
     if pct is None:
         return 'rojo', 'sin formación'
@@ -435,8 +454,9 @@ def _futuros_cards() -> str:
     for f in cartera:
         par = f.get('par', '')
         est = f.get('est', '')
-        d = _distancia_futuro(par, est)
-        color, txt = _color_futuro(d[0] if d else None)
+        plan = _plan_futuro(par, est)
+        pct = plan['dist'] if plan else None
+        color, txt = _color_futuro(pct)
         seeds = f.get('seeds', 0)
         # Un semaforo verde NO implica señal confiable: mostrar robustez real.
         if color == 'verde' and seeds < 15:
@@ -454,17 +474,16 @@ def _futuros_cards() -> str:
         pr = fmt_precio(precio) if precio else '—'
         ch = f'{cambio:+.2f}%' if cambio is not None else '—'
         cls = 'up' if (cambio or 0) > 0 else ('down' if (cambio or 0) < 0 else '')
-        dTxt = f'{d[0]:.2f}%' if d else '—'
-        nivel = fmt_precio(d[2]) if d else '—'
-        # sizing real: riesgo 0.17% de $100 = $0.17 sobre distancia al stop
+        dTxt = f'{pct:.2f}%' if pct is not None else '—'
+        nivel = fmt_precio(plan['entry']) if plan else '—'
+        # Plan REAL del backtest: stop/target del detector, sizing sobre esa distancia.
         riesgo = 0.17
-        stop_s = target_s = und_s = margen_s = '—'
-        if d and d[1]:
-            entrada = d[1]
-            stop = entrada * (1 - 0.0115)  # stop median real del par
-            target = entrada + (entrada - stop) * 2.0
+        stop_s = target_s = und_s = margen_s = R_s = '—'
+        if plan:
+            entrada, stop, target = plan['entry'], plan['stop'], plan['target']
             stop_s, target_s = fmt_precio(stop), fmt_precio(target)
-            und = riesgo / (entrada - stop) if entrada > stop else 0
+            R_s = f'{plan["R"]:.2f}R'
+            und = riesgo / (entrada - stop)
             und_s = f'{und:.4f}'
             margen_s = f'${und * entrada / 20:.2f}'
         cards.append(
@@ -482,6 +501,7 @@ def _futuros_cards() -> str:
             f'<div><span>Stop</span><b>{stop_s}</b></div>'
             f'<div><span>Target</span><b>{target_s}</b></div>'
             f'<div><span>Distancia</span><b>{dTxt}</b></div>'
+            f'<div><span>R objetivo</span><b>{R_s}</b></div>'
             f'<div><span>Unidades</span><b>{und_s}</b></div>'
             f'<div><span>Margen 20x</span><b>{margen_s}</b></div>'
             f'<div><span>Capital</span><b>${f.get("capital", 0):.1f}</b></div>'
@@ -570,7 +590,12 @@ def main() -> int:
         import re as _re
         mp = _re.search(r'p\s*=\s*([0-9.]+)', nota)
         pv = float(mp.group(1)) if mp else None
-        fragile = (pv is not None and pv >= 0.04) or (pares.get('acierto_pct') == 100.0)
+        # Si no se puede leer p de la nota, NO otorgar verde (fail-safe).
+        if pv is None:
+            s['color'] = 'amarillo'
+            s['estado'] = 'cerca · fiabilidad no verificada'
+            continue
+        fragile = pv >= 0.04 or (pares.get('acierto_pct') == 100.0)
         if ok is not None and ok < 15 or fragile:
             motivo = f'p={pv:.3f}' if pv is not None else f'{ok}/20'
             s['color'] = 'amarillo'
