@@ -13,7 +13,9 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
   profit>0 (20% es ejemplo). DXZ6 pullback SACADO por DD 142%.
 - **Risk Manager**: prompt listo `PROMPT_RISK_MANAGER_20261130.md`.
   Prioridad GCG7 (mejor performance). Aplicar criterio a todos los pares.
-- Pendiente: veredicto Flint sobre los 6 candidatos futuros.
+- Flint respondio: P1 era falso positivo (dos pipelines), resuelto en
+  `RESPUESTA_FLINT_FUTUROS_20261130.md`. GCG7 titular confirmado (20/20 seeds).
+  ESZ6 reversion NO usar (5/20 = ruido). NO migrar VPS.
   Ver `01_DECISIONES.md` y `datos/profit_estandar_100usd.md`.
 - Detalle: `BACKTEST_FUTUROS.md`. Hallazgo: gate de un solo split no basta.
 

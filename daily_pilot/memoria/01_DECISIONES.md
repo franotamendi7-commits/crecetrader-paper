@@ -19,7 +19,14 @@
   RISK MANAGER decide cuanto y en que orden: **menor DD → mayor WR → mayor profit → E**.
   "Mejor WR, menos DD, mas inversion" = GCG7 lleva la ficha principal.
   Esta logica aplica a TODOS los pares (cripto, ETF, divisas, futuros), no solo futuros.
-- GCG7 pullback = mejor performance hasta ahora (n534, WR49.8%, E+0.534, profit+20.28%, DD3.74%).
+- GCG7 pullback = mejor performance hasta ahora (n534, WR49.8%, E+0.534, profit+20.28%, DD3.74%)
+  Y mejor robustez: p<0.05 en 20/20 semillas. Es el titular.
+- P1 de Flint (p no reproducible) resuelto: comparó dos pipelines distintos
+  (backtest_quantfury 20sem vs backtest_etfs3 2sem). Con el correcto reproduce
+  p=0.000 exacto; con 20 seeds: GCG7 20/20, HGH7 20/20, DXZ6pull 19/20,
+  BRNG7 18/20, DXZ6bos 13/20 (debil), ESZ6rev 5/20 (ruido, NO usar).
+- NO migrar a VPS: no es recomendacion tecnica, era opcion heredada del prompt
+  de Flint. Requiere autorizacion expresa. Seguimos local.
   Prompt Risk Manager: `PROMPT_RISK_MANAGER_20261130.md`.
 - Si DD × riesgo > 100% del capital → sacar el par automáticamente.
   `DXZ6 pullback` (DD 142%) sacado el 30/11 pendiente de auditoría de Flint.
