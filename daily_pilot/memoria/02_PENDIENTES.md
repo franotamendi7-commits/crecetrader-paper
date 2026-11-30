@@ -2,7 +2,21 @@
 
 Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
 
-## P0 — Backtests de pares (resultado de Solar recuperado)
+## P0 — FUTUROS (siguiente frente,folios ETF cerrado)
+
+- Francisco confirmo que los 11 ETFs SPDR de la captura eran los ultimos.
+  Backtest completo: 44 pruebas, **0 VALIDAR** → capitulo ETF CERRADO.
+  Detalle: `BACKTEST_ETFS_SPDR.md`.
+- Siguiente: **futuros**. Francisco va a pasar los pares; verificar velas
+  antes de correr. Si no hay velas reales → NO hacemos futuros, pasamos a acciones.
+- **Verificacion preventiva 30/11 (YA HECHA, no repetir)**: Yahoo SI da velas
+  reales de futuros con simbolos `XX=F`. ES=NQ=CL=GC=F probados:
+  4h ~3.700 velas, 1h ~13.700, rango 2024-07-09..2026-11-29.
+  Integridad OK: gaps 4h (3552) y 48h fin de semana (109),
+  precios validos, solo 8-12 velas con volumen cero.
+- No asumir que todos los simbolos funcionan: verificar par por par.
+
+## Backtests de pares (resultado de Solar recuperado)
 
 - **Novedades**: Solar dejó `8d0c0d40` con `backtest_quantfury.py` (222 líneas)
   y `resultados_quantfury.jsonl` (68 filas, 17 pares) antes de caer.
@@ -11,6 +25,8 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
 - Conclusión: **ningún par nuevo pasó**. No agregar nada a cartera.
 - Tarea restante: verificar con las capturas de Quantfury que Francisco pasó,
   y confirmar que no falte ningún par del listado.
+- **Captura SPDR procesada**: 11 ETFs (XLB/XLC/XLE/XLF/XLI/XLK/XLP/XLRE/XLU/XLV/XLY),
+  44 pruebas, 0 VALIDAR. Ya cerrado.
 - Francisco va a pasar **capturas de Quantfury**: leerlas, normalizar tickers,
   clasificar `YA_VALIDADO / PENDIENTE / SIN_VELAS / NUEVO`.
 - 17 pares pendientes con velas 1h+4h:
