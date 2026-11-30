@@ -11,8 +11,10 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
 - No agregados a cartera: pendiente auditoria Flint + decision de Francisco.
 - **REGLA NUEVA 30/11**: estandar capital $100 / riesgo 0.17% / entra todo
   profit>0 (20% es ejemplo). DXZ6 pullback SACADO por DD 142%.
-- **Risk Manager**: prompt listo `PROMPT_RISK_MANAGER_20261130.md`.
-  Prioridad GCG7 (mejor performance). Aplicar criterio a todos los pares.
+- **Risk Manager HECHO por Hermes**: `RISK_MANAGER_FUTUROS.md`.
+  Score=profit/DD + robustez null + WR + E. Sizing=0.17/stop%.
+  Asignación: GCG7 $35 · HGH7 $20 · ESZ6 $15 · BRNG7 $12 · DXZ6bos $10 · FCEZ6 $8 = $100.
+  Usuario autorizó PASAR MAS FUTUROS: mismo procedimiento, sin preguntar.
 - Flint respondio: P1 era falso positivo (dos pipelines), resuelto en
   `RESPUESTA_FLINT_FUTUROS_20261130.md`. GCG7 titular confirmado (20/20 seeds).
   ESZ6 reversion NO usar (5/20 = ruido). NO migrar VPS.
