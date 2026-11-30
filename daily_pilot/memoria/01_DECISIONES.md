@@ -10,9 +10,11 @@
 
 ## ESTÁNDAR DE RESULTADOS (OBLIGATORIO, 30/11)
 
-- Capital de referencia: **$100**. Objetivo: **20% de profit anual**.
-- Toda entrega de resultados incluye: capital $100 · profit% anual · DD% · veredicto.
-- **Autorizar solo si profit positivo.**
+- Capital de referencia: **$100**. Riesgo fijo: **0.17%**.
+- **20% es ejemplo, NO requisito.** Entra todo par con profit > 0 aunque sea 0.45%.
+- Se diversifican muchos activos; se filtran después.
+- **NUNCA entra profit negativo.**
+- Toda entrega: capital $100 · riesgo 0.17% · profit% anual · DD% · veredicto.
 - Si DD × riesgo > 100% del capital → sacar el par automáticamente.
   `DXZ6 pullback` (DD 142%) sacado el 30/11 pendiente de auditoría de Flint.
 
