@@ -15,7 +15,13 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
   Score=profit/DD + robustez null + WR + E. Sizing=0.17/stop%.
   Asignación: GCG7 $35 · HGH7 $20 · ESZ6 $15 · BRNG7 $12 · DXZ6bos $10 · FCEZ6 $8 = $100.
   - Usuario autorizó PASAR MAS FUTUROS: mismo procedimiento, sin preguntar.
-  - **FUTUROS CERRADO 30/11**: 27 contratos únicos, 8 en cartera final.
+  - **PENDIENTE MENOR (git)**: historial divergido entre `harnesstata` (9f86e87a)
+  y `crecetrader-paper` (8a275194) por doble pushurl + timeouts HTTP 408 de GitHub.
+  El CONTENIDO está sincronizado por API (video + futuros en el link, HTTP 200).
+  Alinear con un force-push puntual cuando GitHub responda. No bloquea nada.
+- **VIDEO VIGENTE 30/11**: `P3sAcTVAgxA` (PREPARANDO DICIEMBRE, rango 56.750-61.247).
+  Dash regenerado con grupo FUTUROS · 8 pares. Generador v6 con `_futuros_cards()`.
+- **FUTUROS CERRADO 30/11**: 27 contratos únicos, 8 en cartera final.
     `CIERRE_FUTUROS.md` + `datos/cartera_futuros_final.json/.html`.
     Cartera: GCG7 $27.3 · RTYZ6 $20.4 · HGH7 $18.6 · PLF7 $9.6 · BRNG7 $8.8 ·
     ZWH7bos $7.9 · RBF7 $4.1 · DXZ6bos $3.3 = $100 exactos.

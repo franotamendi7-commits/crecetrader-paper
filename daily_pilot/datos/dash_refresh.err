@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 680, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 553, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 437, in _futuros_cards
+    d = _distancia_futuro(par, est)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 398, in _distancia_futuro
+    c = [x['close'] for x in v]
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 398, in <listcomp>
+    c = [x['close'] for x in v]
+         ~^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
