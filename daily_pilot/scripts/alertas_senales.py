@@ -69,7 +69,8 @@ def construir() -> list[str]:
             valida = o.get('valida')
             if valida is False:
                 continue
-            if valida is None and not (o.get('congelado') or o.get('congelada')):
+            # Siempre exigir plan congelado, incluso si valida=True (fix P2 Flint).
+            if not (o.get('congelado') or o.get('congelada')):
                 continue
             key = f"{o.get('par')}-{o.get('senal_ts')}"
             if key in vistos:
