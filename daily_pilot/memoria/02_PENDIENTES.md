@@ -23,7 +23,9 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
     **ACCIONES — EN CURSO**: "casi 2000" = 1.936 acciones en el listado (no capital).
     Se procesan POR LOTES con el mismo pipeline. Lote 1 (14 visibles de la captura)
     cerrado: 56 pruebas → 4 OK (AAPL, A, AALB). Detalle: `ACCIONES_LOTE1.md`.
-    Faltan ~1.922 acciones. Sufijos Yahoo para no-US: 8TRA.DE, A5G.IR, AALB.AS, ABCB4.SA.
+    Lote 2 cerrado: 52 pruebas → 1 OK (ABN pullback +4.55%, DD 3.91%).
+  AC ambiguo resuelto por pais (AC_MX Arca, AC_PA Accor); ABI SIN_VELAS.
+  Acumulado acciones: AAPL, A, AALB, ABN = 4. Faltan ~1.908.
 - Flint respondio: P1 era falso positivo (dos pipelines), resuelto en
   `RESPUESTA_FLINT_FUTUROS_20261130.md`. GCG7 titular confirmado (20/20 seeds).
   ESZ6 reversion NO usar (5/20 = ruido). NO migrar VPS.
