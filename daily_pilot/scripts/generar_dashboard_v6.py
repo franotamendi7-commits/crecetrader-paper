@@ -437,6 +437,12 @@ def _futuros_cards() -> str:
         est = f.get('est', '')
         d = _distancia_futuro(par, est)
         color, txt = _color_futuro(d[0] if d else None)
+        seeds = f.get('seeds', 0)
+        # Un semaforo verde NO implica señal confiable: mostrar robustez real.
+        if color == 'verde' and seeds < 15:
+            color, txt = 'amarillo', f'cerca PERO débil {seeds}/20'
+        elif color == 'verde':
+            txt = f'cerca · robusto {seeds}/20'
         p = PILOT / 'datos' / 'velas' / f'{par}_4h.json'
         precio = cambio = None
         if p.exists():
@@ -547,6 +553,30 @@ def main() -> int:
     _sp = [(p if p in DIVISAS_NOMBRES | ETFS_NOMBRES else p.replace('USDT',''), e['clave'])
            for e in _carga.get('estrategias',[]) for p in e.get('pares',[])]
     sem = {s['par']: s for s in semaforo_calcular(_sp)}
+    # Un verde por cercania no implica señal fiable: cross-check con semillas
+    # del par en cartera_mixta (seeds como '18/20' o número).
+    for pares in _carga.get('pares', []) or []:
+        raw_par = pares.get('par', '')
+        clave_par = raw_par.replace('USDT', '')   # cartera usa LINKUSDT, semáforo LINK
+        s = sem.get(clave_par)
+        if not s or s.get('color') != 'verde':
+            continue
+        raw = str(pares.get('seeds') or '')
+        try:
+            ok = int(raw.split('/')[0]) if '/' in raw else int(raw)
+        except Exception:
+            ok = None
+        nota = str(pares.get('nota') or '')
+        import re as _re
+        mp = _re.search(r'p\s*=\s*([0-9.]+)', nota)
+        pv = float(mp.group(1)) if mp else None
+        fragile = (pv is not None and pv >= 0.04) or (pares.get('acierto_pct') == 100.0)
+        if ok is not None and ok < 15 or fragile:
+            motivo = f'p={pv:.3f}' if pv is not None else f'{ok}/20'
+            s['color'] = 'amarillo'
+            s['estado'] = f'cerca PERO frágil ({motivo})'
+        elif ok is not None:
+            s['estado'] = f'cerca · robusto {ok}/20'
     orden = {'verde':0,'amarillo':1,'rojo':2}
     def key(x):
         s = sem.get(x['par'], {})
