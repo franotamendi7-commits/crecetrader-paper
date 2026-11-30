@@ -2,62 +2,60 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "VIDEO NUEVO ANALIZADO",
-  "ultima_revision": "2026-11-29T20:47:29Z",
+  "estado": "SIN VIDEO NUEVO",
+  "ultima_revision": "2026-11-29T22:47:32Z",
   "deteccion_at": "2026-11-28T16:30:43Z",
   "analisis_at": "2026-11-28T23:54:43Z",
   "video": {
-    "video_id": "DTmS7zDo6TE",
-    "titulo": "DICIEMBRE: Un rango para Bitcoin que MARCARÁ su HISTORIA",
-    "url": "https://www.youtube.com/watch?v=DTmS7zDo6TE",
-    "publicado": "2026-11-29T00:00:00+00:00",
-    "fuente": "busqueda web (RSS aun no refleja el video)"
+    "video_id": "DTdABF5Fggw",
+    "titulo": "Bitcoin: el suelo de los 56.750 aguanta… pero aún falta algo",
+    "url": "https://www.youtube.com/watch?v=DTdABF5Fggw",
+    "publicado": "2026-11-28T14:00:39+00:00",
+    "fuente": "RSS CreceTrader"
   },
   "situacion": {
-    "frase": "Último análisis real: DTdABF5Fggw · 1375 cues · instrumentos ['BTC', 'NQ', 'XAUUSD', 'ETH']",
+    "frase": "Último análisis real: DTmS7zDo6TE · 1440 cues · instrumentos ['BTC', 'XAUUSD']",
     "instrumento": [
       "BTC",
-      "NQ",
-      "XAUUSD",
-      "ETH"
+      "XAUUSD"
     ],
     "temporalidad": "NO DISPONIBLE",
     "evidencia": {
-      "video_id": "DTdABF5Fggw",
-      "analizado_at": "2026-11-28T23:54:43Z",
-      "sha256_transcript": "8c73340a84e284e70f1f07570febc3e51985f4514a54c78f3edff65f0c67105d"
+      "video_id": "DTmS7zDo6TE",
+      "analizado_at": "2026-11-29T21:27:04Z",
+      "sha256_transcript": "ca4db0da9fe2197baf33666def5308736bce39685821a4d6c487debff368c1fe"
     },
     "limitaciones": [
       "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
       "Los numeros provienen de la transcripcion; no contrastados con feed.",
       "No se infirieron niveles: solo se transcribio lo dicho."
     ],
-    "fuente": "analisis/DTdABF5Fggw_analisis.json"
+    "fuente": "analisis/DTmS7zDo6TE_analisis.json"
   },
   "escenarios": {
-    "video_id": "DTdABF5Fggw",
+    "video_id": "DTmS7zDo6TE",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "macro": {
-    "video_id": "DTdABF5Fggw",
+    "video_id": "DTmS7zDo6TE",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "ultimo_analizado": {
-    "video_id": "DTdABF5Fggw",
-    "analizado_at": "2026-11-28T23:54:43Z",
-    "n_cues": 1375,
-    "sha256_transcript": "8c73340a84e284e70f1f07570febc3e51985f4514a54c78f3edff65f0c67105d",
-    "archivo": "daily_pilot/analisis/DTdABF5Fggw_analisis.json"
+    "video_id": "DTmS7zDo6TE",
+    "analizado_at": "2026-11-29T21:27:04Z",
+    "n_cues": 1440,
+    "sha256_transcript": "ca4db0da9fe2197baf33666def5308736bce39685821a4d6c487debff368c1fe",
+    "archivo": "daily_pilot/analisis/DTmS7zDo6TE_analisis.json"
   },
   "errores": [],
   "ultimo_analisis_completo": {
-    "video_id": "DTdABF5Fggw",
-    "analizado_at": "2026-11-28T23:54:43Z",
-    "n_cues": 1375,
-    "sha256_transcript": "8c73340a84e284e70f1f07570febc3e51985f4514a54c78f3edff65f0c67105d",
-    "archivo": "daily_pilot/analisis/DTdABF5Fggw_analisis.json"
+    "video_id": "DTmS7zDo6TE",
+    "analizado_at": "2026-11-29T21:27:04Z",
+    "n_cues": 1440,
+    "sha256_transcript": "ca4db0da9fe2197baf33666def5308736bce39685821a4d6c487debff368c1fe",
+    "archivo": "daily_pilot/analisis/DTmS7zDo6TE_analisis.json"
   },
   "escenarios_estado": null,
   "n_cues": 1440,

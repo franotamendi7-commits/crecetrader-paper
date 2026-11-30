@@ -1,0 +1,44 @@
+# 01 · DECISIONES TOMADAS (no re-decidir)
+
+## Modalidad de trabajo — 29/11/2026
+
+- **Solar descartado** por el usuario: se cae, no entiende contexto, Nous falla.
+  Los backtests los hacemos **nosotros** con el prompt
+  `PROMPT_SOLAR_QUANTFURY_CONTINUACION.md`.
+- Hermes = análisis y decisiones. Flint = auditoría de lectura.
+- Francisco autoriza cada paso; no mover cartera sin su OK.
+
+## Reglas duras
+
+- **PAPER_ONLY**: ninguna corrida abre/cierra operaciones reales.
+- Gate de backtest: `n>=20`, `p<0.05`, `test.n>=20`, `test.E>0`.
+  Si no → `DECAY_TEST`, nunca `VALIDAR`. `test.n=0` con `E=0.0` es default, no evidencia.
+- Riesgo scale-in: **2%** (no 1%, no 5%). Máximo 2% por operación salvo BTC/ETH.
+- Apalancamiento Quantfury: **20x**. Cambia margen, no riesgo.
+- Yahoo/Binance = fuente de velas. TradingView = solo confluencia
+  (API no oficial, 429 persistente, sin login).
+- Repo público limpio `crecetrader-paper`; secretos en `~/.hermes/.env`, nunca en repo.
+
+## Alta de SHY (29/11)
+
+- Elegida como **único** VALIDAR de 44 pruebas ETF tanda 3.
+- Doble verificación: 15/20 semillas con p<0.05, 3 WF splits positivos.
+- Entró con `rango_shy` (`detectar_rango`), **no** con la reversion `caida/rebote`.
+- Riesgo 2%, salida **full** para que el journal calce con el backtest.
+- Condición: si el split 80/20 (`test.E=+0.145`) se deteriora en forward → salir.
+
+## Decisiones de otros pares (no reintentar)
+
+- mean-reversion BTC/ETH: descartada (ruido, WF negativo).
+- short espejo scale-in: descartado.
+- Filtro Jue+Vie+Sáb: descartado (null correction dio RUIDO).
+- Reversión semanal ARB/XRP: reserva, multi-seed 5/8 y 4/8 → no incorporar.
+- INJ pullback: reserva (degradación 98% en test).
+- DOGE scalein: descartado (p=0.17).
+- SLV: ya validado en BOS en tanda 2, no recorrer salvo pedido explícito.
+
+## Cambio de modelo Hermes (resuelto)
+
+- Rate limit Nous 429 → default `upstage/solar-mini4:free`, fallback
+  `stepfun/step-3.7-flash:free`. Después el usuario pidió volver a hy4 en
+  esta sesión. El modelo default para sesiones nuevas sigue siendo solar.
