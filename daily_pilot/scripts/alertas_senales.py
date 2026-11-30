@@ -63,6 +63,14 @@ def construir() -> list[str]:
         ops = j.get('operaciones') or []
         vistos = set(estado.get(nombre, []))
         for o in ops:
+            # FIX 30/11: señales invalidas (DOGE: entrada no coincide con vela
+            # cerrada) nunca deben ir a Discord ni marcarse como vistas.
+            # Si el campo 'valida' no existe, exigir plan congelado.
+            valida = o.get('valida')
+            if valida is False:
+                continue
+            if valida is None and not (o.get('congelado') or o.get('congelada')):
+                continue
             key = f"{o.get('par')}-{o.get('senal_ts')}"
             if key in vistos:
                 continue
