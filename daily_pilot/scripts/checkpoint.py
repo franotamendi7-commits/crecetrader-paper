@@ -37,9 +37,22 @@ dirty = sh('git status --porcelain | wc -l')
 suite = sh('/Users/franciscootamendi/.hermes/hermes-agent/venv/bin/python3 '
            'daily_pilot/tests/run_all.py 2>&1 | tail -1')
 jobs = sh('launchctl list | grep -c com.crecetrader || true')
+def http_pages() -> str:
+    """Pages oscila 404/200 durante propagacion: 3 intentos, gana 200."""
+    import time
+    codes = []
+    for _ in range(3):
+        codes.append(sh("curl -s -o /dev/null -w '%{http_code}' "
+                        "https://franciscootamendi7-commits.github.io/crecetrader-paper/",
+                        'ERR'))
+        if '200' in codes[-1]:
+            return '200'
+        time.sleep(2)
+    return f"REVISAR ({'/'.join(codes)})"
+
+
 env = sh("git ls-files | grep -E '(^|/)\\.env$' || echo 'NO trackeado'")
-pages = sh("curl -s -o /dev/null -w '%{http_code}' "
-           "https://franciscootamendi7-commits.github.io/crecetrader-paper/")
+pages = http_pages()
 
 cartera = jload('daily_pilot/datos/cartera_mixta.json')
 pares = cartera.get('pares') or []
