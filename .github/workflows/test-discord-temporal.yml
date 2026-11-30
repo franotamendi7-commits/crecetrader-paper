@@ -34,7 +34,8 @@ jobs:
           j['operaciones'].append({'id':KEY,'par':'TESTBTCUSDT','senal_ts':TS,
             'senal_fecha':'2026-11-26 13:30','origen':'forward','estrategia':'TEST',
             'entrada':60123.45,'stop':58400.0,'target':62900.0,
-            'resultado_usd':0.0,'estado':'CERRADA_TEST'})
+            'resultado_usd':0.0,'estado':'CERRADA_TEST',
+            'valida':True,'congelado':True})
           j['operaciones'].sort(key=lambda o:(o['senal_ts'],o['par']))
           J.write_text(json.dumps(j,indent=2,ensure_ascii=False)+'\n')
           sys.path.insert(0,'scripts')
