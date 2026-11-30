@@ -9,6 +9,9 @@ Actualizado: 30/11/2026. Revisar con `read_file` al iniciar.
 - Doble verificacion multi-split: **6 solidos** (BRNG7 pullback, DXZ6 bos+pullback,
   ESZ6 reversion, GCG7 pullback, HGH7 pullback) y 6 debiles.
 - No agregados a cartera: pendiente auditoria Flint + decision de Francisco.
+- **REGLA NUEVA 30/11**: estandar de resultados capital $100 / 20% anual /
+  autorizar solo si profit positivo. DXZ6 pullback SACADO por DD 142%.
+  Ver `01_DECISIONES.md` y `datos/profit_estandar_100usd.md`.
 - Detalle: `BACKTEST_FUTUROS.md`. Hallazgo: gate de un solo split no basta.
 
 ## ~~P0 — FUTUROS~~ (cerrado, reemplazado por arriba)
