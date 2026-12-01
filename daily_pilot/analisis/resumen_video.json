@@ -1,41 +1,140 @@
 {
-  "video_id": "P3sAcTVAgxA",
-  "titulo": "PREPARANDO DICIEMBRE: Bitcoin aguanta los 60.000 pese a la salida",
-  "url": "https://www.youtube.com/watch?v=P3sAcTVAgxA",
-  "publicado": "2026-11-30T10:26:00+00:00",
-  "duracion_min": 23.4,
-  "fuente": "transcript real (1185 cues, VTT es, 1404s) + analisis P3sAcTVAgxA_analisis.json",
-  "sesgo": "LATERAL / RANGO 56.750-61.247. BTC aguanta 60.000 pese a salidas de ETF. Precaucion: no perseguir, esperar cierre.",
-  "tesis": "CreceTrader prepara diciembre con Bitcoin sosteniendo la zona de 60.000 a pesar de las salidas de ETF. El rango 56.750-61.247 sigue vigente: desde que hizo el calculo, el precio vuelve a 56.750 y vuelve a subir. Los ultimos 4 dias se movio entre 59.300 y 60.500. Niveles citados: 56.750 (36 menciones), 61.247 (15), 60.000/61.000/62.000 (9), 59.300-60.500, 51.585 como referencia bajista. Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6. Instrumentos: BTC 81, XAUUSD 12, ETH 9, NQ 8.",
+  "video_id": "subONxt5iag",
+  "titulo": "Bitcoin 10 de Noviembre: ETF vs Dato del IPC",
+  "publicado": "2026-11-10T18:00:00+00:00",
+  "duracion_min": 17.2,
+  "fuente": "transcripcion real de data_new/subONxt5iag (437 segmentos, sin vision)",
+  "sesgo": "BAJISTA/CONSERVADOR",
+  "tesis": "Presión alcista en zona de aumento; esperar entrada con riesgo controlado si respalda zona.",
   "niveles": [
-    {"precio": 56750, "tipo": "soporte / base del rango", "detalle": "36 menciones. 'desde que hice el calculo, cuando el precio llego a los 56,750' (00:01)."},
-    {"precio": 61247, "tipo": "techo del rango", "detalle": "15 menciones. 'mantenerlo enredado dentro de este contexto de los 61,247' (00:01)."},
-    {"precio": 60000, "tipo": "zona actual", "detalle": "9 menciones. 'moviendose por ahi alrededor de los 60,000, 61,000, 62,000' (00:03)."},
-    {"precio": 60527, "tipo": "referencia intradia", "detalle": "9 menciones. 'ha visitado hasta los 60,527' (00:21)."},
-    {"precio": 59300, "tipo": "bajo de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
-    {"precio": 60500, "tipo": "alto de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
-    {"precio": 62000, "tipo": "referencia", "detalle": "6 menciones. 'alrededor de los 60,000, 61,000, 62,000' (00:03)."},
-    {"precio": 51585, "tipo": "referencia bajista", "detalle": "6 menciones. 'tenemos los 51,585' (00:09)."},
-    {"precio": 59927, "tipo": "punto de partida", "detalle": "6 menciones. 'punto de partida 59,927' (00:21)."},
-    {"precio": 60493, "tipo": "referencia intradia Europa", "detalle": "6 menciones. 'ha tocado durante la jornada los 60,493' (00:21)."}
+    {
+      "precio": 2.286,
+      "tipo": "soporte",
+      "detalle": "de compra. Primero, 2,286, 2156,"
+    },
+    {
+      "precio": 5.047,
+      "tipo": "soporte",
+      "detalle": "objetivo de largo plazo de los 5,047 que"
+    },
+    {
+      "precio": 7.592,
+      "tipo": "soporte",
+      "detalle": "este nivel, 7,592."
+    },
+    {
+      "precio": 7.592,
+      "tipo": "soporte",
+      "detalle": "justamente ahí detenido, 7,592"
+    },
+    {
+      "precio": 25.4,
+      "tipo": "soporte",
+      "detalle": "niveles 25,400 y 479."
+    },
+    {
+      "precio": 28.026,
+      "tipo": "soporte",
+      "detalle": "28,026,"
+    },
+    {
+      "precio": 28.4,
+      "tipo": "soporte",
+      "detalle": "28,400"
+    },
+    {
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "aunque 65,520"
+    },
+    {
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "en 79,000 y 65,520 que vendrían siendo"
+    },
+    {
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "los 65,520, sino que tenemos que"
+    },
+    {
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "Si no, 65,520."
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "hasta los 69,000. Toda esta parte de"
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "y 69,000."
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "y este vendría siendo como los 69,000 en"
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "te lo muestro. 69,000 sería el o y"
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "los 71,500, los 69,000, ¿vale? En 71,020"
+    },
+    {
+      "precio": 69.84,
+      "tipo": "soporte",
+      "detalle": "los 710,020 o los 69,840."
+    },
+    {
+      "precio": 69.84,
+      "tipo": "soporte",
+      "detalle": "todos estos tres? 71,020 y 69,840 que"
+    },
+    {
+      "precio": 69.997,
+      "tipo": "soporte",
+      "detalle": "y 69,997,"
+    },
+    {
+      "precio": 71.02,
+      "tipo": "soporte",
+      "detalle": "los 71,500, los 69,000, ¿vale? En 71,020"
+    }
   ],
   "escenarios": [
-    {"nombre": "Rango vigente", "probabilidad": "escenario base", "detalle": "BTC oscila 56.750-61.247, con foco en la zona 60.000."},
-    {"nombre": "Ruptura de techo", "probabilidad": "vigilada", "detalle": "Si supera 61.247, cambia el contexto del rango."},
-    {"nombre": "Perdida de soporte", "probabilidad": "riesgo", "detalle": "Si cede 56.750, referencia bajista 51.585."}
+    {
+      "nombre": "Rango vigente",
+      "probabilidad": "base",
+      "detalle": "BTC se mantiene en rango tras 6 de 7 dias de salida de ETFs; nivel clave a 59.000-60.000."
+    },
+    {
+      "nombre": "Ruptura de soporte",
+      "probabilidad": "riesgo",
+      "detalle": "Si se pierde la zona 59.000, la referencia bajista es la zona de 57.000-58.000."
+    },
+    {
+      "nombre": "Ruptura de resistencia",
+      "probabilidad": "vigilada",
+      "detalle": "Si supera 60.500, el objetivo inmediato es 61.000-62.000."
+    }
   ],
   "macro": [
-    "Bitcoin aguanta 60.000 pese a salidas de ETF.",
-    "Preparacion de diciembre tras las caidas de octubre y noviembre.",
-    "Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6.",
-    "Instrumentos: BTC 81, oro 12, ETH 9, NQ 8."
+    "Los ETFs siguieron vendiendo durante 6 de los 7 dias previos.",
+    "Se cito el dato del IPC en Estados Unidos.",
+    "La inflacion podria influir en la cotizacion de bitcoin.",
+    "Hablaron de levels y objetivos en la transmision."
   ],
   "frases_clave": [
-    "Bitcoin aguanta los 60.000 pese a la salida.",
-    "Desde que hice el calculo, cuando el precio llego a los 56,750 vuelve a subir.",
-    "Los ultimos 4 dias entre 59,300 y 60,500."
+    "De 7 dias, seis ha estado vendiendo desde los ETFs."
   ],
-  "conexion_estrategia": "Confirma el sesgo de rango lateral del video anterior (DTmS7zDo6TE, 55k-67k). No cambia cartera. Refuerza operar extremos del rango y esperar cierre de vela. Las estrategias RANGO_SHY y pullback de GCG7/HGH7 siguen vigentes. PAPER_ONLY.",
-  "veredicto": "RANGO 56.750-61.247 — no altera la cartera. Confirma cautela y espera de cierre.",
-  "analizado_at": "2026-11-30T09:20:00Z"
+  "conexion_estrategia": "La lectura textual coincide con un contexto lateral/conservador. Subraya el riesgo de seguimiento de la salida de ETFs y la importancia de operar con maxima precaucion. PAPER_ONLY: no cambia cartera.",
+  "analizado_at": "2026-11-30T09:20:00Z",
+  "n_cues": 437
 }
