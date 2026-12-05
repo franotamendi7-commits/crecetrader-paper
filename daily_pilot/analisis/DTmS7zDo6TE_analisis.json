@@ -1,0 +1,296 @@
+{
+  "video_id": "DTmS7zDo6TE",
+  "analizado_at": "2026-11-29T21:27:04Z",
+  "metodo": "extraccion textual asistida sobre la transcripcion (sin vision)",
+  "n_cues": 1440,
+  "sha256_transcript": "ca4db0da9fe2197baf33666def5308736bce39685821a4d6c487debff368c1fe",
+  "transcript_path": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/DTmS7zDo6TE/DTmS7zDo6TE_transcript.json",
+  "instrumentos": {
+    "BTC": 75,
+    "XAUUSD": 42
+  },
+  "temporalidades": {
+    "Intradia": 63,
+    "Weekly": 17,
+    "Daily": 6
+  },
+  "conceptos": {
+    "fibonacci": {
+      "menciones": 3,
+      "primeros": [
+        "00:04",
+        "00:04",
+        "00:04"
+      ]
+    },
+    "liquidez": {
+      "menciones": 9,
+      "primeros": [
+        "00:02",
+        "00:02",
+        "00:02",
+        "00:05",
+        "00:05",
+        "00:05"
+      ]
+    },
+    "estructura": {
+      "menciones": 56,
+      "primeros": [
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:02",
+        "00:02",
+        "00:02"
+      ]
+    },
+    "tendencia": {
+      "menciones": 12,
+      "primeros": [
+        "00:00",
+        "00:00",
+        "00:00",
+        "00:09",
+        "00:09",
+        "00:09"
+      ]
+    },
+    "rango": {
+      "menciones": 63,
+      "primeros": [
+        "00:00",
+        "00:00",
+        "00:00",
+        "00:01",
+        "00:01",
+        "00:01"
+      ]
+    },
+    "resistencia": {
+      "menciones": 15,
+      "primeros": [
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:01"
+      ]
+    },
+    "objetivo": {
+      "menciones": 21,
+      "primeros": [
+        "00:00",
+        "00:00",
+        "00:00",
+        "00:03",
+        "00:03",
+        "00:03"
+      ]
+    },
+    "entrada": {
+      "menciones": 11,
+      "primeros": [
+        "00:13",
+        "00:13",
+        "00:13",
+        "00:13",
+        "00:13",
+        "00:14"
+      ]
+    },
+    "volumen": {
+      "menciones": 37,
+      "primeros": [
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:17",
+        "00:17",
+        "00:17"
+      ]
+    },
+    "divergencia": {
+      "menciones": 6,
+      "primeros": [
+        "00:17",
+        "00:17",
+        "00:17",
+        "00:18",
+        "00:18",
+        "00:18"
+      ]
+    }
+  },
+  "niveles_explicitos_top": [
+    {
+      "valor": "67000",
+      "menciones": 18,
+      "ejemplos": [
+        {
+          "minuto": "00:01",
+          "contexto": "será los 55,000 y el posible techo en los $67,000."
+        },
+        {
+          "minuto": "00:01",
+          "contexto": "los $67,000."
+        },
+        {
+          "minuto": "00:01",
+          "contexto": "los $67,000. y cualquier tipo de desviación por"
+        }
+      ]
+    },
+    {
+      "valor": "100000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:00",
+          "contexto": "caída de octubre, cuando todo el mundo apuntaba hacia los $100,000 y la"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "apuntaba hacia los $100,000 y la"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "apuntaba hacia los $100,000 y la capitulación de este mes de noviembre."
+        }
+      ]
+    },
+    {
+      "valor": "50000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:00",
+          "contexto": "volvemos a tomar los bajos en enero y perdemos los $50,000 o si ya hemos visto"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "perdemos los $50,000 o si ya hemos visto"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "perdemos los $50,000 o si ya hemos visto los mínimos de ciclo. Y todo esto se va"
+        }
+      ]
+    },
+    {
+      "valor": "55000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:01",
+          "contexto": "en un movimiento lateral donde la base será los 55,000 y el posible techo en"
+        },
+        {
+          "minuto": "00:01",
+          "contexto": "será los 55,000 y el posible techo en"
+        },
+        {
+          "minuto": "00:01",
+          "contexto": "será los 55,000 y el posible techo en los $67,000."
+        }
+      ]
+    },
+    {
+      "valor": "42000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:03",
+          "contexto": "a la baja importante que nos lleve a niveles cercanos a los 42,000, no será"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "niveles cercanos a los 42,000, no será"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "niveles cercanos a los 42,000, no será en diciembre. Todo esto será"
+        }
+      ]
+    },
+    {
+      "valor": "4000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:15",
+          "contexto": "que el oro vuelve a niveles por encima de los 400 de los 4,000. Bueno, más o"
+        },
+        {
+          "minuto": "00:16",
+          "contexto": "de los 400 de los 4,000. Bueno, más o"
+        },
+        {
+          "minuto": "00:16",
+          "contexto": "de los 400 de los 4,000. Bueno, más o menos en este en este fondo ETF SPDR"
+        }
+      ]
+    },
+    {
+      "valor": "60000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:16",
+          "contexto": "gran parte del mes, Bitcoin cercano a niveles de los $60,000 en ocasiones por"
+        },
+        {
+          "minuto": "00:16",
+          "contexto": "niveles de los $60,000 en ocasiones por"
+        },
+        {
+          "minuto": "00:16",
+          "contexto": "niveles de los $60,000 en ocasiones por debajo y gran parte probablemente por"
+        }
+      ]
+    },
+    {
+      "valor": "70000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:17",
+          "contexto": "si no recuerdo mal, eh, para dentro sin miedo, Bitcoin a los 70,000es o algo"
+        },
+        {
+          "minuto": "00:17",
+          "contexto": "miedo, Bitcoin a los 70,000es o algo"
+        },
+        {
+          "minuto": "00:17",
+          "contexto": "miedo, Bitcoin a los 70,000es o algo así. Y estamos hablando precisamente de"
+        }
+      ]
+    },
+    {
+      "valor": "62000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:24",
+          "contexto": "dentro tienen un precio promedio entre los 66 y los $62,000. algo que me pone"
+        },
+        {
+          "minuto": "00:24",
+          "contexto": "los 66 y los $62,000. algo que me pone"
+        },
+        {
+          "minuto": "00:24",
+          "contexto": "los 66 y los $62,000. algo que me pone muy feliz y te invito a que no solamente"
+        }
+      ]
+    }
+  ],
+  "procedencia_niveles": "A (dicho por CreceTrader segun la transcripcion)",
+  "limitaciones": [
+    "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
+    "Los numeros provienen de la transcripcion; no contrastados con feed.",
+    "No se infirieron niveles: solo se transcribio lo dicho."
+  ]
+}

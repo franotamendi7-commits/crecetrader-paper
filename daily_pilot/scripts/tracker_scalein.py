@@ -101,46 +101,30 @@ def actualizar(verbose=False):
         ahora_ms = int(datetime.datetime.now(datetime.timezone.utc).timestamp() * 1000)
         if v4 and v4[-1]['ts'] + 4 * 3600 * 1000 > ahora_ms:
             v4 = v4[:-1]
-        if v1 and v1[-1]['ts'] + 3600 * 1000 > ahora_ms:
+        if v1[-1]['ts'] + 3600 * 1000 > ahora_ms:
             v1 = v1[:-1]
-        if len(v1) < 300:
-            continue
-
-        cands = S.detectar(v1, v4, CFG)
-        by_ts = {int(c['ts']): c for c in cands}
-
-        # 1) Actualizar en vivo las FORWARD existentes (replay queda congelado).
-        for o in ops:
-            if o.get('par') != par or o.get('origen') != 'forward':
-                continue
-            c = by_ts.get(int(o.get('senal_ts') or 0))
-            if not c:
-                # Forward que ya no se reproduce en las velas actuales
-                # (datos re-descargados / señal obsoleta): se marca y se
-                # excluye de los resultados, nunca se inventa un PnL.
-                if str(o.get('estado')) != 'SIN_RE_DETECTAR':
-                    o['estado'] = 'SIN_RE_DETECTAR'
-                    o['nota'] = 'no re-detectada en velas actuales'
-                    o['resultado_usd'] = 0.0
-                    o['cierre_fecha'] = ''
-                    o['actualizado'] = ahora
-                continue
-            nuevo = _nueva_o_update(par, c, v1, ahora, 'forward')
-            o.update(nuevo)
-            actualizadas += 1
-
-        # 2) Agregar señales forward nuevas (después del alta), con filtro de entrada.
-        desde = int(j.get('desde_ts') or 0)
-        for c in cands:
-            ts = int(c['ts'])
-            if (par, ts) in idx:
-                continue
-            if desde and ts <= desde:
-                continue
-            if float(c.get('R_entrada') or 0) < S.MIN_R:
-                continue
-            rec = _nueva_o_update(par, c, v1, ahora, 'forward')
-            ops.append(rec); idx[(par, ts)] = rec; nuevas += 1
+        for o in S.detectar_validados(v1, v4):
+            ts = o['ts']
+            key = (par, ts)
+            if key not in idx:
+                rec = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
+                       'senal_fecha': fecha(ts),
+                       'origen': 'replay' if not j.get('desde_ts') or ts <= j['desde_ts'] else 'forward'}
+                rec.update({'estrategia': 'scalein_fibo', 'legs': o['legs'],
+                            'entrada': round(o.get('entry', o['stop']), 2),
+                            'stop': round(o['stop'], 2), 'target': round(o['target'], 2),
+                            'R': round(o.get('R', 0), 4),
+                            'estado': 'CERRADA_SCALEIN',
+                            'cierre_fecha': fecha(ts), 'emitida': ahora,
+                            'congelada': True,
+                            'resultado_usd': round(o['pnl'], 2),
+                            'capital': S.CAPITAL, 'riesgo_pct': 2.0,
+                            'riesgo_usd': round(S.CAPITAL * 0.02, 2),
+                            'actualizado': ahora})
+                ops.append(rec)
+                idx[key] = rec
+                nuevas += 1
+            # señal congelada: NO reescribir (evita falsear entrada con velas ya cambiadas)
 
     if not j.get('desde_ts'):
         j['desde_ts'] = max([o['senal_ts'] for o in ops], default=0)

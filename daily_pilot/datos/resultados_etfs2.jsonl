@@ -1,0 +1,67 @@
+{"par": "EWJ", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWJ", "estrategia": "pullback", "n": 191, "win": 48.2, "real": -10.41, "dd": -47.04, "null_media": 33.498, "p": 0.9048, "train": -37.155, "test": 26.744, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWJ", "estrategia": "reversion", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWJ", "estrategia": "bos", "n": 58, "win": 34.5, "real": -0.5, "dd": -13.75, "null_media": -4.087, "p": 0.3333, "train": 0.5, "test": -1.0, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWP", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWP", "estrategia": "pullback", "n": 209, "win": 60.3, "real": 35.567, "dd": -23.5, "null_media": 71.559, "p": 0.9048, "train": 44.588, "test": -9.021, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWP", "estrategia": "reversion", "n": 3, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWP", "estrategia": "bos", "n": 66, "win": 39.4, "real": -3.0, "dd": -9.0, "null_media": -1.912, "p": 0.7619, "train": 3.75, "test": -6.75, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWQ", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWQ", "estrategia": "pullback", "n": 171, "win": 52.6, "real": -0.348, "dd": -21.64, "null_media": 42.594, "p": 0.8571, "train": -8.795, "test": 8.448, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWQ", "estrategia": "reversion", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWQ", "estrategia": "bos", "n": 54, "win": 38.9, "real": 2.25, "dd": -6.0, "null_media": -4.237, "p": 0.0476, "train": 4.75, "test": -2.5, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWT", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWT", "estrategia": "pullback", "n": 165, "win": 54.5, "real": 4.082, "dd": -27.39, "null_media": 33.586, "p": 0.8095, "train": -5.846, "test": 9.929, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWT", "estrategia": "reversion", "n": 10, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWU", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWU", "estrategia": "pullback", "n": 236, "win": 66.5, "real": 91.631, "dd": -23.34, "null_media": 77.958, "p": 0.3333, "train": 98.66, "test": -7.029, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWU", "estrategia": "reversion", "n": 2, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWU", "estrategia": "bos", "n": 64, "win": 40.6, "real": 2.0, "dd": -5.75, "null_media": -4.225, "p": 0.0952, "train": 2.25, "test": -0.25, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWW", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWW", "estrategia": "pullback", "n": 162, "win": 51.2, "real": -1.075, "dd": -31.68, "null_media": -0.221, "p": 0.5238, "train": 26.15, "test": -27.225, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWW", "estrategia": "reversion", "n": 2, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWW", "estrategia": "bos", "n": 52, "win": 30.8, "real": -8.0, "dd": -13.0, "null_media": -2.512, "p": 0.8571, "train": 4.5, "test": -12.5, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWY", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWY", "estrategia": "pullback", "n": 108, "win": 66.7, "real": 45.99, "dd": -15.0, "null_media": 30.978, "p": 0.2857, "train": 25.908, "test": 20.082, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWY", "estrategia": "reversion", "n": 14, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWZ", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWZ", "estrategia": "pullback", "n": 121, "win": 53.7, "real": -0.516, "dd": -15.09, "null_media": 5.882, "p": 0.6667, "train": 7.394, "test": -7.91, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWZ", "estrategia": "reversion", "n": 6, "veredicto": "MUESTRA_CORTA"}
+{"par": "EWZ", "estrategia": "bos", "n": 53, "win": 41.5, "real": -3.0, "dd": -13.0, "null_media": -2.35, "p": 0.7143, "train": -5.75, "test": 2.75, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EZA", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "EZA", "estrategia": "pullback", "n": 140, "win": 57.9, "real": 35.936, "dd": -13.59, "null_media": 43.739, "p": 0.5714, "train": 9.42, "test": 26.516, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EZA", "estrategia": "reversion", "n": 4, "veredicto": "MUESTRA_CORTA"}
+{"par": "EZA", "estrategia": "bos", "n": 59, "win": 47.5, "real": 7.5, "dd": -4.5, "null_media": -0.613, "p": 0.0952, "train": 7.25, "test": 0.25, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "FBTC", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "FBTC", "estrategia": "pullback", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "FBTC", "estrategia": "reversion", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "FBTC", "estrategia": "bos", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "FXI", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "FXI", "estrategia": "reversion", "n": 5, "veredicto": "MUESTRA_CORTA"}
+{"par": "FXI", "estrategia": "bos", "n": 58, "win": 41.4, "real": 3.0, "dd": -5.75, "null_media": -1.737, "p": 0.1429, "train": 8.75, "test": -5.75, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "GBTC", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "GBTC", "estrategia": "pullback", "n": 79, "win": 53.2, "real": 5.798, "dd": -10.98, "null_media": -1.664, "p": 0.2857, "train": 6.833, "test": -1.035, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "GBTC", "estrategia": "reversion", "n": 34, "win": 29.4, "real": 5.675, "dd": -5.12, "null_media": 14.531, "p": 0.8571, "train": 8.84, "test": -3.166, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "GBTC", "estrategia": "bos", "n": 42, "win": 40.5, "real": -0.75, "dd": -7.0, "null_media": -0.025, "p": 0.7143, "train": -1.75, "test": 1.0, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "GDX", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "GDX", "estrategia": "pullback", "n": 141, "win": 66.7, "real": 44.889, "dd": -8.37, "null_media": 18.924, "p": 0.1905, "train": 28.834, "test": 16.054, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "GDX", "estrategia": "reversion", "n": 20, "win": 25.0, "real": 12.416, "dd": -4.0, "null_media": 5.415, "p": 0.2381, "train": 5.958, "test": 6.457, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "GLD", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "GLD", "estrategia": "reversion", "n": 2, "veredicto": "MUESTRA_CORTA"}
+{"par": "SLV", "estrategia": "scalein", "n": 0, "veredicto": "MUESTRA_CORTA"}
+{"par": "SLV", "estrategia": "pullback", "n": 120, "win": 65.0, "real": 35.919, "dd": -13.77, "null_media": 24.468, "p": 0.3333, "train": 15.105, "test": 20.813, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "SLV", "estrategia": "reversion", "n": 36, "win": 25.0, "real": 3.87, "dd": -5.0, "null_media": 14.374, "p": 0.8095, "train": 8.461, "test": -4.591, "seeds": 20, "veredicto": "DESCARTAR"}
+{"par": "EWT", "estrategia": "bos", "n": 46, "win": 43.5, "real": 2.0, "dd": -8.75, "null_media": -4.412, "p": 0.0476, "train": -6.0, "test": 8.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "EWY", "estrategia": "bos", "n": 51, "win": 54.9, "real": 11.75, "dd": -6.0, "null_media": -1.313, "p": 0.0476, "train": 7.75, "test": 4.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "FXI", "estrategia": "pullback", "n": 101, "win": 66.3, "real": 57.126, "dd": -9.41, "null_media": 10.018, "p": 0.0476, "train": 56.46, "test": 0.666, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "GDX", "estrategia": "bos", "n": 56, "win": 78.6, "real": 37.5, "dd": -4.0, "null_media": 0.988, "p": 0.0476, "train": 27.5, "test": 10.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "GLD", "estrategia": "pullback", "n": 182, "win": 73.1, "real": 101.187, "dd": -13.2, "null_media": 42.797, "p": 0.0476, "train": 75.138, "test": 26.049, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "GLD", "estrategia": "bos", "n": 63, "win": 58.7, "real": 25.25, "dd": -5.5, "null_media": -2.363, "p": 0.0476, "train": 19.5, "test": 5.75, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "SLV", "estrategia": "bos", "n": 54, "win": 68.5, "real": 30.0, "dd": -6.25, "null_media": -1.087, "p": 0.0476, "train": 14.0, "test": 16.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "original"}
+{"par": "EWT", "estrategia": "bos", "n": 46, "win": 43.5, "real": 2.0, "dd": -8.75, "null_media": -1.088, "p": 0.1905, "train": -6.0, "test": 8.0, "seeds": 20, "veredicto": "DESCARTAR", "verificacion": "semillas_distintas"}
+{"par": "EWY", "estrategia": "bos", "n": 51, "win": 54.9, "real": 11.75, "dd": -6.0, "null_media": -2.012, "p": 0.0476, "train": 7.75, "test": 4.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "semillas_distintas"}
+{"par": "FXI", "estrategia": "pullback", "n": 101, "win": 66.3, "real": 57.126, "dd": -9.41, "null_media": 8.494, "p": 0.0476, "train": 56.46, "test": 0.666, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "semillas_distintas"}
+{"par": "GDX", "estrategia": "bos", "n": 56, "win": 78.6, "real": 37.5, "dd": -4.0, "null_media": -0.513, "p": 0.0476, "train": 27.5, "test": 10.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "semillas_distintas"}
+{"par": "GLD", "estrategia": "pullback", "n": 182, "win": 73.1, "real": 101.187, "dd": -13.2, "null_media": 35.534, "p": 0.0476, "train": 75.138, "test": 26.049, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "semillas_distintas"}
+{"par": "GLD", "estrategia": "bos", "n": 63, "win": 58.7, "real": 25.25, "dd": -5.5, "null_media": -1.575, "p": 0.0476, "train": 19.5, "test": 5.75, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "semillas_distintas"}
+{"par": "SLV", "estrategia": "bos", "n": 54, "win": 68.5, "real": 30.0, "dd": -6.25, "null_media": -0.4, "p": 0.0476, "train": 14.0, "test": 16.0, "seeds": 20, "veredicto": "VALIDAR", "verificacion": "semillas_distintas"}

@@ -81,8 +81,8 @@ def _velas_cerradas(par: str):
     return v, None
 
 
-def _replay(v: list, s: dict) -> dict:
-    """Replica exacta de EV.simular(salida='half') con detalle de gestion."""
+def _replay(v: list, s: dict, salida: str = 'half') -> dict:
+    """Replica de EV.simular. salida='full' para SHY ( igual que el backtest )."""
     i, e, st0, tg = s['i'], s['entry'], s['stop'], s['target']
     risk = e - st0
     if risk <= 0:
@@ -106,7 +106,7 @@ def _replay(v: list, s: dict) -> dict:
         if be_trigger and not be and hi >= be_trigger:
             be = True
             st = e
-        if not parcial and hi >= e + risk:
+        if salida == 'half' and not parcial and hi >= e + risk:
             parcial = True
             realized += 0.5
         if lo <= st:
@@ -241,6 +241,8 @@ def actualizar(verbose: bool = False) -> dict:
             continue
         if par in EV.PULLBACK:
             sen = EV.senales_pullback(v, EV.PULLBACK[par])
+        elif par == 'SHY':
+            sen = EV.senales_rango(v, EV.RANGO_SHY)
         elif par in EV.REVERSION:
             sen = EV.senales_reversion(v, EV.REVERSION[par])
         else:
@@ -265,18 +267,22 @@ def actualizar(verbose: bool = False) -> dict:
                      'senal_fecha': _fecha(ts),
                      'origen': 'forward' if ts > desde_ts else 'replay',
                      'capital_referencia': CAPITAL,
-                     'riesgo_pct': round(EV.RIESGO_PCT * 100, 2),
-                     'riesgo_usd': RIESGO_USD}
+                     'riesgo_pct': round((EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT) * 100, 2),
+                     'riesgo_usd': round(CAPITAL * (EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT), 2)}
                 ops.append(o)
                 idx[(par, ts)] = o
                 nuevas += 1
 
-            tipo = 'reversion' if par in EV.REVERSION else 'pullback'
+            if par == 'SHY':
+                tipo = 'rango_shy'
+            else:
+                tipo = 'reversion' if par in EV.REVERSION else 'pullback'
             risk = s['entry'] - s['stop']
             # PLAN CONGELADO: entrada/stop/target/sizing se escriben UNA SOLA VEZ.
             # Solo el resultado (_replay) se actualiza con velas nuevas.
             if not o.get('congelado'):
-                sz = EV.size_position(s['entry'], s['stop']) or {}
+                sz = EV.size_position(s['entry'], s['stop'],
+                                      pct=EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT) or {}
                 o.update({
                     'estrategia': tipo,
                     'entrada': round(s['entry'], 8),
@@ -292,7 +298,7 @@ def actualizar(verbose: bool = False) -> dict:
                     'margen_20x_usd': sz.get('margen_20x'),
                     'congelado': True,
                 })
-            o.update(_replay(v, s))
+            o.update(_replay(v, s, salida='full' if par == 'SHY' else 'half'))
             o['actualizado'] = ahora
             actualizadas += 1
 
