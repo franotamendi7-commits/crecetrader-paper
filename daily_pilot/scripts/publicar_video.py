@@ -32,10 +32,10 @@ def rutas() -> list[str]:
 
 def main() -> int:
     rut = rutas()
-    st = run(['git', 'status', '--porcelain', '--'] + rut)
+    st = run(['git', 'status', '--porcelain'])
     if not st.stdout.strip():
         print('publicar: estado ya al día en el remoto (sin cambios).'); return 0
-    run(['git', 'add', '--'] + rut)
+    run(['git', 'add', '-A'])
     c = run(['git', 'commit', '-q', '-m', 'feat(video): estado diario del pipeline (datos + dashboard)'])
     if c.returncode != 0:
         print('publicar: nada que commitear.', c.stderr[:200]); return 0
