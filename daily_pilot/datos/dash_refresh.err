@@ -2685,3 +2685,11 @@ Traceback (most recent call last):
   File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
     import yfinance as yf
 ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 777, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 581, in main
+    _refresh_trackers()          # paper + bos + scalein (forward en vivo)
+    ^^^^^^^^^^^^^^^^^
+NameError: name '_refresh_trackers' is not defined
