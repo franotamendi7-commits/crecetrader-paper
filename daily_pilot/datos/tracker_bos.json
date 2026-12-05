@@ -21538,7 +21538,7 @@
       "resultado_R": -1.0,
       "estado": "CERRADA_STOP",
       "cierre_fecha": "2026-12-04 20:00",
-      "actualizado": "2026-12-05T22:48:17Z",
+      "actualizado": "2026-12-05T22:53:33Z",
       "valida": false,
       "motivo": "entrada no coincide con vela cerrada (hallazgo 28/11) | plan congelado retroactivo 29/11",
       "congelada": true,
@@ -21562,7 +21562,7 @@
       "cierre_fecha": "2026-12-03 04:00",
       "emitida": "2026-12-05T16:03:06Z",
       "congelada": true,
-      "actualizado": "2026-12-05T22:48:17Z",
+      "actualizado": "2026-12-05T22:53:33Z",
       "R_actual": -1.0,
       "stop_actual": 0.0564,
       "barras": 13
@@ -21582,7 +21582,7 @@
       "cierre_fecha": null,
       "emitida": "2026-12-05T16:03:06Z",
       "congelada": true,
-      "actualizado": "2026-12-05T22:48:18Z",
+      "actualizado": "2026-12-05T22:53:34Z",
       "R_actual": 0.9587,
       "stop_actual": 5.5947,
       "barras": 17
@@ -21602,14 +21602,14 @@
       "cierre_fecha": "2026-12-04 20:00",
       "emitida": "2026-12-05T16:03:05Z",
       "congelada": true,
-      "actualizado": "2026-12-05T22:48:16Z",
+      "actualizado": "2026-12-05T22:53:32Z",
       "R_actual": -1.0,
       "stop_actual": 5.7,
       "barras": 7
     }
   ],
   "desde_ts": 1795435200000,
-  "generado": "2026-12-05T22:48:18Z",
+  "generado": "2026-12-05T22:53:34Z",
   "resumen": {
     "n": 1270,
     "win": 52.5,
