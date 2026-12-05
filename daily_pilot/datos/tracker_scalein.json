@@ -5835,26 +5835,65 @@
       "stop": 2.97,
       "target": 3.15,
       "R": 0.0626,
-      "estado": "CERRADA_SCALEIN",
-      "cierre_fecha": "2026-12-02 23:00",
+      "estado": "SIN_RE_DETECTAR",
+      "cierre_fecha": "",
       "emitida": "2026-12-03T01:01:01Z",
       "congelada": true,
-      "resultado_usd": -10.81,
+      "resultado_usd": 0.0,
       "capital": 5680.38,
       "riesgo_pct": 2.0,
       "riesgo_usd": 113.61,
-      "actualizado": "2026-12-03T01:01:01Z"
+      "actualizado": "2026-12-05T20:13:15Z",
+      "nota": "no re-detectada en velas actuales"
     }
   ],
   "desde_ts": 1791738000000,
   "desde": "2026-10-11 17:00",
-  "generado": "2026-12-05T19:01:02Z",
+  "generado": "2026-12-05T22:16:44Z",
   "resumen": {
-    "n": 292,
-    "win": 97.6,
-    "total_usd": 11128.01,
+    "n": 291,
+    "cerradas": 291,
+    "abiertas": 0,
+    "win": 97.9,
+    "total_usd": 11138.82,
     "dd_usd": -17.18,
-    "forward_n": 1
+    "open_usd": 0,
+    "replay": {
+      "n": 291,
+      "cerradas": 291,
+      "abiertas": 0,
+      "win": 97.9,
+      "total_usd": 11138.82,
+      "dd_usd": -17.18,
+      "open_usd": 0
+    },
+    "forward": {
+      "n": 0,
+      "cerradas": 0,
+      "abiertas": 0,
+      "win": 0,
+      "total_usd": 0.0,
+      "dd_usd": 0.0,
+      "open_usd": 0
+    },
+    "forward_n": 0,
+    "forward_cerradas": 0,
+    "forward_abiertas": 0,
+    "forward_total_usd": 0,
+    "forward_sin_detectar": 1,
+    "config": {
+      "filtro": "R>=4%",
+      "riesgo_pct": 2.0,
+      "pares": [
+        "BTCUSDT",
+        "XRPUSDT",
+        "HBARUSDT",
+        "LINKUSDT",
+        "AVAXUSDT",
+        "FILUSDT",
+        "NEARUSDT"
+      ]
+    }
   },
   "config": {
     "filtro": "R>=4%",

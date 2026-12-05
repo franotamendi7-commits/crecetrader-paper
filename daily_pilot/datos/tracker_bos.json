@@ -21538,14 +21538,14 @@
       "resultado_R": -1.0,
       "estado": "CERRADA_STOP",
       "cierre_fecha": "2026-12-04 20:00",
-      "actualizado": "2026-12-05T19:03:06Z",
+      "actualizado": "2026-12-05T22:16:43Z",
       "valida": false,
       "motivo": "entrada no coincide con vela cerrada (hallazgo 28/11) | plan congelado retroactivo 29/11",
       "congelada": true,
       "emitida": "2026-12-05T16:03:06Z",
       "R_actual": -1.0,
       "stop_actual": 0.0522,
-      "barras": 0
+      "barras": 46
     },
     {
       "id": "DOGEUSDT-1796083200000",
@@ -21562,10 +21562,10 @@
       "cierre_fecha": "2026-12-03 04:00",
       "emitida": "2026-12-05T16:03:06Z",
       "congelada": true,
-      "actualizado": "2026-12-05T19:03:06Z",
+      "actualizado": "2026-12-05T22:16:43Z",
       "R_actual": -1.0,
       "stop_actual": 0.0564,
-      "barras": 0
+      "barras": 13
     },
     {
       "id": "USDBRL-1796169600000",
@@ -21577,12 +21577,12 @@
       "entrada": 5.5947,
       "stop": 5.4762,
       "target": 5.7724,
-      "resultado_R": 0.5,
-      "estado": "EN_BE",
+      "resultado_R": 0.9587,
+      "estado": "ABIERTA",
       "cierre_fecha": null,
       "emitida": "2026-12-05T16:03:06Z",
       "congelada": true,
-      "actualizado": "2026-12-05T19:03:07Z",
+      "actualizado": "2026-12-05T22:16:44Z",
       "R_actual": 0.9587,
       "stop_actual": 5.5947,
       "barras": 17
@@ -21602,22 +21602,20 @@
       "cierre_fecha": "2026-12-04 20:00",
       "emitida": "2026-12-05T16:03:05Z",
       "congelada": true,
-      "actualizado": "2026-12-05T19:03:06Z",
+      "actualizado": "2026-12-05T22:16:42Z",
       "R_actual": -1.0,
       "stop_actual": 5.7,
-      "barras": 0
+      "barras": 7
     }
   ],
   "desde_ts": 1795435200000,
-  "generado": "2026-12-05T19:03:07Z",
+  "generado": "2026-12-05T22:16:44Z",
   "resumen": {
-    "n": 1269,
-    "abiertas": 1,
+    "n": 1270,
     "win": 52.5,
-    "total_R": 193.0,
+    "total_R": 193.96,
     "dd_R": -27.5,
-    "forward_n": 4,
-    "forward_abiertas": 1
+    "forward_n": 4
   },
   "config": {
     "estrategia": "BOS 4h+1h long",
