@@ -513,6 +513,41 @@ def _cartera_cards(titulo: str, archivo: str) -> str:
             f'<div class="grid">{"".join(cards)}</div></div>' + ''.join(detalles))
 
 
+def _vela_de(par: str, tf: str, ts):
+    """Vela cerrada con ese timestamp, o None. Solo lectura."""
+    raw = cargar(PILOT / 'datos' / 'velas' / f'{par}_{tf}.json') or {}
+    velas = raw.get('velas') if isinstance(raw, dict) else raw
+    if not isinstance(velas, list):
+        return None
+    for x in velas:
+        if x.get('ts') == ts:
+            return x
+    return None
+
+
+def _entrada_en_vela(o: dict):
+    """True si la entrada cae en el rango de la vela del senal_ts.
+
+    Paper y scale-in se miden contra 4h. BOS toma la entrada del cierre 1h
+    (test_bos.py), así que se mide contra 1h y, si no hay, contra 4h.
+    Tolerancia de 1e-4 relativa: Yahoo imprime el high con más decimales
+    que el journal (USDBRL 5.5947 vs 5.59469986).
+    """
+    par, ts, ent = o.get('par') or '', o.get('senal_ts'), o.get('entrada')
+    if ent is None or ts is None:
+        return None, 'sin entrada'
+    est = str(o.get('estrategia') or '')
+    tfs = ('1h', '4h') if est == 'bos_long' else ('4h',)
+    for tf in tfs:
+        b = _vela_de(par, tf, ts)
+        if not b:
+            continue
+        tol = abs(ent) * 1e-4
+        if b['low'] - tol <= ent <= b['high'] + tol:
+            return True, tf
+    return False, 'fuera de la vela cerrada'
+
+
 def html_senales_unificado() -> str:
     """Panel de señales unificado — SOLO operaciones con origen == 'forward'."""
     ops_fwd = []
@@ -522,7 +557,10 @@ def html_senales_unificado() -> str:
             if o.get('origen') == 'forward':
                 ops_fwd.append(o)
     ops_fwd.sort(key=lambda o: int(o.get('senal_ts') or 0))
-    hist = ops_fwd[-10:]
+    # Las no válidas no pueden caerse del recorte de 10: son las que hay que ver.
+    invalidas = [o for o in ops_fwd if o.get('valida') is False or _entrada_en_vela(o)[0] is False]
+    resto = [o for o in ops_fwd if o not in invalidas]
+    hist = invalidas + resto[-10:]
     n_fwd = len(ops_fwd)
     n_act = len([o for o in hist if not str(o.get('estado') or '').startswith('CERRADA')])
     if not hist:
@@ -538,8 +576,16 @@ def html_senales_unificado() -> str:
             tgt = _e(o.get('target') or '—')
             ec = _e(o.get('estado') or 'ABIERTA')
             tag = 'ok' if not str(o.get('estado') or '').startswith('CERRADA') else 'muted'
+            ok_vela, motivo = _entrada_en_vela(o)
+            if o.get('valida') is False or ok_vela is False:
+                vela_tag, vela_txt = 'bad', 'NO VÁLIDA'
+            elif ok_vela is True:
+                vela_tag, vela_txt = 'ok', f'en vela {motivo}'
+            else:
+                vela_tag, vela_txt = 'warn', motivo
             items += (f'<div class="op"><div class="h"><span>{par} · {_e(o.get("estrategia") or "")}</span>'
-                       f'<span class="{tag}">{ec}</span></div>'
+                       f'<span class="{tag}">{ec}</span>'
+                       f'<span class="{vela_tag}">{vela_txt}</span></div>'
                        f'<div class="d">{d} · entrada {ent} · stop {sto} · tp {tgt}</div></div>')
     return (f'<div class="sg-c"><div class="mt">Señales · paper trading · FORWARD</div>'
             f'<div class="kpi"><div><span>Señales forward</span><b>{n_fwd}</b></div>'
