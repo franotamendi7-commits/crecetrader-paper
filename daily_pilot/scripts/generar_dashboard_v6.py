@@ -536,8 +536,7 @@ def _entrada_en_vela(o: dict):
     par, ts, ent = o.get('par') or '', o.get('senal_ts'), o.get('entrada')
     if ent is None or ts is None:
         return None, 'sin entrada'
-    est = str(o.get('estrategia') or '')
-    tfs = ('1h', '4h') if est == 'bos_long' else ('4h',)
+    tfs = ('1h', '4h') if o.get('_tracker') == 'tracker_bos.json' else ('4h',)
     for tf in tfs:
         b = _vela_de(par, tf, ts)
         if not b:
@@ -555,6 +554,8 @@ def html_senales_unificado() -> str:
         j = cargar(PILOT / 'datos' / nombre) or {}
         for o in (j.get('operaciones') or []):
             if o.get('origen') == 'forward':
+                o = dict(o)
+                o['_tracker'] = nombre
                 ops_fwd.append(o)
     ops_fwd.sort(key=lambda o: int(o.get('senal_ts') or 0))
     # Las no válidas no pueden caerse del recorte de 10: son las que hay que ver.
