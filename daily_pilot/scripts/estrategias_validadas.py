@@ -40,12 +40,16 @@ REVERSION = {
 # Solo se habilitan combinaciones con ventaja CONSISTENTE (train≈test). El
 # histórico está dominado por un bull 10x (BTC 4.350->43.295), así que la
 # mayoría de los shorts sale a ~0R: NO se activan a ciegas.
-# Verificados (ver resultados_short.jsonl):
-#   XRPUSDT reversion_short  E=+0,294R  test=+0,334R  -> VALIDAR
-#   BTC/HBAR pullback_short  E~0,00R    -> DESCARTAR (sin ventaja en train)
+# Re-verificado con test ESTRICTO (null sobre el PROMEDIO + costs 10bps +
+# walk-forward train/test). Ver resultados_short.jsonl:
+#   XRPUSDT reversion_short   E_net=+0,140R  p=0,333  -> DESCARTAR (no significativo)
+#   short de caida (breakdown) BTC/ETH/SOL/INJ/DOGE/DOT
+#                             E_net=-0,20..+0,05      -> DESCARTAR (sin ventaja)
+# Ningun short pasa el umbral (p<0,05 y test>0 y E_net>0,05): tabla vacia a proposito.
+# El historico es dominado por un bull 10x (BTC 4.350->43.295): los shorts
+# compiten contra la tendencia y no hay ventaja robusta. PAPER_ONLY.
 SHORT_VALIDADAS = {
-    # par: (tipo, cfg)
-    'XRPUSDT': ('reversion_short', REVERSION['XRPUSDT']),
+    # par: (tipo, cfg) — vacio: ningun short validado con el test estricto.
 }
 
 RIESGO_PCT = 0.0035
