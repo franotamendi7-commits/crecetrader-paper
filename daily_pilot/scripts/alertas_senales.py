@@ -53,9 +53,11 @@ def stamps(j: dict) -> set:
     return {f"{o.get('par')}-{o.get('senal_ts')}" for o in j.get('operaciones') or []}
 
 
-def construir() -> list[str]:
+def construir(marcar: bool = True):
     msgs = []
     estado = leer_estado()
+    nuevas = {nombre: set() for nombre, _ in (
+        ('tracker_scalein.json', ''), ('tracker_bos.json', ''), ('tracker_paper.json', ''))}
     for nombre, titulo in (('tracker_scalein.json', 'SCALE-IN FIBO'),
                            ('tracker_bos.json', 'BOS 4H+1H'),
                            ('tracker_paper.json', 'PULLBACK 4H')):
@@ -75,8 +77,10 @@ def construir() -> list[str]:
             key = f"{o.get('par')}-{o.get('senal_ts')}"
             if key in vistos:
                 continue
-            vistos.add(key)
             if o.get('origen') != 'forward':
+                if marcar:
+                    vistos.add(key)
+                    nuevas[nombre].add(key)
                 continue
             par = (o.get('par') or '').replace('USDT', '')
             fecha = o.get('senal_fecha') or ''
@@ -92,10 +96,10 @@ def construir() -> list[str]:
                 f"Riesgo: ${riesgo} · Unidades: {und}\n"
                 f"*PAPER ONLY — no se ejecutaron órdenes*"
             )
-            msgs.append(msg)
-        estado[nombre] = sorted(vistos)
-    escribir_estado(estado)
-    return msgs
+            msgs.append((nombre, key, msg))
+        if marcar:
+            estado[nombre] = sorted(vistos)
+    return msgs, estado, nuevas
 
 
 def leer_estado() -> dict:
@@ -106,7 +110,9 @@ def leer_estado() -> dict:
 
 
 def escribir_estado(d: dict):
-    ESTADO.write_text(json.dumps(d, indent=2))
+    tmp = ESTADO.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(d, indent=2))
+    os.replace(tmp, ESTADO)
 
 
 def enviar(msg: str, url: str) -> bool:
@@ -134,16 +140,28 @@ def main():
         print('estado:', json.dumps(leer_estado(), indent=2)[:500])
         return 0
 
-    msgs = construir()
+    msgs, estado_nuevo, nuevas = construir(marcar=not a.preview)
     if not msgs:
+        if not a.preview and any(nuevas.values()):
+            escribir_estado(estado_nuevo)
         print('sin señales nuevas')
         return 0
     url = webhook()
     print(f"{len(msgs)} señales nuevas · webhook {'sí' if url else 'no'}")
-    for m in msgs:
+    enviados = set()
+    for nombre, key, m in msgs:
         print('\n' + '-' * 60 + '\n' + m)
-        if not a.preview and url:
-            enviar(m, url)
+        if a.preview or not url:
+            continue
+        if enviar(m, url):
+            enviados.add((nombre, key))
+    if not a.preview and enviados:
+        for nombre, key in enviados:
+            estado_nuevo.setdefault(nombre, [])
+            if key not in estado_nuevo[nombre]:
+                estado_nuevo[nombre].append(key)
+            estado_nuevo[nombre] = sorted(set(estado_nuevo[nombre]))
+        escribir_estado(estado_nuevo)
     if not url and not a.preview:
         print('\nPara activar: DISCORD_WEBHOOK_URL=... en ~/.hermes/.env')
     return 0
