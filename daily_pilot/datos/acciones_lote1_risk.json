@@ -1,0 +1,62 @@
+[
+  {
+    "par": "AAPL",
+    "est": "pullback",
+    "profit": 4.7,
+    "dd": 1.87,
+    "wr": 47.3,
+    "score": 2.51,
+    "seeds": 14,
+    "splits": [
+      0.242,
+      0.431,
+      0.386
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "A",
+    "est": "pullback",
+    "profit": 1.57,
+    "dd": 2.55,
+    "wr": 39.6,
+    "score": 0.61,
+    "seeds": 16,
+    "splits": [
+      0.116,
+      0.25,
+      0.25
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "A",
+    "est": "bos",
+    "profit": 1.39,
+    "dd": 2.8,
+    "wr": 60.6,
+    "score": 0.5,
+    "seeds": 14,
+    "splits": [
+      0.254,
+      0.254,
+      0.019
+    ],
+    "estado": "OK"
+  },
+  {
+    "par": "AALB",
+    "est": "pullback",
+    "profit": 1.07,
+    "dd": 3.4,
+    "wr": 37.9,
+    "score": 0.31,
+    "seeds": 12,
+    "splits": [
+      0.231,
+      0.235,
+      0.327
+    ],
+    "estado": "OK"
+  }
+]

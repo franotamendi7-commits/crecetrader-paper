@@ -1,0 +1,92 @@
+# UNIVERSO CURADO — 30/11/2026
+# Criterio: top market cap + sectores con estructura (IA/semis, tech, energia, financieras)
+# + calidad de datos Yahoo 4h. NO elegido por fama, sino por liquidez e historia.
+# Formato: TICKER=SIMBOLO_YAHOO
+# Copia de seguridad del pipeline: este archivo se regenera con cada tanda.
+
+# IA / Semiconductores / Software
+NVDA=NVDA
+AAPL=AAPL
+MSFT=MSFT
+AVGO=AVGO
+AMD=AMD
+TSM=TSM
+GOOGL=GOOGL
+GOOG=GOOG
+AMZN=AMZN
+META=META
+QCOM=QCOM
+MU=MU
+ARM=ARM
+SMCI=SMCI
+ORCL=ORCL
+CRM=CRM
+ADBE=ADBE
+NOW=NOW
+PLTR=PLTR
+SNOW=SNOW
+CRWD=CRWD
+PANW=PANW
+NET=NET
+DDOG=DDOG
+INTU=INTU
+ISRG=ISRG
+AMAT=AMAT
+LRCX=LRCX
+KLAC=KLAC
+ASML=ASML
+TXN=TXN
+ADI=ADI
+NXPI=NXPI
+MRVL=MRVL
+INTC=INTC
+
+# Energia
+XOM=XOM
+CVX=CVX
+COP=COP
+SLB=SLB
+EOG=EOG
+OXY=OXY
+PSX=PSX
+VLO=VLO
+MPC=MPC
+HAL=HAL
+
+# Financieras
+BRK-B=BRK-B
+JPM=JPM
+BAC=BAC
+WFC=WFC
+MS=MS
+GS=GS
+C=C
+BLK=BLK
+SCHW=SCHW
+AXP=AXP
+V=V
+MA=MA
+PYPL=PYPL
+
+# Consumer / Salud / Otros mega caps
+TSLA=TSLA
+COST=COST
+WMT=WMT
+HD=HD
+MCD=MCD
+NKE=NKE
+SBUX=SBUX
+KO=KO
+PEP=PEP
+PG=PG
+JNJ=JNJ
+UNH=UNH
+LLY=LLY
+PFE=PFE
+ABBV=ABBV
+MRK=MRK
+TMO=TMO
+ABT=ABT
+DIS=DIS
+NFLX=NFLX
+UBER=UBER
