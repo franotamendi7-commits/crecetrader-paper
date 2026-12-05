@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/tracker_bos.py", line 118, in <module>
+    actualizar(verbose=True)
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/tracker_bos.py", line 84, in actualizar
+    st = T.simular_estado(v4, [s_eff])[0]
+         ^^^^^^^^^^^^^^^^
+AttributeError: module 'test_bos' has no attribute 'simular_estado'
