@@ -1,0 +1,100 @@
+[
+  {
+    "par": "8TRA",
+    "symbol_yahoo": "8TRA.DE",
+    "n": 2185,
+    "estado": "OK",
+    "gaps_4h": 1455
+  },
+  {
+    "par": "A",
+    "symbol_yahoo": "A",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "A5G",
+    "symbol_yahoo": "A5G.IR",
+    "n": 2183,
+    "estado": "OK",
+    "gaps_4h": 1453
+  },
+  {
+    "par": "AA",
+    "symbol_yahoo": "AA",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "AAL",
+    "symbol_yahoo": "AAL",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "AALB",
+    "symbol_yahoo": "AALB.AS",
+    "n": 2182,
+    "estado": "OK",
+    "gaps_4h": 1453
+  },
+  {
+    "par": "AAOI",
+    "symbol_yahoo": "AAOI",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "AAON",
+    "symbol_yahoo": "AAON",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "AAP",
+    "symbol_yahoo": "AAP",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "AAPL",
+    "symbol_yahoo": "AAPL",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "AB",
+    "symbol_yahoo": "AB",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "ABBV",
+    "symbol_yahoo": "ABBV",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "ABCB",
+    "symbol_yahoo": "ABCB",
+    "n": 1451,
+    "estado": "OK",
+    "gaps_4h": 721
+  },
+  {
+    "par": "ABCB4",
+    "symbol_yahoo": "ABCB4.SA",
+    "n": 1458,
+    "estado": "OK",
+    "gaps_4h": 728
+  }
+]
