@@ -1150,6 +1150,15 @@
       "detectado": "2026-11-26T10:04:03Z",
       "transcript": null,
       "estado": "error: [Errno 2] No such file or directory: 'yt-dlp'"
+    },
+    "Py5hHZVsvBY": {
+      "video_id": "Py5hHZVsvBY",
+      "titulo": "",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=Py5hHZVsvBY",
+      "detectado": "2026-12-05T20:36:58Z",
+      "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/Py5hHZVsvBY/Py5hHZVsvBY_transcript.json",
+      "estado": "transcrito"
     }
   }
 }

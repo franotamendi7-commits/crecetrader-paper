@@ -35,6 +35,19 @@ REVERSION = {
     'ARBUSDT': dict(caida=0.12, rebote=0.30),
     'XRPUSDT': dict(caida=0.12, rebote=0.30),
 }
+
+# ------------------------------------------------------------------ SHORT
+# Solo se habilitan combinaciones con ventaja CONSISTENTE (train≈test). El
+# histórico está dominado por un bull 10x (BTC 4.350->43.295), así que la
+# mayoría de los shorts sale a ~0R: NO se activan a ciegas.
+# Verificados (ver resultados_short.jsonl):
+#   XRPUSDT reversion_short  E=+0,294R  test=+0,334R  -> VALIDAR
+#   BTC/HBAR pullback_short  E~0,00R    -> DESCARTAR (sin ventaja en train)
+SHORT_VALIDADAS = {
+    # par: (tipo, cfg)
+    'XRPUSDT': ('reversion_short', REVERSION['XRPUSDT']),
+}
+
 RIESGO_PCT = 0.0035
 CAPITAL = 300.0
 
@@ -108,6 +121,66 @@ def senales_reversion(v, cfg):
     return out
 
 
+# ------------------------------------------------------------------ SHORT
+def senales_reversion_short(v, cfg):
+    """Fade del rally: +12% sobre el mínimo de 8 velas -> short, stop en el
+    máximo, target 30% del retroceso. Espejo de senales_reversion (validado
+    solo en XRP: E=+0,294R, test=+0,334R)."""
+    c = [x['close'] for x in v]; h = [x['high'] for x in v]
+    out = []
+    for i in range(13, len(v) - 1):
+        ref = min(c[i - 8:i])
+        if c[i] <= ref * (1 + cfg['caida']):
+            continue
+        if c[i] >= h[i] * 0.998:
+            continue
+        entry = c[i]; stop = h[i]
+        if stop <= entry:
+            continue
+        target = entry - (entry - ref) * cfg['rebote']
+        if target >= entry:
+            continue
+        out.append({'i': i, 'entry': entry, 'stop': stop, 'target': target,
+                    'be_at': None, 'max_bars': 60, 'dir': 'short'})
+    return out
+
+
+def senales_pullback_short(v, cfg):
+    """Short de retroceso en tendencia a la baja (espejo de senales_pullback).
+    Implementado para completitud, pero NO habilitado: E~0 en la muestra."""
+    c = [x['close'] for x in v]; h = [x['high'] for x in v]; l = [x['low'] for x in v]
+    ef = ema(c, cfg['ema_fast']); et = ema(c, cfg['ema_trend'])
+    altos, bajos = swing_points(v, cfg['swing_n'])
+    out = []
+    start = cfg['ema_trend'] + cfg['swing_n'] + 30
+    for i in range(start, len(v) - 1):
+        if et[i] is None or ef[i] is None:
+            continue
+        if c[i] >= et[i] or ef[i] >= et[i]:
+            continue
+        if c[i] / c[i - 30] - 1 > 0:
+            continue
+        if h[i] < ef[i] * 0.997 or c[i] >= ef[i]:
+            continue
+        cand = [p for (j, p) in altos if j < i]
+        if not cand:
+            continue
+        stop = cand[-1]; entry = c[i]
+        if stop <= entry:
+            continue
+        bb = [p for (j, p) in bajos if j < i]
+        low = bb[-1] if bb else stop
+        rng = stop - low
+        if rng <= 0:
+            continue
+        target = entry - rng * cfg['fibo_ext']
+        if target >= entry:
+            continue
+        out.append({'i': i, 'entry': entry, 'stop': stop, 'target': target,
+                    'be_at': cfg['be_at'], 'max_bars': 120, 'dir': 'short'})
+    return out
+
+
 # ------------------------------------------------------------------ simulacion
 def simular(v, senales, salida='half'):
     res=[]
@@ -136,6 +209,14 @@ def simular(v, senales, salida='half'):
 
 def size_position(entry, stop, capital=CAPITAL, pct=RIESGO_PCT):
     dist=entry-stop
+    if dist<=0: return None
+    und=capital*pct/dist
+    return {'unidades':round(und,6), 'riesgo_usd':round(capital*pct,2),
+            'notional':round(und*entry,2), 'margen_20x':round(und*entry/20,2)}
+
+
+def size_position_short(entry, stop, capital=CAPITAL, pct=RIESGO_PCT):
+    dist=stop-entry
     if dist<=0: return None
     und=capital*pct/dist
     return {'unidades':round(und,6), 'riesgo_usd':round(capital*pct,2),

@@ -1,0 +1,6 @@
+{"par": "BTCUSDT", "estrategia": "pullback_short", "n": 2181, "win": 51.1, "E_mean_R": 0.0015, "test_mean_R": 0.1088, "p": 0.0476, "veredicto": "DESCARTAR", "nota": "sin ventaja consistente (E~0 o test<=0)"}
+{"par": "THETAUSDT", "estrategia": "pullback_short", "n": 1817, "win": 47.7, "E_mean_R": -0.047, "test_mean_R": 0.0824, "p": 0.1429, "veredicto": "DESCARTAR", "nota": "sin ventaja consistente (E~0 o test<=0)"}
+{"par": "HBARUSDT", "estrategia": "pullback_short", "n": 2008, "win": 49.1, "E_mean_R": 0.0032, "test_mean_R": 0.0664, "p": 0.0476, "veredicto": "DESCARTAR", "nota": "sin ventaja consistente (E~0 o test<=0)"}
+{"par": "ETCUSDT", "estrategia": "pullback_short", "n": 2490, "win": 49.0, "E_mean_R": -0.0117, "test_mean_R": -0.0049, "p": 0.1429, "veredicto": "DESCARTAR", "nota": "sin ventaja consistente (E~0 o test<=0)"}
+{"par": "ARBUSDT", "estrategia": "reversion_short", "n": 293, "win": 27.0, "E_mean_R": 0.1049, "test_mean_R": -0.0681, "p": 0.9048, "veredicto": "DESCARTAR", "nota": "sin ventaja consistente (E~0 o test<=0)"}
+{"par": "XRPUSDT", "estrategia": "reversion_short", "n": 634, "win": 38.0, "E_mean_R": 0.2944, "test_mean_R": 0.334, "p": 0.0476, "veredicto": "VALIDAR", "nota": "entra solo si train≈test y E>0,10R"}

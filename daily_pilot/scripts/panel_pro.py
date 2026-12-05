@@ -134,8 +134,14 @@ def _salud(s):
     if precio is None or entrada in (None, ''):
         return ('ABIERTA', 'var(--muted)', 'sin precio')
     try:
-        risk = float(entrada) - float(stop)
-        r = (float(precio) - float(entrada)) / risk if risk > 0 else 0.0
+        is_short = (str(s.get('dir') or '').upper() == 'SHORT'
+                    or 'short' in str(s.get('estrategia') or '').lower())
+        if is_short:
+            risk = float(stop) - float(entrada)
+            r = (float(entrada) - float(precio)) / risk if risk > 0 else 0.0
+        else:
+            risk = float(entrada) - float(stop)
+            r = (float(precio) - float(entrada)) / risk if risk > 0 else 0.0
     except Exception:
         r = 0.0
     col = 'var(--ok)' if r > 0.1 else ('var(--bad)' if r < -0.1 else 'var(--warn)')
@@ -234,8 +240,14 @@ def _salud_R(s):
     stop = s.get('stop') or s.get('stop_inicial')
     precio = _precio(s.get('par'))
     try:
-        risk = float(entrada) - float(stop)
-        rr = (float(precio) - float(entrada)) / risk if risk and precio else 0
+        is_short = (str(s.get('dir') or '').upper() == 'SHORT'
+                    or 'short' in str(s.get('estrategia') or '').lower())
+        if is_short:
+            risk = float(stop) - float(entrada)
+            rr = (float(entrada) - float(precio)) / risk if risk and precio else 0
+        else:
+            risk = float(entrada) - float(stop)
+            rr = (float(precio) - float(entrada)) / risk if risk and precio else 0
         return f"{rr:+.2f}R (en vivo)"
     except Exception:
         return '—'
