@@ -2,19 +2,19 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "VIDEO NUEVO ANALIZADO",
-  "ultima_revision": "2026-12-05T22:36:59Z",
-  "deteccion_at": "2026-12-05T22:05:04.683090+00:00",
-  "analisis_at": "2026-12-05T22:02:40Z",
+  "estado": "SIN VIDEO NUEVO",
+  "ultima_revision": "2026-12-01T04:25:18Z",
+  "deteccion_at": "2026-11-30T12:25:05Z",
+  "analisis_at": "2026-11-30T12:20:38Z",
   "video": {
-    "video_id": "Py5hHZVsvBY",
-    "titulo": "Bitcoin vuelve a los 44.100: el precio que ya fue clave en 2024 para volver a subir",
-    "url": "https://www.youtube.com/watch?v=Py5hHZVsvBY",
-    "publicado": "2026-12-05T14:00:01+00:00",
+    "video_id": "P3sAcTVAgxA",
+    "titulo": "PREPARANDO DICIEMBRE: Bitcoin aguanta los 60.000 pese a la salida récord de los ETF: ¿quién compra?",
+    "url": "https://www.youtube.com/watch?v=P3sAcTVAgxA",
+    "publicado": "2026-11-30T10:26:33+00:00",
     "fuente": "RSS CreceTrader"
   },
   "situacion": {
-    "frase": "Último análisis real: Py5hHZVsvBY · 1343 cues · instrumentos ['BTC', 'XAUUSD', 'ETH', 'NQ']",
+    "frase": "Último análisis real: P3sAcTVAgxA · 1185 cues · instrumentos ['BTC', 'XAUUSD', 'ETH', 'NQ']",
     "instrumento": [
       "BTC",
       "XAUUSD",
@@ -23,41 +23,41 @@
     ],
     "temporalidad": "NO DISPONIBLE",
     "evidencia": {
-      "video_id": "Py5hHZVsvBY",
-      "analizado_at": "2026-12-05T22:02:40Z",
-      "sha256_transcript": "8936f95bb9197666294584476f11f754ef6017eb379789749a15fb2f66eabef4"
+      "video_id": "P3sAcTVAgxA",
+      "analizado_at": "2026-11-30T12:20:38Z",
+      "sha256_transcript": "977fc7317b709d32561a8ac7ce1cc02313ba27bcfb1ed4b25980230a6b80557d"
     },
     "limitaciones": [
       "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
       "Los numeros provienen de la transcripcion; no contrastados con feed.",
       "No se infirieron niveles: solo se transcribio lo dicho."
     ],
-    "fuente": "analisis/Py5hHZVsvBY_analisis.json"
+    "fuente": "analisis/P3sAcTVAgxA_analisis.json"
   },
   "escenarios": {
-    "video_id": "Py5hHZVsvBY",
+    "video_id": "P3sAcTVAgxA",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "macro": {
-    "video_id": "Py5hHZVsvBY",
+    "video_id": "P3sAcTVAgxA",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "ultimo_analizado": {
-    "video_id": "Py5hHZVsvBY",
-    "analizado_at": "2026-12-05T22:02:40Z",
-    "n_cues": 1343,
-    "sha256_transcript": "8936f95bb9197666294584476f11f754ef6017eb379789749a15fb2f66eabef4",
-    "archivo": "daily_pilot/analisis/Py5hHZVsvBY_analisis.json"
+    "video_id": "P3sAcTVAgxA",
+    "analizado_at": "2026-11-30T12:20:38Z",
+    "n_cues": 1185,
+    "sha256_transcript": "977fc7317b709d32561a8ac7ce1cc02313ba27bcfb1ed4b25980230a6b80557d",
+    "archivo": "daily_pilot/analisis/P3sAcTVAgxA_analisis.json"
   },
   "errores": [],
   "ultimo_analisis_completo": {
-    "video_id": "Py5hHZVsvBY",
-    "analizado_at": "2026-12-05T22:02:40Z",
-    "n_cues": 1343,
-    "sha256_transcript": "8936f95bb9197666294584476f11f754ef6017eb379789749a15fb2f66eabef4",
-    "archivo": "daily_pilot/analisis/Py5hHZVsvBY_analisis.json"
+    "video_id": "P3sAcTVAgxA",
+    "analizado_at": "2026-11-30T12:20:38Z",
+    "n_cues": 1185,
+    "sha256_transcript": "977fc7317b709d32561a8ac7ce1cc02313ba27bcfb1ed4b25980230a6b80557d",
+    "archivo": "daily_pilot/analisis/P3sAcTVAgxA_analisis.json"
   },
   "escenarios_estado": null,
   "n_cues": 1185,

@@ -28,6 +28,8 @@ BASE = Path("/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot")
 sys.path.insert(0, str(BASE / "daily_pilot" / "scripts"))
 sys.path.insert(0, str(BASE / "daily_pilot" / "core"))
 
+import yfinance as yf
+import pandas as pd
 import estrategias_frecuencia as EF
 import estrategia_bull as ZB
 
@@ -40,7 +42,6 @@ PARES = ["METV","NLR","OIH","PALL","QQQ","ROBO","SCHD","SHY","SIL","SMH","SPY"]
 
 # ------------------------------------------------------------------ carga
 def _normalizar(df):
-    import pandas as pd
     if df is None or df.empty:
         return None
     if isinstance(df.columns, pd.MultiIndex):
@@ -52,8 +53,6 @@ def _normalizar(df):
 
 def descargar(par: str, dias: int = 730, max_retries: int = 3):
     """Descarga 4h directo (mismo tf que el backtest). Si no basta, recupra 1h y resamples."""
-    import yfinance as yf
-    import pandas as pd
     result = None
     # 1) intento 4h directo (rango compuesto para evitar el window 730d que Yahoo rechaza)
     for start_off in (dias, dias - 1):

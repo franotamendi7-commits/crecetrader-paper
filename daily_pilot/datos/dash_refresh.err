@@ -1,21 +1,2687 @@
 Traceback (most recent call last):
-  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 503, in <module>
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 680, in <module>
     raise SystemExit(main())
                      ^^^^^^
-  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 477, in main
-    {html_senales_vivo()}
-     ^^^^^^^^^^^^^^^^^
-NameError: name 'html_senales_vivo' is not defined. Did you mean: 'html_senales_unificado'?
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 553, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 437, in _futuros_cards
+    d = _distancia_futuro(par, est)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 398, in _distancia_futuro
+    c = [x['close'] for x in v]
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 398, in <listcomp>
+    c = [x['close'] for x in v]
+         ~^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
 Traceback (most recent call last):
-  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 815, in <module>
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
     raise SystemExit(main())
                      ^^^^^^
-  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 673, in main
-    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 470, in _cartera_cards
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
     plan = _plan_futuro(par, est)
            ^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 433, in _plan_futuro
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
     import backtest_etfs3 as T
-ModuleNotFoundError: No module named 'backtest_etfs3'
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 736, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _futuros_cards()
+                ^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _futuros_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 737, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 609, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 457, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'
+Traceback (most recent call last):
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 746, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 618, in main
+    cards_fut = _cartera_cards('FUTUROS', 'cartera_futuros_final.json')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 459, in _cartera_cards
+    plan = _plan_futuro(par, est)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/generar_dashboard_v6.py", line 420, in _plan_futuro
+    import backtest_etfs3 as T
+  File "/Users/franciscootamendi/YouTubeTradingAgent/daily_pilot/scripts/backtest_etfs3.py", line 31, in <module>
+    import yfinance as yf
+ModuleNotFoundError: No module named 'yfinance'

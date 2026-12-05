@@ -1,97 +1,140 @@
 {
-  "video_id": "Py5hHZVsvBY",
-  "titulo": "Bitcoin vuelve a los 44.100: el precio que ya fue clave en 2024 para volver a subir",
-  "url": "https://www.youtube.com/watch?v=Py5hHZVsvBY",
-  "publicado": "2026-12-05T00:00:00+00:00",
-  "duracion_min": 26.4,
-  "fuente": "transcript real (1343 cues) + analisis Py5hHZVsvBY_analisis.json (textual, sin vision)",
-  "sesgo": "Referencia textual. Niveles citados: 16,000 - 56,750. Lectura del texto, no prediccion. PAPER_ONLY.",
-  "tesis": "CreceTrader analiza el mercado. Instrumentos: BTC 48, XAUUSD 12, ETH 6, NQ 3. Timeframes: Weekly 24, 4H 7, Daily 6, Intradia 3. Conceptos: entrada (23), holders (15), liquidez (3), estructura (3), tendencia (3). Niveles mas citados: 44,100 (36), 42,100 (15), 51,585 (6), 34,373 (6), 42,295 (3).",
+  "video_id": "subONxt5iag",
+  "titulo": "Bitcoin 10 de Noviembre: ETF vs Dato del IPC",
+  "publicado": "2026-11-10T18:00:00+00:00",
+  "duracion_min": 17.2,
+  "fuente": "transcripcion real de data_new/subONxt5iag (437 segmentos, sin vision)",
+  "sesgo": "BAJISTA/CONSERVADOR",
+  "tesis": "Presión alcista en zona de aumento; esperar entrada con riesgo controlado si respalda zona.",
   "niveles": [
     {
-      "precio": 44100,
-      "tipo": "nivel clave",
-      "detalle": "36 menciones. 'Saludos cordiales. Bitcoin hoy se encuentra sobre los 44.100$.'",
-      "menciones": 36
+      "precio": 2.286,
+      "tipo": "soporte",
+      "detalle": "de compra. Primero, 2,286, 2156,"
     },
     {
-      "precio": 42100,
-      "tipo": "nivel clave",
-      "detalle": "15 menciones. 'Si nos fijamos en los futuros ha llegado casi casi casi a los 42.100'",
-      "menciones": 15
+      "precio": 5.047,
+      "tipo": "soporte",
+      "detalle": "objetivo de largo plazo de los 5,047 que"
     },
     {
-      "precio": 51585,
-      "tipo": "referencia",
-      "detalle": "6 menciones. 'arrastraría al contado de bitcoin como pasó en los 51.585'",
-      "menciones": 6
+      "precio": 7.592,
+      "tipo": "soporte",
+      "detalle": "este nivel, 7,592."
     },
     {
-      "precio": 34373,
-      "tipo": "referencia",
-      "detalle": "6 menciones. 'caída, pues hasta aquí, pues bien, tenemos los 34.373.'",
-      "menciones": 6
+      "precio": 7.592,
+      "tipo": "soporte",
+      "detalle": "justamente ahí detenido, 7,592"
     },
     {
-      "precio": 42295,
-      "tipo": "nivel menor",
-      "detalle": "3 menciones. 'faltaron, el mínimo se quedó y este mínimo, 42.295'",
-      "menciones": 3
+      "precio": 25.4,
+      "tipo": "soporte",
+      "detalle": "niveles 25,400 y 479."
     },
     {
-      "precio": 50000,
-      "tipo": "nivel menor",
-      "detalle": "3 menciones. 'Y si has decidido quedarte en el mercado o has decidido comprar en 50.000 y ahora'",
-      "menciones": 3
+      "precio": 28.026,
+      "tipo": "soporte",
+      "detalle": "28,026,"
     },
     {
-      "precio": 56750,
-      "tipo": "nivel menor",
-      "detalle": "3 menciones. 'dentro de ese contexto. Y 51.585 y 56.750. Estos serían en'",
-      "menciones": 3
+      "precio": 28.4,
+      "tipo": "soporte",
+      "detalle": "28,400"
     },
     {
-      "precio": 19000,
-      "tipo": "nivel menor",
-      "detalle": "3 menciones. 'en 2022, finales de 2022, precios sobre los 19.000 16.000 dólares de bitcoin?'",
-      "menciones": 3
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "aunque 65,520"
     },
     {
-      "precio": 16000,
-      "tipo": "nivel menor",
-      "detalle": "3 menciones. 'en 2022, finales de 2022, precios sobre los 19.000 16.000 dólares de bitcoin?'",
-      "menciones": 3
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "en 79,000 y 65,520 que vendrían siendo"
+    },
+    {
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "los 65,520, sino que tenemos que"
+    },
+    {
+      "precio": 65.52,
+      "tipo": "soporte",
+      "detalle": "Si no, 65,520."
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "hasta los 69,000. Toda esta parte de"
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "y 69,000."
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "y este vendría siendo como los 69,000 en"
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "te lo muestro. 69,000 sería el o y"
+    },
+    {
+      "precio": 69.0,
+      "tipo": "soporte",
+      "detalle": "los 71,500, los 69,000, ¿vale? En 71,020"
+    },
+    {
+      "precio": 69.84,
+      "tipo": "soporte",
+      "detalle": "los 710,020 o los 69,840."
+    },
+    {
+      "precio": 69.84,
+      "tipo": "soporte",
+      "detalle": "todos estos tres? 71,020 y 69,840 que"
+    },
+    {
+      "precio": 69.997,
+      "tipo": "soporte",
+      "detalle": "y 69,997,"
+    },
+    {
+      "precio": 71.02,
+      "tipo": "soporte",
+      "detalle": "los 71,500, los 69,000, ¿vale? En 71,020"
     }
   ],
   "escenarios": [
     {
-      "nombre": "Rango / consenso del video",
-      "probabilidad": "referencia",
-      "detalle": "Zona entre 16,000 y 56,750 segun los niveles mencionados."
+      "nombre": "Rango vigente",
+      "probabilidad": "base",
+      "detalle": "BTC se mantiene en rango tras 6 de 7 dias de salida de ETFs; nivel clave a 59.000-60.000."
     },
     {
-      "nombre": "Ruptura hacia arriba",
-      "probabilidad": "vigilada",
-      "detalle": "Superar 56,750 cambia el contexto."
-    },
-    {
-      "nombre": "Ruptura hacia abajo",
+      "nombre": "Ruptura de soporte",
       "probabilidad": "riesgo",
-      "detalle": "Ceder 16,000 abre referencia bajista."
+      "detalle": "Si se pierde la zona 59.000, la referencia bajista es la zona de 57.000-58.000."
+    },
+    {
+      "nombre": "Ruptura de resistencia",
+      "probabilidad": "vigilada",
+      "detalle": "Si supera 60.500, el objetivo inmediato es 61.000-62.000."
     }
   ],
   "macro": [
-    "Instrumentos: BTC 48, XAUUSD 12, ETH 6, NQ 3.",
-    "Timeframes: Weekly 24, 4H 7, Daily 6, Intradia 3.",
-    "Conceptos: entrada (23), holders (15), liquidez (3), estructura (3), tendencia (3)."
+    "Los ETFs siguieron vendiendo durante 6 de los 7 dias previos.",
+    "Se cito el dato del IPC en Estados Unidos.",
+    "La inflacion podria influir en la cotizacion de bitcoin.",
+    "Hablaron de levels y objetivos en la transmision."
   ],
   "frases_clave": [
-    "Saludos cordiales. Bitcoin hoy se encuentra sobre los 44.100$.",
-    "Si nos fijamos en los futuros ha llegado casi casi casi a los 42.100",
-    "arrastraría al contado de bitcoin como pasó en los 51.585"
+    "De 7 dias, seis ha estado vendiendo desde los ETFs."
   ],
-  "conexion_estrategia": "Referencia del video (textual). No cambia la cartera automaticamente. PAPER_ONLY.",
-  "veredicto": "Referencia del video - no es senal operativa automatizada. PAPER_ONLY.",
-  "analizado_at": "2026-12-05T22:05:05.769021+00:00",
-  "procedencia": "extraccion textual de la transcripcion (sin vision)"
+  "conexion_estrategia": "La lectura textual coincide con un contexto lateral/conservador. Subraya el riesgo de seguimiento de la salida de ETFs y la importancia de operar con maxima precaucion. PAPER_ONLY: no cambia cartera.",
+  "analizado_at": "2026-11-30T09:20:00Z",
+  "n_cues": 437
 }
