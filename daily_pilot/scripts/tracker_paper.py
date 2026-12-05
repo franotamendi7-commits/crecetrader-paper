@@ -175,6 +175,53 @@ def metricas_ops(ops: list) -> dict:
             'forward_E': round(sum(fwd_out) / len(fwd_out), 3) if fwd_out else None}
 
 
+def _replay_short(v: list, s: dict) -> dict:
+    """Espejo de _replay para short: stop sobre la entrada, target debajo."""
+    i, e, st0, tg = s['i'], s['entry'], s['stop'], s['target']
+    risk = st0 - e
+    if risk <= 0:
+        return {'estado': 'INVALIDA', 'resultado_R': 0.0, 'R_actual': 0.0,
+                'parcial': False, 'be': False, 'stop_actual': st0, 'barras': 0,
+                'cierre_ts': None, 'cierre_fecha': None}
+    R = (e - tg) / risk
+    be_at = s.get('be_at')
+    be_trigger = e - be_at * risk if be_at else None
+    max_bars = s.get('max_bars', 120)
+    st = st0; be = parcial = False; realized = 0.0; estado = 'ABIERTA'
+    cierre_ts = None; barras = 0; R_actual = 0.0
+    fin = min(i + max_bars, len(v))
+    for j in range(i + 1, fin):
+        barras = j - i
+        hi, lo = v[j]['high'], v[j]['low']
+        if be_trigger and not be and lo <= be_trigger:
+            be = True; st = e
+        if not parcial and lo <= e - risk:
+            parcial = True; realized += 0.5
+        if hi >= st:
+            realized += (0.5 * (0.0 if st == e else -1.0) if parcial
+                         else (0.0 if st == e else -1.0))
+            estado = 'CERRADA_BE' if st == e else 'CERRADA_STOP'
+            cierre_ts = v[j]['ts']; break
+        if lo <= tg:
+            realized += 0.5 * R if parcial else R
+            estado = 'CERRADA_TARGET'; cierre_ts = v[j]['ts']; break
+    if estado == 'ABIERTA':
+        if i + max_bars <= len(v):
+            estado = 'CERRADA_TIEMPO'; cierre_ts = v[fin - 1]['ts']; R_actual = realized
+        else:
+            estado = 'EN_BE' if parcial else 'ABIERTA'
+            ultimo = v[-1]['close'] if len(v) > i + 1 else e
+            resto = 0.5 if parcial else 1.0
+            R_actual = realized + resto * (e - ultimo) / risk
+    else:
+        R_actual = realized
+    return {'estado': estado, 'resultado_R': round(realized, 4),
+            'R_actual': round(R_actual, 4), 'parcial': parcial, 'be': be,
+            'stop_actual': round(st, 8), 'barras': barras,
+            'cierre_ts': cierre_ts,
+            'cierre_fecha': _fecha(cierre_ts) if cierre_ts else None}
+
+
 def actualizar(verbose: bool = False) -> dict:
     """Escanea los 6 pares, registra/actualiza señales y guarda el journal."""
     cartera = _leer_json(CARTERA) or {}
@@ -246,6 +293,54 @@ def actualizar(verbose: bool = False) -> dict:
                     'congelado': True,
                 })
             o.update(_replay(v, s))
+            o['actualizado'] = ahora
+            actualizadas += 1
+
+    # ---- SHORTs validados (solo combinaciones con ventaja estadística) ----
+    idx_short = {(o.get('par'), int(o.get('senal_ts') or 0), 'short'): o
+                 for o in ops if str(o.get('dir') or '').upper() == 'SHORT'}
+    for par, (tipo_short, cfg_short) in EV.SHORT_VALIDADAS.items():
+        if par not in datos:
+            continue
+        v = datos[par][0]
+        if tipo_short == 'reversion_short':
+            sen_short = EV.senales_reversion_short(v, cfg_short)
+        elif tipo_short == 'pullback_short':
+            sen_short = EV.senales_pullback_short(v, cfg_short)
+        else:
+            continue
+        for s in sen_short:
+            ts = v[s['i']]['ts']
+            o = idx_short.get((par, ts, 'short'))
+            if o is None:
+                o = {'id': f'{par}-S-{ts}', 'par': par, 'senal_ts': ts,
+                     'senal_fecha': _fecha(ts), 'dir': 'SHORT',
+                     'origen': 'forward' if ts > desde_ts else 'replay',
+                     'capital_referencia': CAPITAL,
+                     'riesgo_pct': round(EV.RIESGO_PCT * 100, 2),
+                     'riesgo_usd': RIESGO_USD}
+                ops.append(o)
+                idx_short[(par, ts, 'short')] = o
+                nuevas += 1
+            risk = s['stop'] - s['entry']
+            if not o.get('congelado'):
+                sz = EV.size_position_short(s['entry'], s['stop']) or {}
+                o.update({
+                    'estrategia': tipo_short,
+                    'entrada': round(s['entry'], 8),
+                    'stop_inicial': round(s['stop'], 8),
+                    'target': round(s['target'], 8),
+                    'riesgo_unidad': round(risk, 8),
+                    'R_objetivo': round((s['entry'] - s['target']) / risk, 3)
+                    if risk > 0 else None,
+                    'be_trigger': round(s['entry'] - s['be_at'] * risk, 8)
+                    if s.get('be_at') and risk > 0 else None,
+                    'unidades': sz.get('unidades'),
+                    'notional_usd': sz.get('notional'),
+                    'margen_20x_usd': sz.get('margen_20x'),
+                    'congelado': True,
+                })
+            o.update(_replay_short(v, s))
             o['actualizado'] = ahora
             actualizadas += 1
 

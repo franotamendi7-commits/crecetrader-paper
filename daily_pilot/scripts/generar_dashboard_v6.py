@@ -618,7 +618,11 @@ def main() -> int:
     mer = mercado()
     _refresh_trackers()          # paper + bos + scalein (forward en vivo)
     lec = lectura_agente(info, niveles)
-
+    video_ok = bool(rv and niveles)
+    if not video_ok:
+        # Sin video vigente NO se inventa un reparto Alcista/Bajista: se dice claro.
+        lec = {'alcista': None, 'bajista': None, 'lateral': None,
+               'evidencia': ['SIN VIDEO VIGENTE — sin análisis de canal hoy']}
     fuen = sorted({x.get('fuente', '') for x in mer if x.get('fuente')})
     # Los nombres en mercado() vienen sin sufijo (BTC, USDBRL, ...).
     DIVISAS_NOMBRES = {'USDBRL', 'EURUSD', 'GBPUSD', 'AUDUSD', 'NZDUSD',
@@ -724,9 +728,22 @@ document.addEventListener('keydown', function(ev) { if (ev.key === 'Escape') { c
 </script>
 '''
 
+    CSS_FUTURO = '''
+/* --- tema futuristico / neon (referencia visual; el motor no cambia) --- */
+body{background:radial-gradient(1200px 600px at 15% -10%, rgba(62,207,122,.10), transparent 60%),radial-gradient(900px 500px at 110% 10%, rgba(90,162,255,.10), transparent 55%),var(--bg)}
+h1,.gtit,.shead h2{text-shadow:0 0 18px rgba(62,207,122,.35)}
+header h1,.grupo .gtit{letter-spacing:1.4px}
+.mcard,.cd,.op,.kpi > div,.nivel{border-color:rgba(62,207,122,.22)}
+.mcard:hover,.cd:hover{border-color:rgba(62,207,122,.55);box-shadow:0 0 22px rgba(62,207,122,.12)}
+.kpi b,.precio,.nivel b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.3px}
+.sem i{box-shadow:0 0 8px currentColor}
+.pill{color:var(--ok);text-shadow:0 0 12px rgba(62,207,122,.6)}
+.badge.no{color:var(--warn);text-shadow:0 0 12px rgba(224,170,76,.5)}
+'''
+
     doc = f'''<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>YouTubeTradingAgent · tablero</title><style>{CSS}</style></head>
+<title>YouTubeTradingAgent · tablero</title><style>{CSS}</style><style>{CSS_FUTURO}</style></head>
 <body><div class="wrap">
 
 <header>
@@ -757,7 +774,8 @@ document.addEventListener('keydown', function(ev) { if (ev.key === 'Escape') { c
 {html_senales_unificado()}
 
 <section class="dom-c">
-  <div class="shead"><h2>Resumen CreceTrader</h2><span class="n">lo que dice el canal</span><span class="hint">resumen diario simple</span></div>
+  <div class="shead"><h2>Resumen CreceTrader</h2><span class="n">REFERENCIA · video (no en vivo)</span><span class="hint">{'sin video vigente' if not video_ok else 'resumen del canal'}</span></div>
+  {('<div class="nota" style="color:var(--warn);margin:6px 0">Sin video vigente: este bloque no aporta señal live. La operación se toma de los trackers FORWARD, no de aquí.</div>' if not video_ok else '')}
   <div class="leer">
     {lcard('a', 'Alcista', lec['alcista'], 'var(--ok)')}
     {lcard('b', 'Bajista', lec['bajista'], 'var(--bad)')}
@@ -778,7 +796,7 @@ document.addEventListener('keydown', function(ev) { if (ev.key === 'Escape') { c
 
 <footer>
   · Los precios son <b>reales</b> (Binance, solo lectura), caché de 5 minutos — no es un feed en vivo.<br>
-  · El reparto Alcista/Bajista se calcula de los <b>niveles dichos en el video</b>: es una lectura del texto, no una predicción.<br>
+  · {'Sin video vigente: no se calcula reparto Alcista/Bajista (no hay análisis de canal).<br>' if not video_ok else '· El reparto Alcista/Bajista se calcula de los <b>niveles dichos en el video</b>: es una lectura del texto, no una predicción.<br>'}
   · Fuente: {esc(", ".join(f for f in fuen if f))} · video {esc(vid)}<br>
   · <span class="warn">PAPER ONLY</span> — no ejecuta órdenes. La decisión la toma el trader.
 </footer>
