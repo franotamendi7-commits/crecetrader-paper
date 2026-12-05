@@ -136,6 +136,19 @@ def _e(x) -> str:
 from panel_operativo import CSS as CSS_OPERATIVO, html as html_operativo
 from panel_pro import CSS as CSS_PRO, html as html_pro
 from tracker_paper import actualizar as actualizar_tracker
+from tracker_bos import actualizar as actualizar_bos
+from tracker_scalein import actualizar as actualizar_scalein
+
+
+def _refresh_trackers():
+    """Actualiza los tres trackers antes de dibujar. Un fallo no rompe el dash."""
+    for nombre, fn in (('paper', actualizar_tracker),
+                      ('bos', actualizar_bos),
+                      ('scalein', actualizar_scalein)):
+        try:
+            fn()
+        except Exception as e:  # noqa: BLE001
+            print(f'[tracker {nombre}] error: {e}', file=sys.stderr)
 
 CSS = CSS_OPERATIVO + CSS_PRO + '''
 :root{--bg:#080c12;--bg2:#0d1420;--card:#131b28;--card2:#182233;--bd:#232f42;--fg:#eaf1f9;
@@ -603,7 +616,7 @@ def main() -> int:
     vid = rv.get('video_id') or info.get('video_id') or ''
     niveles = rv.get('niveles') or []
     mer = mercado()
-    actualizar_tracker()          # journal paper de la estrategia validada
+    _refresh_trackers()          # paper + bos + scalein (forward en vivo)
     lec = lectura_agente(info, niveles)
 
     fuen = sorted({x.get('fuente', '') for x in mer if x.get('fuente')})
