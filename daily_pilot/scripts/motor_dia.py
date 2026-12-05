@@ -31,10 +31,46 @@ FPS = '1/30'
 
 
 def ultimo_video() -> str | None:
+    """Último video del store de conocimiento (fallback)."""
     c = S.conectar()
     r = c.execute("SELECT video_id FROM videos ORDER BY published DESC LIMIT 1").fetchone()
     c.close()
     return r[0] if r else None
+
+
+def ultimo_video_rss() -> str | None:
+    """Último video detectado por RSS (control_diario.py/registro.json).
+
+    Prevalencia: el video del canal RSS no se ve reflejado en el store.db
+    inmediatamente, por lo que se usa el registro de RSS como fuente de
+    verdad para el video 'del día'. Devuelve el video_id más reciente.
+    """
+    reg_path = BASE / 'daily_pilot' / 'registro' / 'registro.json'
+    try:
+        import json
+        if not reg_path.exists():
+            return None
+        reg = json.loads(reg_path.read_text(encoding='utf-8'))
+        videos = reg.get('videos') or {}
+        if not videos:
+            return None
+        # Ordenamos por 'publicado' (o 'detectado') descendente
+        def _pub(v):
+            p = (v or {}).get('publicado') or (v or {}).get('detectado') or ''
+            # normalizar a ISO para ordenar
+            try:
+                from datetime import datetime, timezone
+                return datetime.fromisoformat(p.replace('Z', '+00:00'))
+            except Exception:
+                return datetime.min.replace(tzinfo=timezone.utc)
+        return max(videos.items(), key=lambda kv: _pub(kv[1]))[0]
+    except Exception:
+        return None
+
+
+def ultimo_video_vigente() -> str | None:
+    """Último video a procesar: RSS (control_diario.py), luego store.db."""
+    return ultimo_video_rss() or ultimo_video()
 
 
 def extraer_frames(video_id: str) -> Path:
@@ -74,7 +110,7 @@ def main() -> int:
     ap.add_argument('--sin-vision', action='store_true')
     a = ap.parse_args()
 
-    vid = a.video or ultimo_video()
+    vid = a.video or ultimo_video_vigente()
     if not vid:
         print('sin videos'); return 1
     print(f'video: {vid}')
