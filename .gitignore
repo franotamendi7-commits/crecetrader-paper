@@ -21,3 +21,8 @@ daily_pilot/knowledge/store.db*
 daily_pilot/datos/velas/*_cache.json
 
 .env
+
+# generated / runtime (no commitear)
+data_hist/
+*.err
+datos/*.err
