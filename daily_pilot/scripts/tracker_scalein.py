@@ -4,8 +4,8 @@
 Registra en daily_pilot/datos/tracker_scalein.json las operaciones del
 scale-in Fibonacci con filtro R>=4%, riesgo 2% del capital.
 
-Pares validados (null estricto p=0.00, 6 seeds):
-  BTC, ETH, SOL, XRP, ADA
+Pares que corre (S.PARES_VALIDADOS, scalein_fibo.py):
+  BTC, XRP, HBAR, LINK, AVAX, FIL, NEAR
 
 Idempotente: merge por (par, timestamp). Lee velas directo del historico.
 """
