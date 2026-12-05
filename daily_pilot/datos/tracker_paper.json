@@ -5239,7 +5239,7 @@
       "barras": 86,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -5269,7 +5269,7 @@
       "barras": 85,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5300,7 +5300,7 @@
       "barras": 84,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5331,7 +5331,7 @@
       "barras": 8,
       "cierre_ts": 1786118400000,
       "cierre_fecha": "2026-08-07 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5362,7 +5362,7 @@
       "barras": 7,
       "cierre_ts": 1786118400000,
       "cierre_fecha": "2026-08-07 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5424,7 +5424,7 @@
       "barras": 4,
       "cierre_ts": 1786089600000,
       "cierre_fecha": "2026-08-07 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5486,7 +5486,7 @@
       "barras": 15,
       "cierre_ts": 1786305600000,
       "cierre_fecha": "2026-08-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5517,7 +5517,7 @@
       "barras": 18,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5548,7 +5548,7 @@
       "barras": 16,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5579,7 +5579,7 @@
       "barras": 14,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5610,7 +5610,7 @@
       "barras": 13,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5641,7 +5641,7 @@
       "barras": 12,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5672,7 +5672,7 @@
       "barras": 11,
       "cierre_ts": 1786377600000,
       "cierre_fecha": "2026-08-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5703,7 +5703,7 @@
       "barras": 1,
       "cierre_ts": 1786276800000,
       "cierre_fecha": "2026-08-09 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5734,7 +5734,7 @@
       "barras": 2,
       "cierre_ts": 1786305600000,
       "cierre_fecha": "2026-08-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5796,7 +5796,7 @@
       "barras": 1,
       "cierre_ts": 1786305600000,
       "cierre_fecha": "2026-08-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5827,7 +5827,7 @@
       "barras": 1,
       "cierre_ts": 1786334400000,
       "cierre_fecha": "2026-08-10 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5858,7 +5858,7 @@
       "barras": 2,
       "cierre_ts": 1786363200000,
       "cierre_fecha": "2026-08-10 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5889,7 +5889,7 @@
       "barras": 1,
       "cierre_ts": 1786363200000,
       "cierre_fecha": "2026-08-10 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5920,7 +5920,7 @@
       "barras": 4,
       "cierre_ts": 1786449600000,
       "cierre_fecha": "2026-08-11 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5951,7 +5951,7 @@
       "barras": 3,
       "cierre_ts": 1786449600000,
       "cierre_fecha": "2026-08-11 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -5982,7 +5982,7 @@
       "barras": 25,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6013,7 +6013,7 @@
       "barras": 24,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6044,7 +6044,7 @@
       "barras": 23,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6075,7 +6075,7 @@
       "barras": 6,
       "cierre_ts": 1787011200000,
       "cierre_fecha": "2026-08-18 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6106,7 +6106,7 @@
       "barras": 5,
       "cierre_ts": 1787011200000,
       "cierre_fecha": "2026-08-18 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6137,7 +6137,7 @@
       "barras": 2,
       "cierre_ts": 1787068800000,
       "cierre_fecha": "2026-08-18 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6168,7 +6168,7 @@
       "barras": 6,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6199,7 +6199,7 @@
       "barras": 3,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6230,7 +6230,7 @@
       "barras": 2,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6261,7 +6261,7 @@
       "barras": 1,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6292,7 +6292,7 @@
       "barras": 1,
       "cierre_ts": 1787140800000,
       "cierre_fecha": "2026-08-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6323,7 +6323,7 @@
       "barras": 5,
       "cierre_ts": 1787212800000,
       "cierre_fecha": "2026-08-20 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6706,7 +6706,7 @@
       "barras": 119,
       "cierre_ts": 1789084800000,
       "cierre_fecha": "2026-09-11 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6769,7 +6769,7 @@
       "barras": 10,
       "cierre_ts": 1787529600000,
       "cierre_fecha": "2026-08-24 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6832,7 +6832,7 @@
       "barras": 19,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6863,7 +6863,7 @@
       "barras": 7,
       "cierre_ts": 1787529600000,
       "cierre_fecha": "2026-08-24 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6894,7 +6894,7 @@
       "barras": 119,
       "cierre_ts": 1789156800000,
       "cierre_fecha": "2026-09-11 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6925,7 +6925,7 @@
       "barras": 2,
       "cierre_ts": 1787472000000,
       "cierre_fecha": "2026-08-23 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6956,7 +6956,7 @@
       "barras": 119,
       "cierre_ts": 1789156800000,
       "cierre_fecha": "2026-09-11 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -6987,7 +6987,7 @@
       "barras": 119,
       "cierre_ts": 1789171200000,
       "cierre_fecha": "2026-09-12 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7018,7 +7018,7 @@
       "barras": 119,
       "cierre_ts": 1789171200000,
       "cierre_fecha": "2026-09-12 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7049,7 +7049,7 @@
       "barras": 28,
       "cierre_ts": 1787875200000,
       "cierre_fecha": "2026-08-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7080,7 +7080,7 @@
       "barras": 15,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7111,7 +7111,7 @@
       "barras": 10,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7142,7 +7142,7 @@
       "barras": 14,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7173,7 +7173,7 @@
       "barras": 2,
       "cierre_ts": 1787558400000,
       "cierre_fecha": "2026-08-24 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7204,7 +7204,7 @@
       "barras": 6,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7235,7 +7235,7 @@
       "barras": 23,
       "cierre_ts": 1787875200000,
       "cierre_fecha": "2026-08-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7266,7 +7266,7 @@
       "barras": 22,
       "cierre_ts": 1787875200000,
       "cierre_fecha": "2026-08-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7297,7 +7297,7 @@
       "barras": 4,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7328,7 +7328,7 @@
       "barras": 4,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7359,7 +7359,7 @@
       "barras": 5,
       "cierre_ts": 1787630400000,
       "cierre_fecha": "2026-08-25 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7390,7 +7390,7 @@
       "barras": 3,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7421,7 +7421,7 @@
       "barras": 2,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7452,7 +7452,7 @@
       "barras": 1,
       "cierre_ts": 1787616000000,
       "cierre_fecha": "2026-08-25 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7483,7 +7483,7 @@
       "barras": 5,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7514,7 +7514,7 @@
       "barras": 21,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7545,7 +7545,7 @@
       "barras": 3,
       "cierre_ts": 1787659200000,
       "cierre_fecha": "2026-08-25 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7576,7 +7576,7 @@
       "barras": 4,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7607,7 +7607,7 @@
       "barras": 20,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7638,7 +7638,7 @@
       "barras": 3,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7669,7 +7669,7 @@
       "barras": 19,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7700,7 +7700,7 @@
       "barras": 119,
       "cierre_ts": 1789372800000,
       "cierre_fecha": "2026-09-14 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7731,7 +7731,7 @@
       "barras": 2,
       "cierre_ts": 1787688000000,
       "cierre_fecha": "2026-08-25 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7762,7 +7762,7 @@
       "barras": 18,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7793,7 +7793,7 @@
       "barras": 119,
       "cierre_ts": 1789387200000,
       "cierre_fecha": "2026-09-14 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7824,7 +7824,7 @@
       "barras": 119,
       "cierre_ts": 1789416000000,
       "cierre_fecha": "2026-09-14 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7855,7 +7855,7 @@
       "barras": 119,
       "cierre_ts": 1789430400000,
       "cierre_fecha": "2026-09-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7886,7 +7886,7 @@
       "barras": 4,
       "cierre_ts": 1787832000000,
       "cierre_fecha": "2026-08-27 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7917,7 +7917,7 @@
       "barras": 9,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7948,7 +7948,7 @@
       "barras": 2,
       "cierre_ts": 1787832000000,
       "cierre_fecha": "2026-08-27 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -7979,7 +7979,7 @@
       "barras": 6,
       "cierre_ts": 1787904000000,
       "cierre_fecha": "2026-08-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8010,7 +8010,7 @@
       "barras": 7,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8041,7 +8041,7 @@
       "barras": 7,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8072,7 +8072,7 @@
       "barras": 7,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8103,7 +8103,7 @@
       "barras": 6,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8134,7 +8134,7 @@
       "barras": 5,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8165,7 +8165,7 @@
       "barras": 4,
       "cierre_ts": 1787918400000,
       "cierre_fecha": "2026-08-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8196,7 +8196,7 @@
       "barras": 3,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8227,7 +8227,7 @@
       "barras": 2,
       "cierre_ts": 1787932800000,
       "cierre_fecha": "2026-08-28 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8258,7 +8258,7 @@
       "barras": 7,
       "cierre_ts": 1788278400000,
       "cierre_fecha": "2026-09-01 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8289,7 +8289,7 @@
       "barras": 6,
       "cierre_ts": 1788278400000,
       "cierre_fecha": "2026-09-01 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8382,7 +8382,7 @@
       "barras": 3,
       "cierre_ts": 1788436800000,
       "cierre_fecha": "2026-09-03 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8413,7 +8413,7 @@
       "barras": 2,
       "cierre_ts": 1788422400000,
       "cierre_fecha": "2026-09-03 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8444,7 +8444,7 @@
       "barras": 2,
       "cierre_ts": 1788436800000,
       "cierre_fecha": "2026-09-03 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8475,7 +8475,7 @@
       "barras": 1,
       "cierre_ts": 1788436800000,
       "cierre_fecha": "2026-09-03 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8506,7 +8506,7 @@
       "barras": 30,
       "cierre_ts": 1788955200000,
       "cierre_fecha": "2026-09-09 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8568,7 +8568,7 @@
       "barras": 21,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8599,7 +8599,7 @@
       "barras": 1,
       "cierre_ts": 1788552000000,
       "cierre_fecha": "2026-09-04 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8630,7 +8630,7 @@
       "barras": 27,
       "cierre_ts": 1788940800000,
       "cierre_fecha": "2026-09-09 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8661,7 +8661,7 @@
       "barras": 12,
       "cierre_ts": 1788739200000,
       "cierre_fecha": "2026-09-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8692,7 +8692,7 @@
       "barras": 9,
       "cierre_ts": 1788696000000,
       "cierre_fecha": "2026-09-06 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8723,7 +8723,7 @@
       "barras": 18,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8754,7 +8754,7 @@
       "barras": 11,
       "cierre_ts": 1788739200000,
       "cierre_fecha": "2026-09-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8785,7 +8785,7 @@
       "barras": 8,
       "cierre_ts": 1788696000000,
       "cierre_fecha": "2026-09-06 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8816,7 +8816,7 @@
       "barras": 16,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8847,7 +8847,7 @@
       "barras": 6,
       "cierre_ts": 1788696000000,
       "cierre_fecha": "2026-09-06 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8878,7 +8878,7 @@
       "barras": 15,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8909,7 +8909,7 @@
       "barras": 14,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8940,7 +8940,7 @@
       "barras": 13,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -8971,7 +8971,7 @@
       "barras": 12,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9002,7 +9002,7 @@
       "barras": 11,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9033,7 +9033,7 @@
       "barras": 3,
       "cierre_ts": 1788739200000,
       "cierre_fecha": "2026-09-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9064,7 +9064,7 @@
       "barras": 20,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9095,7 +9095,7 @@
       "barras": 9,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9126,7 +9126,7 @@
       "barras": 1,
       "cierre_ts": 1788724800000,
       "cierre_fecha": "2026-09-06 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9157,7 +9157,7 @@
       "barras": 19,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9188,7 +9188,7 @@
       "barras": 8,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9219,7 +9219,7 @@
       "barras": 18,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9251,7 +9251,7 @@
       "barras": 1,
       "cierre_ts": 1788753600000,
       "cierre_fecha": "2026-09-07 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9281,7 +9281,7 @@
       "barras": 17,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9313,7 +9313,7 @@
       "barras": 1,
       "cierre_ts": 1788768000000,
       "cierre_fecha": "2026-09-07 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9343,7 +9343,7 @@
       "barras": 1,
       "cierre_ts": 1788768000000,
       "cierre_fecha": "2026-09-07 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9374,7 +9374,7 @@
       "barras": 16,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9405,7 +9405,7 @@
       "barras": 1,
       "cierre_ts": 1788768000000,
       "cierre_fecha": "2026-09-07 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9437,7 +9437,7 @@
       "barras": 5,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9498,7 +9498,7 @@
       "barras": 1,
       "cierre_ts": 1788782400000,
       "cierre_fecha": "2026-09-07 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9530,7 +9530,7 @@
       "barras": 4,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9560,7 +9560,7 @@
       "barras": 4,
       "cierre_ts": 1788840000000,
       "cierre_fecha": "2026-09-08 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9592,7 +9592,7 @@
       "barras": 4,
       "cierre_ts": 1788854400000,
       "cierre_fecha": "2026-09-08 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9622,7 +9622,7 @@
       "barras": 4,
       "cierre_ts": 1788854400000,
       "cierre_fecha": "2026-09-08 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9653,7 +9653,7 @@
       "barras": 16,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9684,7 +9684,7 @@
       "barras": 15,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9715,7 +9715,7 @@
       "barras": 1,
       "cierre_ts": 1788883200000,
       "cierre_fecha": "2026-09-08 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9808,7 +9808,7 @@
       "barras": 8,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9839,7 +9839,7 @@
       "barras": 8,
       "cierre_ts": 1789056000000,
       "cierre_fecha": "2026-09-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -9871,7 +9871,7 @@
       "barras": 1,
       "cierre_ts": 1788969600000,
       "cierre_fecha": "2026-09-09 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9933,7 +9933,7 @@
       "barras": 1,
       "cierre_ts": 1788984000000,
       "cierre_fecha": "2026-09-09 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -9995,7 +9995,7 @@
       "barras": 1,
       "cierre_ts": 1788998400000,
       "cierre_fecha": "2026-09-10 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -10026,7 +10026,7 @@
       "barras": 1,
       "cierre_ts": 1789027200000,
       "cierre_fecha": "2026-09-10 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -10057,7 +10057,7 @@
       "barras": 1,
       "cierre_ts": 1789041600000,
       "cierre_fecha": "2026-09-10 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -10088,7 +10088,7 @@
       "barras": 2,
       "cierre_ts": 1789070400000,
       "cierre_fecha": "2026-09-10 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -10118,7 +10118,7 @@
       "barras": 1,
       "cierre_ts": 1789113600000,
       "cierre_fecha": "2026-09-11 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10149,7 +10149,7 @@
       "barras": 10,
       "cierre_ts": 1789329600000,
       "cierre_fecha": "2026-09-13 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10180,7 +10180,7 @@
       "barras": 9,
       "cierre_ts": 1789329600000,
       "cierre_fecha": "2026-09-13 20:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10211,7 +10211,7 @@
       "barras": 15,
       "cierre_ts": 1789444800000,
       "cierre_fecha": "2026-09-15 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10242,7 +10242,7 @@
       "barras": 14,
       "cierre_ts": 1789444800000,
       "cierre_fecha": "2026-09-15 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10273,7 +10273,7 @@
       "barras": 14,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10304,7 +10304,7 @@
       "barras": 7,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10335,7 +10335,7 @@
       "barras": 6,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10397,7 +10397,7 @@
       "barras": 2,
       "cierre_ts": 1789459200000,
       "cierre_fecha": "2026-09-15 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10428,7 +10428,7 @@
       "barras": 2,
       "cierre_ts": 1789473600000,
       "cierre_fecha": "2026-09-15 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10459,7 +10459,7 @@
       "barras": 1,
       "cierre_ts": 1789473600000,
       "cierre_fecha": "2026-09-15 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10490,7 +10490,7 @@
       "barras": 6,
       "cierre_ts": 1789560000000,
       "cierre_fecha": "2026-09-16 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10584,7 +10584,7 @@
       "barras": 4,
       "cierre_ts": 1789560000000,
       "cierre_fecha": "2026-09-16 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -10707,7 +10707,7 @@
       "barras": 9,
       "cierre_ts": 1789819200000,
       "cierre_fecha": "2026-09-19 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10738,7 +10738,7 @@
       "barras": 3,
       "cierre_ts": 1789732800000,
       "cierre_fecha": "2026-09-18 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10831,7 +10831,7 @@
       "barras": 4,
       "cierre_ts": 1789862400000,
       "cierre_fecha": "2026-09-20 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10862,7 +10862,7 @@
       "barras": 9,
       "cierre_ts": 1789992000000,
       "cierre_fecha": "2026-09-21 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10893,7 +10893,7 @@
       "barras": 3,
       "cierre_ts": 1789905600000,
       "cierre_fecha": "2026-09-20 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10924,7 +10924,7 @@
       "barras": 1,
       "cierre_ts": 1789891200000,
       "cierre_fecha": "2026-09-20 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10955,7 +10955,7 @@
       "barras": 119,
       "cierre_ts": 1791590400000,
       "cierre_fecha": "2026-10-10 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -10986,7 +10986,7 @@
       "barras": 1,
       "cierre_ts": 1789905600000,
       "cierre_fecha": "2026-09-20 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11017,7 +11017,7 @@
       "barras": 16,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11048,7 +11048,7 @@
       "barras": 1,
       "cierre_ts": 1789905600000,
       "cierre_fecha": "2026-09-20 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11079,7 +11079,7 @@
       "barras": 119,
       "cierre_ts": 1791604800000,
       "cierre_fecha": "2026-10-10 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11110,7 +11110,7 @@
       "barras": 3,
       "cierre_ts": 1789948800000,
       "cierre_fecha": "2026-09-21 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11141,7 +11141,7 @@
       "barras": 15,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11172,7 +11172,7 @@
       "barras": 14,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11203,7 +11203,7 @@
       "barras": 3,
       "cierre_ts": 1789977600000,
       "cierre_fecha": "2026-09-21 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11234,7 +11234,7 @@
       "barras": 13,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11265,7 +11265,7 @@
       "barras": 1,
       "cierre_ts": 1789948800000,
       "cierre_fecha": "2026-09-21 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11296,7 +11296,7 @@
       "barras": 2,
       "cierre_ts": 1789977600000,
       "cierre_fecha": "2026-09-21 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11327,7 +11327,7 @@
       "barras": 12,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11358,7 +11358,7 @@
       "barras": 1,
       "cierre_ts": 1789977600000,
       "cierre_fecha": "2026-09-21 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11389,7 +11389,7 @@
       "barras": 10,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11482,7 +11482,7 @@
       "barras": 5,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11513,7 +11513,7 @@
       "barras": 5,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11544,7 +11544,7 @@
       "barras": 4,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11575,7 +11575,7 @@
       "barras": 4,
       "cierre_ts": 1790121600000,
       "cierre_fecha": "2026-09-23 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11606,7 +11606,7 @@
       "barras": 1,
       "cierre_ts": 1790092800000,
       "cierre_fecha": "2026-09-22 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11699,7 +11699,7 @@
       "barras": 119,
       "cierre_ts": 1791864000000,
       "cierre_fecha": "2026-10-13 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11730,7 +11730,7 @@
       "barras": 30,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11761,7 +11761,7 @@
       "barras": 1,
       "cierre_ts": 1790164800000,
       "cierre_fecha": "2026-09-23 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11824,7 +11824,7 @@
       "barras": 3,
       "cierre_ts": 1790236800000,
       "cierre_fecha": "2026-09-24 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -11855,7 +11855,7 @@
       "barras": 1,
       "cierre_ts": 1790222400000,
       "cierre_fecha": "2026-09-24 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -11885,7 +11885,7 @@
       "barras": 3,
       "cierre_ts": 1790251200000,
       "cierre_fecha": "2026-09-24 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11917,7 +11917,7 @@
       "barras": 1,
       "cierre_ts": 1790236800000,
       "cierre_fecha": "2026-09-24 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -11947,7 +11947,7 @@
       "barras": 2,
       "cierre_ts": 1790251200000,
       "cierre_fecha": "2026-09-24 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -11979,7 +11979,7 @@
       "barras": 6,
       "cierre_ts": 1790323200000,
       "cierre_fecha": "2026-09-25 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -12009,7 +12009,7 @@
       "barras": 49,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12040,7 +12040,7 @@
       "barras": 24,
       "cierre_ts": 1790596800000,
       "cierre_fecha": "2026-09-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12102,7 +12102,7 @@
       "barras": 22,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12164,7 +12164,7 @@
       "barras": 47,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12195,7 +12195,7 @@
       "barras": 21,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12226,7 +12226,7 @@
       "barras": 46,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12257,7 +12257,7 @@
       "barras": 45,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12288,7 +12288,7 @@
       "barras": 20,
       "cierre_ts": 1790596800000,
       "cierre_fecha": "2026-09-28 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12319,7 +12319,7 @@
       "barras": 17,
       "cierre_ts": 1790568000000,
       "cierre_fecha": "2026-09-28 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12350,7 +12350,7 @@
       "barras": 18,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12381,7 +12381,7 @@
       "barras": 70,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12412,7 +12412,7 @@
       "barras": 17,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12474,7 +12474,7 @@
       "barras": 42,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12505,7 +12505,7 @@
       "barras": 16,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12536,7 +12536,7 @@
       "barras": 41,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12567,7 +12567,7 @@
       "barras": 40,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12598,7 +12598,7 @@
       "barras": 39,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12629,7 +12629,7 @@
       "barras": 13,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12660,7 +12660,7 @@
       "barras": 38,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12691,7 +12691,7 @@
       "barras": 12,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12722,7 +12722,7 @@
       "barras": 37,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12753,7 +12753,7 @@
       "barras": 11,
       "cierre_ts": 1790582400000,
       "cierre_fecha": "2026-09-28 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12784,7 +12784,7 @@
       "barras": 70,
       "cierre_ts": 1791460800000,
       "cierre_fecha": "2026-10-08 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12815,7 +12815,7 @@
       "barras": 1,
       "cierre_ts": 1790481600000,
       "cierre_fecha": "2026-09-27 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12846,7 +12846,7 @@
       "barras": 5,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12877,7 +12877,7 @@
       "barras": 6,
       "cierre_ts": 1790568000000,
       "cierre_fecha": "2026-09-28 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12908,7 +12908,7 @@
       "barras": 5,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12939,7 +12939,7 @@
       "barras": 4,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -12970,7 +12970,7 @@
       "barras": 2,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13001,7 +13001,7 @@
       "barras": 2,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13032,7 +13032,7 @@
       "barras": 1,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13063,7 +13063,7 @@
       "barras": 1,
       "cierre_ts": 1790553600000,
       "cierre_fecha": "2026-09-28 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13095,7 +13095,7 @@
       "barras": 1,
       "cierre_ts": 1790611200000,
       "cierre_fecha": "2026-09-28 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -13188,7 +13188,7 @@
       "barras": 2,
       "cierre_ts": 1790668800000,
       "cierre_fecha": "2026-09-29 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -13218,7 +13218,7 @@
       "barras": 17,
       "cierre_ts": 1790913600000,
       "cierre_fecha": "2026-10-02 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13249,7 +13249,7 @@
       "barras": 14,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13342,7 +13342,7 @@
       "barras": 2,
       "cierre_ts": 1790769600000,
       "cierre_fecha": "2026-09-30 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13373,7 +13373,7 @@
       "barras": 14,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13404,7 +13404,7 @@
       "barras": 8,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13435,7 +13435,7 @@
       "barras": 9,
       "cierre_ts": 1790899200000,
       "cierre_fecha": "2026-10-02 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13466,7 +13466,7 @@
       "barras": 7,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13497,7 +13497,7 @@
       "barras": 12,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13528,7 +13528,7 @@
       "barras": 1,
       "cierre_ts": 1790870400000,
       "cierre_fecha": "2026-10-01 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13590,7 +13590,7 @@
       "barras": 3,
       "cierre_ts": 1790913600000,
       "cierre_fecha": "2026-10-02 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13621,7 +13621,7 @@
       "barras": 2,
       "cierre_ts": 1790956800000,
       "cierre_fecha": "2026-10-02 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13714,7 +13714,7 @@
       "barras": 20,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13745,7 +13745,7 @@
       "barras": 18,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13776,7 +13776,7 @@
       "barras": 21,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13807,7 +13807,7 @@
       "barras": 17,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13838,7 +13838,7 @@
       "barras": 20,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13869,7 +13869,7 @@
       "barras": 16,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13900,7 +13900,7 @@
       "barras": 19,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13931,7 +13931,7 @@
       "barras": 15,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13962,7 +13962,7 @@
       "barras": 18,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -13993,7 +13993,7 @@
       "barras": 14,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14024,7 +14024,7 @@
       "barras": 9,
       "cierre_ts": 1791216000000,
       "cierre_fecha": "2026-10-05 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14055,7 +14055,7 @@
       "barras": 7,
       "cierre_ts": 1791201600000,
       "cierre_fecha": "2026-10-05 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14086,7 +14086,7 @@
       "barras": 6,
       "cierre_ts": 1791201600000,
       "cierre_fecha": "2026-10-05 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14117,7 +14117,7 @@
       "barras": 11,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14148,7 +14148,7 @@
       "barras": 3,
       "cierre_ts": 1791172800000,
       "cierre_fecha": "2026-10-05 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14179,7 +14179,7 @@
       "barras": 10,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14210,7 +14210,7 @@
       "barras": 13,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14241,7 +14241,7 @@
       "barras": 8,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14272,7 +14272,7 @@
       "barras": 11,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14303,7 +14303,7 @@
       "barras": 7,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14334,7 +14334,7 @@
       "barras": 10,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14396,7 +14396,7 @@
       "barras": 8,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14427,7 +14427,7 @@
       "barras": 4,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14489,7 +14489,7 @@
       "barras": 4,
       "cierre_ts": 1791288000000,
       "cierre_fecha": "2026-10-06 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14520,7 +14520,7 @@
       "barras": 1,
       "cierre_ts": 1791244800000,
       "cierre_fecha": "2026-10-06 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14551,7 +14551,7 @@
       "barras": 1,
       "cierre_ts": 1791273600000,
       "cierre_fecha": "2026-10-06 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14582,7 +14582,7 @@
       "barras": 4,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14613,7 +14613,7 @@
       "barras": 2,
       "cierre_ts": 1791302400000,
       "cierre_fecha": "2026-10-06 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14644,7 +14644,7 @@
       "barras": 7,
       "cierre_ts": 1791374400000,
       "cierre_fecha": "2026-10-07 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14675,7 +14675,7 @@
       "barras": 3,
       "cierre_ts": 1791331200000,
       "cierre_fecha": "2026-10-07 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14706,7 +14706,7 @@
       "barras": 5,
       "cierre_ts": 1791374400000,
       "cierre_fecha": "2026-10-07 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14737,7 +14737,7 @@
       "barras": 4,
       "cierre_ts": 1791374400000,
       "cierre_fecha": "2026-10-07 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14768,7 +14768,7 @@
       "barras": 2,
       "cierre_ts": 1791792000000,
       "cierre_fecha": "2026-10-12 08:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14799,7 +14799,7 @@
       "barras": 12,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14830,7 +14830,7 @@
       "barras": 11,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14861,7 +14861,7 @@
       "barras": 10,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14892,7 +14892,7 @@
       "barras": 9,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14923,7 +14923,7 @@
       "barras": 8,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14954,7 +14954,7 @@
       "barras": 6,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -14985,7 +14985,7 @@
       "barras": 5,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -15016,7 +15016,7 @@
       "barras": 4,
       "cierre_ts": 1792022400000,
       "cierre_fecha": "2026-10-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -15047,7 +15047,7 @@
       "barras": 2,
       "cierre_ts": 1792584000000,
       "cierre_fecha": "2026-10-21 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "estrategia": "pullback",
       "congelado": true
     },
@@ -15079,7 +15079,7 @@
       "barras": 1,
       "cierre_ts": 1794326400000,
       "cierre_fecha": "2026-11-10 16:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15110,7 +15110,7 @@
       "barras": 2,
       "cierre_ts": 1794355200000,
       "cierre_fecha": "2026-11-11 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15141,7 +15141,7 @@
       "barras": 1,
       "cierre_ts": 1794355200000,
       "cierre_fecha": "2026-11-11 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15234,7 +15234,7 @@
       "barras": 1,
       "cierre_ts": 1794700800000,
       "cierre_fecha": "2026-11-15 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15296,7 +15296,7 @@
       "barras": 2,
       "cierre_ts": 1795219200000,
       "cierre_fecha": "2026-11-21 00:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15327,7 +15327,7 @@
       "barras": 1,
       "cierre_ts": 1795233600000,
       "cierre_fecha": "2026-11-21 04:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15358,7 +15358,7 @@
       "barras": 2,
       "cierre_ts": 1795262400000,
       "cierre_fecha": "2026-11-21 12:00",
-      "actualizado": "2026-12-05T22:21:57Z",
+      "actualizado": "2026-12-05T22:27:13Z",
       "congelado": true
     },
     {
@@ -15390,7 +15390,7 @@
       "barras": 1,
       "cierre_ts": 1796428800000,
       "cierre_fecha": "2026-12-05 00:00",
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "XRPUSDT-1796414400000",
@@ -15421,7 +15421,7 @@
       "barras": 5,
       "cierre_ts": null,
       "cierre_fecha": null,
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "ARBUSDT-1796428800000",
@@ -15452,7 +15452,7 @@
       "barras": 1,
       "cierre_ts": 1796443200000,
       "cierre_fecha": "2026-12-05 04:00",
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "XRPUSDT-1796428800000",
@@ -15483,7 +15483,7 @@
       "barras": 1,
       "cierre_ts": 1796443200000,
       "cierre_fecha": "2026-12-05 04:00",
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "ARBUSDT-1796443200000",
@@ -15514,7 +15514,7 @@
       "barras": 1,
       "cierre_ts": 1796457600000,
       "cierre_fecha": "2026-12-05 08:00",
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "XRPUSDT-1796443200000",
@@ -15545,7 +15545,7 @@
       "barras": 2,
       "cierre_ts": 1796472000000,
       "cierre_fecha": "2026-12-05 12:00",
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "ARBUSDT-1796457600000",
@@ -15576,7 +15576,7 @@
       "barras": 1,
       "cierre_ts": 1796472000000,
       "cierre_fecha": "2026-12-05 12:00",
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "ARBUSDT-1796472000000",
@@ -15607,7 +15607,7 @@
       "barras": 1,
       "cierre_ts": null,
       "cierre_fecha": null,
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     },
     {
       "id": "XRPUSDT-1796472000000",
@@ -15638,12 +15638,12 @@
       "barras": 1,
       "cierre_ts": null,
       "cierre_fecha": null,
-      "actualizado": "2026-12-05T22:21:57Z"
+      "actualizado": "2026-12-05T22:27:13Z"
     }
   ],
   "desde_ts": 1795608000000,
   "desde": "2026-11-25 12:00",
-  "generado": "2026-12-05T22:21:57Z",
+  "generado": "2026-12-05T22:27:13Z",
   "estrategia": {
     "nombre": "Cartera mixta 6 pares",
     "timeframe": "4h",
