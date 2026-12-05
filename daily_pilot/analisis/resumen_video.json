@@ -1,41 +1,97 @@
 {
-  "video_id": "P3sAcTVAgxA",
-  "titulo": "PREPARANDO DICIEMBRE: Bitcoin aguanta los 60.000 pese a la salida",
-  "url": "https://www.youtube.com/watch?v=P3sAcTVAgxA",
-  "publicado": "2026-11-30T10:26:00+00:00",
-  "duracion_min": 23.4,
-  "fuente": "transcript real (1185 cues, VTT es, 1404s) + analisis P3sAcTVAgxA_analisis.json",
-  "sesgo": "LATERAL / RANGO 56.750-61.247. BTC aguanta 60.000 pese a salidas de ETF. Precaucion: no perseguir, esperar cierre.",
-  "tesis": "CreceTrader prepara diciembre con Bitcoin sosteniendo la zona de 60.000 a pesar de las salidas de ETF. El rango 56.750-61.247 sigue vigente: desde que hizo el calculo, el precio vuelve a 56.750 y vuelve a subir. Los ultimos 4 dias se movio entre 59.300 y 60.500. Niveles citados: 56.750 (36 menciones), 61.247 (15), 60.000/61.000/62.000 (9), 59.300-60.500, 51.585 como referencia bajista. Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6. Instrumentos: BTC 81, XAUUSD 12, ETH 9, NQ 8.",
+  "video_id": "Py5hHZVsvBY",
+  "titulo": "Bitcoin vuelve a los 44.100: el precio que ya fue clave en 2024 para volver a subir",
+  "url": "https://www.youtube.com/watch?v=Py5hHZVsvBY",
+  "publicado": "2026-12-05T00:00:00+00:00",
+  "duracion_min": 26.4,
+  "fuente": "transcript real (1343 cues) + analisis Py5hHZVsvBY_analisis.json (textual, sin vision)",
+  "sesgo": "Referencia textual. Niveles citados: 16,000 - 56,750. Lectura del texto, no prediccion. PAPER_ONLY.",
+  "tesis": "CreceTrader analiza el mercado. Instrumentos: BTC 48, XAUUSD 12, ETH 6, NQ 3. Timeframes: Weekly 24, 4H 7, Daily 6, Intradia 3. Conceptos: entrada (23), holders (15), liquidez (3), estructura (3), tendencia (3). Niveles mas citados: 44,100 (36), 42,100 (15), 51,585 (6), 34,373 (6), 42,295 (3).",
   "niveles": [
-    {"precio": 56750, "tipo": "soporte / base del rango", "detalle": "36 menciones. 'desde que hice el calculo, cuando el precio llego a los 56,750' (00:01)."},
-    {"precio": 61247, "tipo": "techo del rango", "detalle": "15 menciones. 'mantenerlo enredado dentro de este contexto de los 61,247' (00:01)."},
-    {"precio": 60000, "tipo": "zona actual", "detalle": "9 menciones. 'moviendose por ahi alrededor de los 60,000, 61,000, 62,000' (00:03)."},
-    {"precio": 60527, "tipo": "referencia intradia", "detalle": "9 menciones. 'ha visitado hasta los 60,527' (00:21)."},
-    {"precio": 59300, "tipo": "bajo de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
-    {"precio": 60500, "tipo": "alto de los ultimos 4 dias", "detalle": "6 menciones. 'entre los 59,300 y los 60,500' (00:00)."},
-    {"precio": 62000, "tipo": "referencia", "detalle": "6 menciones. 'alrededor de los 60,000, 61,000, 62,000' (00:03)."},
-    {"precio": 51585, "tipo": "referencia bajista", "detalle": "6 menciones. 'tenemos los 51,585' (00:09)."},
-    {"precio": 59927, "tipo": "punto de partida", "detalle": "6 menciones. 'punto de partida 59,927' (00:21)."},
-    {"precio": 60493, "tipo": "referencia intradia Europa", "detalle": "6 menciones. 'ha tocado durante la jornada los 60,493' (00:21)."}
+    {
+      "precio": 44100,
+      "tipo": "nivel clave",
+      "detalle": "36 menciones. 'Saludos cordiales. Bitcoin hoy se encuentra sobre los 44.100$.'",
+      "menciones": 36
+    },
+    {
+      "precio": 42100,
+      "tipo": "nivel clave",
+      "detalle": "15 menciones. 'Si nos fijamos en los futuros ha llegado casi casi casi a los 42.100'",
+      "menciones": 15
+    },
+    {
+      "precio": 51585,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'arrastraría al contado de bitcoin como pasó en los 51.585'",
+      "menciones": 6
+    },
+    {
+      "precio": 34373,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'caída, pues hasta aquí, pues bien, tenemos los 34.373.'",
+      "menciones": 6
+    },
+    {
+      "precio": 42295,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'faltaron, el mínimo se quedó y este mínimo, 42.295'",
+      "menciones": 3
+    },
+    {
+      "precio": 50000,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'Y si has decidido quedarte en el mercado o has decidido comprar en 50.000 y ahora'",
+      "menciones": 3
+    },
+    {
+      "precio": 56750,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'dentro de ese contexto. Y 51.585 y 56.750. Estos serían en'",
+      "menciones": 3
+    },
+    {
+      "precio": 19000,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'en 2022, finales de 2022, precios sobre los 19.000 16.000 dólares de bitcoin?'",
+      "menciones": 3
+    },
+    {
+      "precio": 16000,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'en 2022, finales de 2022, precios sobre los 19.000 16.000 dólares de bitcoin?'",
+      "menciones": 3
+    }
   ],
   "escenarios": [
-    {"nombre": "Rango vigente", "probabilidad": "escenario base", "detalle": "BTC oscila 56.750-61.247, con foco en la zona 60.000."},
-    {"nombre": "Ruptura de techo", "probabilidad": "vigilada", "detalle": "Si supera 61.247, cambia el contexto del rango."},
-    {"nombre": "Perdida de soporte", "probabilidad": "riesgo", "detalle": "Si cede 56.750, referencia bajista 51.585."}
+    {
+      "nombre": "Rango / consenso del video",
+      "probabilidad": "referencia",
+      "detalle": "Zona entre 16,000 y 56,750 segun los niveles mencionados."
+    },
+    {
+      "nombre": "Ruptura hacia arriba",
+      "probabilidad": "vigilada",
+      "detalle": "Superar 56,750 cambia el contexto."
+    },
+    {
+      "nombre": "Ruptura hacia abajo",
+      "probabilidad": "riesgo",
+      "detalle": "Ceder 16,000 abre referencia bajista."
+    }
   ],
   "macro": [
-    "Bitcoin aguanta 60.000 pese a salidas de ETF.",
-    "Preparacion de diciembre tras las caidas de octubre y noviembre.",
-    "Timeframes: Weekly 12 / Intradia 12 / 4H 8 / Daily 6.",
-    "Instrumentos: BTC 81, oro 12, ETH 9, NQ 8."
+    "Instrumentos: BTC 48, XAUUSD 12, ETH 6, NQ 3.",
+    "Timeframes: Weekly 24, 4H 7, Daily 6, Intradia 3.",
+    "Conceptos: entrada (23), holders (15), liquidez (3), estructura (3), tendencia (3)."
   ],
   "frases_clave": [
-    "Bitcoin aguanta los 60.000 pese a la salida.",
-    "Desde que hice el calculo, cuando el precio llego a los 56,750 vuelve a subir.",
-    "Los ultimos 4 dias entre 59,300 y 60,500."
+    "Saludos cordiales. Bitcoin hoy se encuentra sobre los 44.100$.",
+    "Si nos fijamos en los futuros ha llegado casi casi casi a los 42.100",
+    "arrastraría al contado de bitcoin como pasó en los 51.585"
   ],
-  "conexion_estrategia": "Confirma el sesgo de rango lateral del video anterior (DTmS7zDo6TE, 55k-67k). No cambia cartera. Refuerza operar extremos del rango y esperar cierre de vela. Las estrategias RANGO_SHY y pullback de GCG7/HGH7 siguen vigentes. PAPER_ONLY.",
-  "veredicto": "RANGO 56.750-61.247 — no altera la cartera. Confirma cautela y espera de cierre.",
-  "analizado_at": "2026-11-30T09:20:00Z"
+  "conexion_estrategia": "Referencia del video (textual). No cambia la cartera automaticamente. PAPER_ONLY.",
+  "veredicto": "Referencia del video - no es senal operativa automatizada. PAPER_ONLY.",
+  "analizado_at": "2026-12-05T22:05:05.769021+00:00",
+  "procedencia": "extraccion textual de la transcripcion (sin vision)"
 }
