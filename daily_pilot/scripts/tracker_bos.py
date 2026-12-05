@@ -35,6 +35,79 @@ def _v_sin_abierta(v: list, tf_ms: int) -> list:
     return v
 
 
+def _simular_estado(v, s):
+    """Simula una operación y devuelve el estado (reemplaza a T.simular_estado,
+    que no existe en test_bos). Long y short, con BE y salida parcial."""
+    i = s['i4']; e = float(s['entry']); st0 = float(s['stop']); tg = float(s['target'])
+    maxb = int(s.get('max_bars', 96))
+    if s.get('dir') == 'short':
+        risk = st0 - e
+        if risk <= 0:
+            return {'estado': 'INVALIDA', 'resultado_R': 0.0, 'R_actual': 0.0,
+                    'stop_actual': st0, 'barras': 0, 'cierre_ts': None}
+        R = (e - tg) / risk
+        be = e - s['be_at'] * risk if s.get('be_at') else None
+        st = st0; be_hit = False; partial = False; realized = 0.0
+        estado = 'ABIERTA'; cierre_ts = None; barras = 0
+        fin = min(i + maxb, len(v))
+        for j in range(i + 1, fin):
+            barras = j - i
+            hi, lo = v[j]['high'], v[j]['low']
+            if be and not be_hit and lo <= be:
+                be_hit = True; st = e
+            if not partial and lo <= e - risk:
+                partial = True; realized += 0.5
+            if hi >= st:
+                realized += -0.5 if partial else -1.0
+                estado = 'CERRADA_STOP'; cierre_ts = v[j]['ts']; break
+            if lo <= tg:
+                realized += 0.5 * R if partial else R
+                estado = 'CERRADA_TARGET'; cierre_ts = v[j]['ts']; break
+        if estado == 'ABIERTA':
+            if i + maxb <= len(v):
+                estado = 'CERRADA_TIEMPO'; cierre_ts = v[fin - 1]['ts']
+            else:
+                ultimo = v[-1]['close']
+                realized += (0.5 if partial else 1.0) * (e - ultimo) / risk
+        return {'estado': estado, 'resultado_R': round(realized, 4),
+                'R_actual': round(realized, 4), 'stop_actual': round(st, 8),
+                'barras': barras, 'cierre_ts': cierre_ts}
+    # long
+    risk = e - st0
+    if risk <= 0:
+        return {'estado': 'INVALIDA', 'resultado_R': 0.0, 'R_actual': 0.0,
+                'stop_actual': st0, 'barras': 0, 'cierre_ts': None}
+    R = (tg - e) / risk
+    be = e + s['be_at'] * risk if s.get('be_at') else None
+    st = st0; be_hit = False; partial = False; realized = 0.0
+    estado = 'ABIERTA'; cierre_ts = None; barras = 0
+    fin = min(i + maxb, len(v))
+    for j in range(i + 1, fin):
+        barras = j - i
+        hi, lo = v[j]['high'], v[j]['low']
+        if be and not be_hit and hi >= be:
+            be_hit = True; st = e
+        if not partial and hi >= e + risk:
+            partial = True; realized += 0.5
+        if lo <= st:
+            realized += (0.5 * (0.0 if st == e else -1.0) if partial
+                         else (0.0 if st == e else -1.0))
+            estado = 'CERRADA_BE' if st == e else 'CERRADA_STOP'
+            cierre_ts = v[j]['ts']; break
+        if hi >= tg:
+            realized += 0.5 * R if partial else R
+            estado = 'CERRADA_TARGET'; cierre_ts = v[j]['ts']; break
+    if estado == 'ABIERTA':
+        if i + maxb <= len(v):
+            estado = 'CERRADA_TIEMPO'; cierre_ts = v[fin - 1]['ts']
+        else:
+            ultimo = v[-1]['close']
+            realized += (0.5 if partial else 1.0) * (ultimo - e) / risk
+    return {'estado': estado, 'resultado_R': round(realized, 4),
+            'R_actual': round(realized, 4), 'stop_actual': round(st, 8),
+            'barras': barras, 'cierre_ts': cierre_ts}
+
+
 def actualizar(verbose=False):
     j = json.loads(J.read_text()) if J.exists() else {
         'version': 1, 'paper_only': True, 'creado': iso(), 'operaciones': []}
@@ -81,7 +154,7 @@ def actualizar(verbose=False):
                 s_eff['target'] = o['target']
             # Una operación ABIERTA no se marca cerrada hasta que stop/target/time
             # realmente se cumplen (bug corregido: antes quedaba CERRADA_BOS R=0).
-            st = T.simular_estado(v4, [s_eff])[0]
+            st = _simular_estado(v4, s_eff)
             o.update({'estado': st['estado'],
                       'resultado_R': st['resultado_R'],
                       'R_actual': st.get('R_actual'),
