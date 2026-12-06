@@ -270,6 +270,7 @@ def actualizar(verbose: bool = False) -> dict:
     # El replay (historico) NO se toca (es el registro). Si faltan velas 1w/1d o hay error
     # -> 'any' (sin gate). 'none' lo descartan ambos bucles.
     allowed_dir = {}
+    correccion = set()  # pars en modo correccion (opcion D): emite long y short con riesgo 1-2%
     for _par in datos:
         try:
             _wv = EV.cargar(_par, '1w'); _dv = EV.cargar(_par, '1d')
@@ -283,7 +284,7 @@ def actualizar(verbose: bool = False) -> dict:
             _w_dir = ('alcista' in _wn) or ('bajista' in _wn)
             if _dj == 'long': _a = 'long'
             elif _dj == 'short': _a = 'short'
-            elif _dj == 'correccion': _a = 'none'  # opcion C: correccion no se emite (tipo de op propio, ver playbook C11)
+            elif _dj == 'correccion': _a = 'any'; correccion.add(_par)  # opcion D: correccion = tipo de op propio (1-2%), emite long y short; marcado tipo_operacion='correccion'
             elif _dj == 'no_operar': _a = 'any' if not _w_dir else 'none'  # W=rango->any; W dir+4H/D en contra->none (bloquear)
             else: _a = None  # salida nueva de determinar(): fail-closed (bloquear) + log
             if _a is None: print(f"  [C01] WARN {_par}: direccion jerarquia desconocida ({_dj}) -> bloqueado")
@@ -299,12 +300,15 @@ def actualizar(verbose: bool = False) -> dict:
             if ts > desde_ts and allowed_dir.get(par) in (None, 'short', 'none') and o is None:
                 continue  # C01: no emitir forward LONG que contradiga (incl. no_operar con W dir)
             if o is None:
+                _is_corr = par in correccion
+                _pct = (0.015 if _is_corr else (EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT))
                 o = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
                      'senal_fecha': _fecha(ts),
+                     'tipo_operacion': 'correccion' if _is_corr else 'long',
                      'origen': 'forward' if ts > desde_ts else 'replay',
                      'capital_referencia': CAPITAL,
-                     'riesgo_pct': round((EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT) * 100, 2),
-                     'riesgo_usd': round(CAPITAL * (EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT), 2)}
+                     'riesgo_pct': round(_pct * 100, 2),
+                     'riesgo_usd': round(CAPITAL * _pct, 2)}
                 ops.append(o)
                 idx[(par, ts)] = o
                 nuevas += 1
@@ -359,12 +363,15 @@ def actualizar(verbose: bool = False) -> dict:
             if ts > desde_ts and allowed_dir.get(par) in (None, 'long', 'none') and o is None:
                 continue  # C01: no emitir forward SHORT que contradiga (incl. no_operar con W dir)
             if o is None:
+                _is_corr = par in correccion
+                _pct = 0.015 if _is_corr else EV.RIESGO_PCT
                 o = {'id': f'{par}-S-{ts}', 'par': par, 'senal_ts': ts,
                      'senal_fecha': _fecha(ts), 'dir': 'SHORT',
+                     'tipo_operacion': 'correccion' if _is_corr else 'short',
                      'origen': 'forward' if ts > desde_ts else 'replay',
                      'capital_referencia': CAPITAL,
-                     'riesgo_pct': round(EV.RIESGO_PCT * 100, 2),
-                     'riesgo_usd': RIESGO_USD}
+                     'riesgo_pct': round(_pct * 100, 2),
+                     'riesgo_usd': round(CAPITAL * _pct, 2)}
                 ops.append(o)
                 idx_short[(par, ts, 'short')] = o
                 nuevas += 1
