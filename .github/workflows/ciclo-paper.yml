@@ -26,6 +26,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: 0/5 · Velas desde el repo de datos (crecetrader-datos)
+        run: |
+          if git clone --depth 1 https://github.com/franotamendi7-commits/crecetrader-datos.git /tmp/datos 2>/dev/null \
+             && cp /tmp/datos/velas/*.json daily_pilot/datos/velas/ 2>/dev/null; then
+            echo "velas del repo de datos: $(ls daily_pilot/datos/velas/*.json | wc -l)"
+          else
+            echo "AVISO: no se pudo traer el repo de datos; actualizar_velas hara backfill completo desde Binance"
+          fi
+
       - name: Python 3.11
         uses: actions/setup-python@v5
         with:
