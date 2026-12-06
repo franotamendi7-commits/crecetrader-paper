@@ -536,7 +536,13 @@ def html_senales_unificado() -> str:
     # Las no válidas no pueden caerse del recorte de 10: son las que hay que ver.
     invalidas = [o for o in ops_fwd if o.get('valida') is False or _entrada_en_vela(o)[0] is False]
     resto = [o for o in ops_fwd if o not in invalidas]
-    hist = invalidas + resto[-10:]
+    # Se muestran TODAS las activas + las inválidas + las 10 más recientes cerradas:
+    # una operación ACTIVA no puede quedar fuera del recorte "últimas 10".
+    _act = [o for o in ops_fwd if not str(o.get('estado') or '').startswith('CERRADA')]
+    hist = list(invalidas) + [o for o in _act if o not in invalidas]
+    for _o in reversed(resto[-10:]):
+        if _o not in hist and str(_o.get('estado') or '').startswith('CERRADA'):
+            hist.append(_o)
     n_fwd = len(ops_fwd)
     n_act = len([o for o in hist if not str(o.get('estado') or '').startswith('CERRADA')])
     if not hist:
@@ -566,8 +572,51 @@ def html_senales_unificado() -> str:
     return (f'<div class="sg-c"><div class="mt">Señales · paper trading · FORWARD</div>'
             f'<div class="kpi"><div><span>Señales forward</span><b>{n_fwd}</b></div>'
             f'<div><span>Activas</span><b>{n_act}</b></div>'
-            f'<div><span>Historial (últimas 10)</span><b>{len(hist)}</b></div></div>'
+            f'<div><span>Historial (activas + recientes)</span><b>{len(hist)}</b></div></div>'
             f'{items}</div>')
+
+
+def _entrada_en_vela(o: dict):
+    """True si la entrada cae en el rango de la vela del senal_ts.
+
+    Paper y scale-in se miden contra 4h. BOS toma la entrada del cierre 1h
+    (test_bos.py), así que se mide contra 1h y, si no hay, contra 4h.
+    Tolerancia de 1e-4 relativa: Yahoo imprime el high con más decimales
+    que el journal (USDBRL 5.5947 vs 5.59469986).
+    """
+    par, ts, ent = o.get('par') or '', o.get('senal_ts'), o.get('entrada')
+    if ent is None or ts is None:
+        return None, 'sin entrada'
+    tfs = ('1h', '4h') if o.get('_tracker') == 'tracker_bos.json' else ('4h',)
+    for tf in tfs:
+        b = _vela_de(par, tf, ts)
+        if not b:
+            continue
+        tol = abs(ent) * 1e-4
+        if b['low'] - tol <= ent <= b['high'] + tol:
+            return True, tf
+    return False, 'fuera de la vela cerrada'
+
+
+def _vela_de(par: str, tf: str, ts):
+    """Vela cerrada con ese timestamp, o None. Solo lectura."""
+    raw = cargar(PILOT / 'datos' / 'velas' / f'{par}_{tf}.json') or {}
+    velas = raw.get('velas') if isinstance(raw, dict) else raw
+    if not isinstance(velas, list):
+        return None
+    for x in velas:
+        if x.get('ts') == ts:
+            return x
+    return None
+
+
+def _refresh_trackers():
+    """Los trackers (paper/bos/scalein) son la fuente de verdad y los mantiene el
+    diario/bot. Se dibuja con lo que YA están: no se re-ejecuta actualizar() aquí
+    porque re-deriva desde velas y podría sobrescribir las señales forward fusionadas.
+    (El refactor del bot renombró actualizar_* -> actualizar y dejó esta llamada
+    sin definir; se deja no-op hasta restablecer el refresh correctamente.)"""
+    return
 
 
 def main() -> int:
