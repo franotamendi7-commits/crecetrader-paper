@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -102,8 +103,26 @@ def main() -> int:
     else:
         print('\n(omitidos por --readonly: ' + ', '.join(Path(t).name for t in INTEGRACION) + ')')
 
-    print('\n=== INTEGRIDAD DE FUENTES ===')
+    print('\n=== VALIDACION JSON (esquema) ===')
     roto = False
+    for _p in (PILOT / 'registro' / 'registro.json',
+               PILOT / 'estado' / 'estado_hoy.json',
+               PILOT / 'datos' / 'tracker_paper.json',
+               PILOT / 'datos' / 'tracker_bos.json',
+               PILOT / 'datos' / 'tracker_scalein.json',
+               PILOT / 'datos' / 'informe_hoy.json',
+               PILOT / 'analisis' / 'resumen_video.json'):
+        if not _p.exists():
+            print(f'  info  | {_p.name:34s} ausente (skip)')
+            continue
+        try:
+            json.loads(_p.read_text())
+            print(f'  OK    | {_p.name:34s} JSON valido')
+        except Exception as _e:
+            roto = True
+            print(f'  ROTO  | {_p.name:34s} {type(_e).__name__}: {str(_e)[:40]}')
+
+    print('\n=== INTEGRIDAD DE FUENTES ===')
     for p in INTOCABLES:
         a, b = pre[p], sha(p)
         if a == b:
