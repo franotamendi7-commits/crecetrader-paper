@@ -54,6 +54,7 @@ HERMETICOS = [
     'daily_pilot/tests/test_precios.py',
     'daily_pilot/test_signal_classifier.py',
     'daily_pilot/risk_manager/test_risk_manager.py',
+    'daily_pilot/tests/test_c01_correccion.py',
 ]
 # Integracion: reescriben artefactos derivados y/o tocan store.db.
 INTEGRACION = [
