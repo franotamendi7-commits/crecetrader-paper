@@ -111,8 +111,8 @@ def actualizar(verbose=False):
                        'senal_fecha': fecha(ts),
                        'origen': 'replay' if not j.get('desde_ts') or ts <= j['desde_ts'] else 'forward'}
                 rec.update({'estrategia': 'scalein_fibo', 'legs': o['legs'],
-                            'entrada': round(o.get('entry', o['stop']), 2),
-                            'stop': round(o['stop'], 2), 'target': round(o['target'], 2),
+                            'entrada': round(o.get('entry') or o['legs_detail'][0][1], 8),
+                            'stop': round(o['stop'], 8), 'target': round(o['target'], 8),
                             'R': round(o.get('R', 0), 4),
                             'estado': 'CERRADA_SCALEIN',
                             'cierre_fecha': fecha(ts), 'emitida': ahora,
