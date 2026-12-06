@@ -30,6 +30,9 @@ PILOT = BASE / 'daily_pilot'
 sys.path.insert(0, str(PILOT / 'scripts'))
 
 import estrategias_validadas as EV  # noqa: E402
+sys.path.insert(0, str(PILOT / 'core'))
+from tramos import regimen_de  # noqa: E402
+from jerarquia import determinar  # noqa: E402
 
 JOURNAL = PILOT / 'datos' / 'tracker_paper.json'
 CARTERA = PILOT / 'datos' / 'cartera_mixta.json'
@@ -258,10 +261,43 @@ def actualizar(verbose: bool = False) -> dict:
     ops = j['operaciones']
     idx = {(o.get('par'), int(o.get('senal_ts') or 0)): o for o in ops}
     nuevas = actualizadas = 0
+    # C01 — jerarquia W>D>4H (core/jerarquia.py): gate de las señales FORWARD NUEVAS.
+    # Solo se emiten forward signals alineadas con la direccion de la jerarquia
+    # (long/short). 'correccion' -> la SEMANAL manda (long si W alcista, short si W bajista).
+    # Solo se alinea la DIRECCION. 'no_operar' tiene DOS causas: (a) W=rango/sin det ->
+    # 'any' (sin direccion macro -> la estrategia 4H procede, no congelamos forward); o
+    # (b) W direccional pero 4H/D en contra -> 'none' (bloquear ambas: C01 prohíbe operar).
+    # El replay (historico) NO se toca (es el registro). Si faltan velas 1w/1d o hay error
+    # -> 'any' (sin gate). 'none' lo descartan ambos bucles.
+    allowed_dir = {}
+    for _par in datos:
+        try:
+            _wv = EV.cargar(_par, '1w'); _dv = EV.cargar(_par, '1d')
+            if not _wv or not _dv:
+                allowed_dir[_par] = 'any'
+                if verbose: print(f"  [C01] {_par}: sin velas 1w/1d -> sin gate (fallback)")
+                continue
+            _w = regimen_de(_wv)['regimen']; _d = regimen_de(_dv)['regimen']; _h = regimen_de(datos[_par][0])['regimen']
+            _dj = determinar(_w, _d, _h)['direccion']
+            _wn = str(_w or '').lower().replace('tendencia_', '')
+            _w_dir = ('alcista' in _wn) or ('bajista' in _wn)
+            if _dj == 'long': _a = 'long'
+            elif _dj == 'short': _a = 'short'
+            elif _dj == 'correccion': _a = 'none'  # opcion C: correccion no se emite (tipo de op propio, ver playbook C11)
+            elif _dj == 'no_operar': _a = 'any' if not _w_dir else 'none'  # W=rango->any; W dir+4H/D en contra->none (bloquear)
+            else: _a = None  # salida nueva de determinar(): fail-closed (bloquear) + log
+            if _a is None: print(f"  [C01] WARN {_par}: direccion jerarquia desconocida ({_dj}) -> bloqueado")
+            allowed_dir[_par] = _a
+            if verbose: print(f"  [C01] {_par}: W={_wn} D={_d} 4H={_h} -> {_dj} allow={_a}")
+        except Exception as _e:
+            allowed_dir[_par] = 'any'
+            if verbose: print(f"  [C01] {_par}: ERROR jerarquia ({_e}) -> sin gate (fallback)")
     for par, (v, sen) in datos.items():
         for s in sen:
             ts = v[s['i']]['ts']
             o = idx.get((par, ts))
+            if ts > desde_ts and allowed_dir.get(par) in (None, 'short', 'none') and o is None:
+                continue  # C01: no emitir forward LONG que contradiga (incl. no_operar con W dir)
             if o is None:
                 o = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
                      'senal_fecha': _fecha(ts),
@@ -302,10 +338,12 @@ def actualizar(verbose: bool = False) -> dict:
             o['actualizado'] = ahora
             actualizadas += 1
 
-    # ---- SHORTs validados (solo combinaciones con ventaja estadística) ----
+    # SHORTs validados (solo combinaciones con ventaja estadística).
+    # Si el modulo no define SHORT_VALIDADAS (aun no hay shorts validados), se omite
+    # la seccion en lugar de revientar el updater con AttributeError.
     idx_short = {(o.get('par'), int(o.get('senal_ts') or 0), 'short'): o
                  for o in ops if str(o.get('dir') or '').upper() == 'SHORT'}
-    for par, (tipo_short, cfg_short) in EV.SHORT_VALIDADAS.items():
+    for par, (tipo_short, cfg_short) in getattr(EV, 'SHORT_VALIDADAS', {}).items():
         if par not in datos:
             continue
         v = datos[par][0]
@@ -318,6 +356,8 @@ def actualizar(verbose: bool = False) -> dict:
         for s in sen_short:
             ts = v[s['i']]['ts']
             o = idx_short.get((par, ts, 'short'))
+            if ts > desde_ts and allowed_dir.get(par) in (None, 'long', 'none') and o is None:
+                continue  # C01: no emitir forward SHORT que contradiga (incl. no_operar con W dir)
             if o is None:
                 o = {'id': f'{par}-S-{ts}', 'par': par, 'senal_ts': ts,
                      'senal_fecha': _fecha(ts), 'dir': 'SHORT',
