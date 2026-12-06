@@ -543,7 +543,8 @@ def _op_detalle(o: dict) -> str:
     ok_vela, motivo = _entrada_en_vela(o)
     val = 'NO VÁLIDA' if (o.get('valida') is False or ok_vela is False) else (f'ok · {motivo}' if ok_vela else motivo)
     filas = [
-        ('Par', o.get('par')), ('Estrategia', o.get('estrategia')), ('Origen', o.get('origen')),
+        ('Par', o.get('par')), ('Estrategia', o.get('estrategia')),
+        ('Tipo', o.get('tipo_operacion') or 'long'), ('Origen', o.get('origen')),
         ('Estado', o.get('estado')), ('Validación', val), ('Entrada', o.get('entrada')),
         ('Stop', o.get('stop') or o.get('stop_inicial')), ('Target', o.get('target')),
         ('R objetivo', o.get('R_objetivo')), ('Resultado R', o.get('resultado_R')),
@@ -601,6 +602,9 @@ def html_senales_unificado() -> str:
             tgt = _e(o.get('target') or '—')
             ec = _e(o.get('estado') or 'ABIERTA')
             tag = 'ok' if not str(o.get('estado') or '').startswith('CERRADA') else 'muted'
+            tipo = o.get('tipo_operacion') or 'long'
+            tipo_tag = 'warn' if tipo == 'correccion' else tag
+            tipo_lbl = 'CORRECCIÓN 1.5%' if tipo == 'correccion' else ('LONG' if tipo == 'long' else ('SHORT' if tipo == 'short' else tipo))
             ok_vela, motivo = _entrada_en_vela(o)
             if o.get('valida') is False or ok_vela is False:
                 vela_tag, vela_txt = 'bad', 'NO VÁLIDA'
@@ -611,6 +615,7 @@ def html_senales_unificado() -> str:
             items += (
                 f'<a class="mcard-link op-link" href="#op-{i}">'
                 f'<div class="op"><div class="h"><span>{par} · {_e(o.get("estrategia") or "")}</span>'
+                f'<span class="{tipo_tag}">{tipo_lbl}</span>'
                 f'<span class="{tag}">{ec}</span>'
                 f'<span class="{vela_tag}">{vela_txt}</span></div>'
                 f'<div class="d">{d} · entrada {ent} · stop {sto} · tp {tgt}</div>'

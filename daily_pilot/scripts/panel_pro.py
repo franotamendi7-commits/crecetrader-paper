@@ -168,6 +168,7 @@ def detalle(s):
         {kv('Dirección', s.get('dir'), 'ok' if s.get('dir')=='LONG' else 'bad')}
         {kv('Temporalidad', s.get('tf'))}
         {kv('Estrategia', s.get('nombre'))}
+        {kv('Tipo', s.get('tipo_operacion') or 'long')}
         {kv('Estado', s.get('estado') or 'ACTIVA', 'ok')}
       </div>
       <div class="cd"><h4>Plan de operación</h4>
@@ -207,15 +208,18 @@ def tabla(ops):
             rr = abs(float(tg) - float(entry)) / risk if risk else None
         except Exception:
             pass
+        tipo = s.get('tipo_operacion') or 'long'
+        tipo_txt = 'CORRECCIÓN 1.5%' if tipo == 'correccion' else str(tipo)
         filas.append(
             f'<tr><td>{_e(s.get("senal_fecha"))}</td>'
             f'<td>{_e(str(s.get("par") or "").replace("USDT",""))}</td>'
             f'<td class="{"ok" if s.get("dir")=="LONG" else "bad"}">{_e(s.get("dir"))}</td>'
             f'<td>{_e(s.get("tf"))}</td><td>{_n(entry,4)}</td><td>{_n(stop,4)}</td>'
             f'<td>{_n(tg,4)}</td><td>{_n(rr,2)}</td>'
+            f'<td>{_e(tipo_txt)}</td>'
             f'<td>{_e(s.get("estado") or "ACTIVA")}</td></tr>')
     return ('<table><thead><tr><th>Fecha</th><th>Par</th><th>Dirección</th><th>TF</th>'
-            '<th>Entrada</th><th>SL</th><th>Target</th><th>R:R</th><th>Estado</th>'
+            '<th>Entrada</th><th>SL</th><th>Target</th><th>R:R</th><th>Tipo</th><th>Estado</th>'
             '</tr></thead><tbody>' + ''.join(filas) + '</tbody></table>')
 
 
