@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[2]
@@ -678,6 +679,50 @@ def _refresh_trackers():
             print(f'[tracker {nombre}] error: {e}', file=sys.stderr)
 
 
+def _parse_ts(v):
+    """Parsea los formatos mezclados del proyecto (ISO Z/+00:00 o 'YYYY-MM-DD HH:MM UTC')."""
+    if not v:
+        return None
+    t = str(v).strip()
+    if t.endswith(' UTC'):
+        try:
+            return datetime.strptime(t[:-4], '%Y-%m-%d %H:%M').replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    try:
+        return datetime.fromisoformat(t.replace('Z', '+00:00'))
+    except ValueError:
+        return None
+
+
+def _hace(dt, now):
+    """(texto relativo, color). verde <2h, ámbar <24h, rojo >=24h, gris sin fecha."""
+    if dt is None:
+        return ('sin fecha', '#888888')
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    mins = (now - dt).total_seconds() / 60.0
+    if mins < 0:
+        mins = 0.0
+    if mins < 120:
+        return (f'hace {int(mins)} min', '#2ecc71')
+    if mins < 1440:
+        return (f'hace {int(mins // 60)} h', '#e0aa4c')
+    return (f'hace {int(mins // 1440)} d', '#e5484d')
+
+
+def _fmt(dt):
+    return dt.strftime('%Y-%m-%d %H:%M') if dt else '—'
+
+
+def _chip(label, value, dt, now, extra=''):
+    txt, col = _hace(dt, now)
+    v = esc(value) if value else '—'
+    ex = f' <span style="color:#888888">{esc(extra)}</span>' if extra else ''
+    return (f'<span><span class="lbl">{esc(label)}</span> <b>{v}</b>{ex} '
+            f'<span style="color:{col}">{esc(txt)}</span></span>')
+
+
 def main() -> int:
     info = cargar(PILOT / 'datos' / 'informe_hoy.json') or {}
     # El resumen simple del video debe venir SIEMPRE de resumen_video.json
@@ -767,6 +812,7 @@ def main() -> int:
     badge_cls = 'badge no' if not vid else 'badge'
     revisado = info.get('publicado', '')[:16].replace('T', ' ') or '—'
     gen = cargar(PILOT / 'datos' / 'monitor_senales.json') or {}
+    estado = cargar(PILOT / 'estado' / 'estado_hoy.json') or {}
     tablero = (gen.get('generado') or '')[:16].replace('T', ' ').replace('Z', '') or '—'
     titulo = f'Análisis de {info.get("par") or "Mercado"}'
 
@@ -811,6 +857,25 @@ header h1,.grupo .gtit{letter-spacing:1.4px}
 .badge.no{color:var(--warn);text-shadow:0 0 12px rgba(224,170,76,.5)}
 '''
 
+    # --- P1#6: 'Hoy' unificado en una sola fuente de calendario + frescura por dato ---
+    _ahora = datetime.now(timezone.utc)
+    _vid = rv.get('video_id') or info.get('video_id') or '—'
+    _vid_an = _parse_ts(rv.get('analizado_at') or info.get('analizado_at') or rv.get('publicado'))
+    _vid_pub = (rv.get('publicado') or info.get('publicado') or '')[:10]
+    _sig = _parse_ts(gen.get('generado'))
+    _est = estado or {}
+    _est_estado = _est.get('estado') or '—'
+    _est_dt = _parse_ts(_est.get('ultima_revision'))
+    _extra_vid = 'pub ' + _vid_pub
+    _hoy_html = (
+        '<div class="hoy"><span class="lbl">Hoy</span> '
+        + '<span class="pill">● generado ' + _ahora.strftime('%Y-%m-%d %H:%M') + ' UTC</span>'
+        + '<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:16px;align-items:center">'
+        + _chip('Video', _vid, _vid_an, _ahora, extra=_extra_vid)
+        + _chip('Señales', _fmt(_sig), _sig, _ahora)
+        + _chip('Estado', _est_estado, _est_dt, _ahora)
+        + '</div></div>'
+    )
     doc = f'''<!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YouTubeTradingAgent · tablero</title><style>{CSS}</style><style>{CSS_FUTURO}</style></head>
@@ -822,14 +887,7 @@ header h1,.grupo .gtit{letter-spacing:1.4px}
   <div class="pill">● PAPER ONLY</div>
 </header>
 
-<div class="hoy">
-  <span class="lbl">Hoy</span>
-  <span class="{badge_cls}">▶ Video nuevo: {hay_video}</span>
-  <span class="lbl">·</span>
-  <span>Video: {esc(revisado)}</span>
-  <span class="sep">·</span>
-  <span>Tablero: {esc(tablero)}</span>
-</div>
+{_hoy_html}
 
 <section class="dom-a">
   <div class="shead"><h2>Mercado Quantfury</h2><span class="n">{len(mer)} pares operables</span><span class="hint">precio y cambio 24h</span></div>
