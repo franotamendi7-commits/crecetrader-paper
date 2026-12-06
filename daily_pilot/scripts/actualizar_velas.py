@@ -25,9 +25,16 @@ def fetch(par: str, tf: str, desde: int | None):
 
 def actualizar(par: str, tf: str, verbose=False) -> dict:
     path = DIR / f'{par}_{tf}.json'
-    data = json.loads(path.read_text()) if path.exists() else {'velas': []}
-    velas = data.get('velas', [])
-    desde = (velas[-1]['ts'] + 1) if velas else None
+    velas = json.loads(path.read_text()).get('velas', []) if path.exists() else []
+    if not velas:
+        # Sin cache: backfill COMPLETO desde 2017 hasta 'ahora' (descargar pagina).
+        # Evita el bug anterior (5 lotes desde 2017 => cargaba las velas mas VIEJAS, no las actuales).
+        from descargar_velas import descargar
+        vs = descargar(par, tf)
+        path.write_text(json.dumps({'par':par,'tf':tf,'fuente':'binance','velas':vs}, indent=1, ensure_ascii=False))
+        return {'par':par,'tf':tf,'nuevas':len(vs),'total':len(vs),
+                'ultima':datetime.datetime.utcfromtimestamp(vs[-1]['ts']/1000).strftime('%Y-%m-%d %H:%M') if vs else ''}
+    desde = velas[-1]['ts'] + 1
     nuevas = []
     for _ in range(5):
         lote = fetch(par, tf, desde)
