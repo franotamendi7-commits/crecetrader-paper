@@ -34,18 +34,22 @@ jobs:
       - name: Sin dependencias externas
         run: python3 -c "import json,urllib.request,pathlib; print('stdlib OK')"
 
-      - name: 1/5 · Actualizar velas (13 pares, 1h+4h, incremental)
+      - name: 1/5 · Suite de tests (solo lectura) — fail-fast
+        working-directory: ./daily_pilot
+        run: python3 tests/run_all.py
+
+      - name: 2/5 · Actualizar velas (13 pares, 1h+4h, incremental)
         working-directory: ./daily_pilot
         run: python3 scripts/actualizar_velas.py
 
-      - name: 2/5 · Trackers (scale-in, paper, BOS)
+      - name: 3/5 · Trackers (scale-in, paper, BOS)
         working-directory: ./daily_pilot
         run: |
           python3 scripts/tracker_scalein.py
           python3 scripts/tracker_paper.py
           python3 scripts/tracker_bos.py
 
-      - name: 3/5 · Alertas a Discord (si hay webhook cargado)
+      - name: 4/5 · Alertas a Discord (si hay webhook cargado)
         working-directory: ./daily_pilot
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -56,13 +60,9 @@ jobs:
             echo "DISCORD_WEBHOOK_URL no configurado; se omite (PAPER_ONLY)"
           fi
 
-      - name: 4/5 · Regenerar dash
+      - name: 5/5 · Regenerar dash
         working-directory: ./daily_pilot
         run: python3 scripts/generar_dashboard_v6.py
-
-      - name: 5/5 · Suite de tests (solo lectura)
-        working-directory: ./daily_pilot
-        run: python3 tests/run_all.py
 
       - name: Guardar resultados (commit)
         run: |
