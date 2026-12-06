@@ -68,7 +68,9 @@ def _leer_json(p: Path):
 
 def _escribir_json(p: Path, d: dict) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    _tmp = p.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(d, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    _tmp.replace(p)
 
 
 def _velas_cerradas(par: str):

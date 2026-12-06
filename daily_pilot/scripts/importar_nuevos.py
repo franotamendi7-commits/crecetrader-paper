@@ -83,7 +83,9 @@ def uno(vid: str) -> bool:
         'detectado': datetime.now(timezone.utc).isoformat(),
         'transcript': str(tp), 'estado': 'transcrito', 'fuente': 'importacion_retroactiva',
     }
-    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=2))
+    _tmp = REG.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(reg, ensure_ascii=False, indent=2))
+    _tmp.replace(REG)
     print(f'  OK {tp}')
     return True
 

@@ -160,7 +160,9 @@ def actualizar(verbose=False):
     rs['config'] = {'filtro': 'R>=4%', 'riesgo_pct': 2.0, 'pares': S.PARES_VALIDADOS}
     j['generado'] = ahora
     j['resumen'] = rs
-    JOURNAL.write_text(json.dumps(j, indent=2, ensure_ascii=False) + '\n')
+    _tmp = JOURNAL.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(j, indent=2, ensure_ascii=False) + '\n')
+    _tmp.replace(JOURNAL)
 
     if verbose:
         f = rs.get('forward') or {}

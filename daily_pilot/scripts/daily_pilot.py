@@ -45,7 +45,9 @@ def cargar_registro():
 
 def guardar_registro(reg):
     REG.parent.mkdir(parents=True, exist_ok=True)
-    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=2))
+    _tmp = REG.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(reg, ensure_ascii=False, indent=2))
+    _tmp.replace(REG)
 
 
 def transcribir(video_id):

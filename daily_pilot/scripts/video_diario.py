@@ -124,7 +124,9 @@ def _en_registro(vid: str, meta: dict, tp: Path) -> None:
         'detectado': now_iso(), 'transcript': str(tp), 'estado': 'transcrito',
         'fuente': 'importacion_diaria',
     }
-    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding='utf-8')
+    _tmp = REG.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding='utf-8')
+    _tmp.replace(REG)
 
 
 def importar_a_e1(vid: str, tp: Path, meta: dict) -> bool:
@@ -259,8 +261,9 @@ def generar_resumen(vid: str, meta: dict, tp: Path) -> bool:
         'procedencia': 'extraccion textual de la transcripcion (sin vision)',
     }
     ANAL.mkdir(parents=True, exist_ok=True)
-    (ANAL / 'resumen_video.json').write_text(json.dumps(resumen, ensure_ascii=False, indent=2),
-                                             encoding='utf-8')
+    _tmp = ANAL / 'resumen_video.json.tmp'
+    _tmp.write_text(json.dumps(resumen, ensure_ascii=False, indent=2), encoding='utf-8')
+    _tmp.replace(ANAL / 'resumen_video.json')
     return True
 
 

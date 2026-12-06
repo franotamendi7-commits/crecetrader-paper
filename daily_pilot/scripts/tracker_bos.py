@@ -77,7 +77,9 @@ def actualizar(verbose=False):
                     'total_R': round(eq,2), 'dd_R': round(dd,2),
                     'forward_n': sum(1 for o in ops if o.get('origen')=='forward')}
     j['config'] = {'estrategia':'BOS 4h+1h long','pares':PARES,'seeds':20}
-    J.write_text(json.dumps(j, indent=2, ensure_ascii=False)+'\n')
+    _tmp = J.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(j, indent=2, ensure_ascii=False) + '\n')
+    _tmp.replace(J)
     if verbose:
         s=j['resumen']
         print(f"BOS · {s['n']} ops · {s['win']}% · {s['total_R']:+.2f}R · "

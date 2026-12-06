@@ -60,7 +60,9 @@ def main() -> int:
                 'estado': 'importado_nocturno', 'fuente': 'nocturno_2026-11-17'}
             registrados += 1
         print(f'  {vid}: vtt ok | transcript={"si" if tp else "NO"} | registro={"si" if vid in reg["videos"] else "no"}')
-    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=2), encoding='utf-8')
+    _tmp = REG.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(reg, ensure_ascii=False, indent=2), encoding='utf-8')
+    _tmp.replace(REG)
     print(f'\ncopiados {copiados} vtt | transcripciones {generados} | registrados {registrados}')
     print(f'registro total: {len(reg["videos"])}')
     return 0
