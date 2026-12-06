@@ -26,3 +26,13 @@ daily_pilot/datos/velas/*_cache.json
 data_hist/
 *.err
 datos/*.err
+
+# velas historicas: versionar solo un fixture minimo para tests
+# (el historial completo va a un repo de datos / Git LFS)
+daily_pilot/datos/velas/*_1h.json
+daily_pilot/datos/velas/*_4h.json
+daily_pilot/datos/velas/*_1d.json
+
+# dashboard generado: se publica via gh-pages, no en la rama de codigo
+# (activa al des-trackear el index.html actual, junto al refactor de publicacion)
+daily_pilot/dashboard/index.html
