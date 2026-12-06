@@ -19029,6 +19029,26 @@
       "actualizado": "2026-12-06T00:03:06Z"
     },
     {
+      "id": "USDBRL-1796169600000",
+      "par": "USDBRL",
+      "senal_ts": 1796169600000,
+      "senal_fecha": "2026-12-02 00:00",
+      "origen": "forward",
+      "estrategia": "bos_long",
+      "entrada": 5.5947,
+      "stop": 5.4762,
+      "target": 5.7724,
+      "resultado_R": 0.9587,
+      "estado": "ABIERTA",
+      "cierre_fecha": null,
+      "emitida": "2026-12-05T16:03:06Z",
+      "congelada": true,
+      "actualizado": "2026-12-05T22:58:49Z",
+      "R_actual": 0.9587,
+      "stop_actual": 5.5947,
+      "barras": 17
+    },
+    {
       "id": "INJUSDT-1796299200000",
       "par": "INJUSDT",
       "senal_ts": 1796299200000,
@@ -19063,26 +19083,6 @@
       "actualizado": "2026-12-06T00:03:07Z"
     },
     {
-      "id": "USDBRL-1796169600000",
-      "par": "USDBRL",
-      "senal_ts": 1796169600000,
-      "senal_fecha": "2026-12-02 00:00",
-      "origen": "forward",
-      "estrategia": "bos_long",
-      "entrada": 5.5947,
-      "stop": 5.4762,
-      "target": 5.7724,
-      "resultado_R": 0.9587,
-      "estado": "ABIERTA",
-      "cierre_fecha": null,
-      "emitida": "2026-12-05T16:03:06Z",
-      "congelada": true,
-      "actualizado": "2026-12-05T22:58:49Z",
-      "R_actual": 0.9587,
-      "stop_actual": 5.5947,
-      "barras": 17
-    },
-    {
       "id": "INJUSDT-1796313600000",
       "par": "INJUSDT",
       "senal_ts": 1796313600000,
@@ -19104,13 +19104,13 @@
     }
   ],
   "desde_ts": 1795435200000,
-  "generado": "2026-12-06T00:21:23Z",
+  "generado": "2026-12-06T13:11:36Z",
   "resumen": {
-    "n": 1270,
+    "n": 1272,
     "win": 52.4,
-    "total_R": 194.0,
+    "total_R": 193.96,
     "dd_R": -27.5,
-    "forward_n": 4
+    "forward_n": 6
   },
   "config": {
     "estrategia": "BOS 4h+1h long",

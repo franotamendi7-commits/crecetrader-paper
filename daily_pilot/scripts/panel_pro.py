@@ -55,6 +55,12 @@ letter-spacing:.5px;padding:8px 6px;border-bottom:1px solid var(--bd)}
 .po td{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.04)}
 .po .foot{padding:10px 20px;border-top:1px solid var(--bd);font-size:10px;color:var(--muted)}
 @media(max-width:900px){.po .grid{grid-template-columns:1fr}.po .side{border-right:0;border-bottom:1px solid var(--bd)}}
+
+.po .side a.op-link{display:block;text-decoration:none;color:inherit;border-radius:9px}
+.po .side a.op-link .act{cursor:pointer;transition:border-color .15s,background .15s}
+.po .side a.op-link:hover .act{border-color:var(--acc);background:rgba(90,162,255,.08)}
+.po .side a.op-link:hover .sig-hint{color:var(--acc)}
+.po .side a.op-link .sig-hint{display:block;margin-top:5px;font-size:10px;color:var(--acc);font-weight:700}
 '''
 
 
@@ -215,13 +221,27 @@ def tabla(ops):
 
 def html() -> str:
     ops = forward()
-    activas = [s for s in ops if not str(s.get('estado') or '').startswith('CERRADA')]
+    # ACTIVOS = posiciones reales en curso (ABIERTA / EN_BE). Se excluyen CERRADA_* y
+    # SIN_RE_DETECTAR: este último NO es una posición (la señal necesita re-detectar);
+    # tracker_scalein.py:150 lo excluye de fwd_v y lo cuenta como forward_sin_detectar.
+    activas = [s for s in ops
+               if not str(s.get('estado') or '').startswith('CERRADA')
+               and str(s.get('estado') or '') != 'SIN_RE_DETECTAR']
     cerradas = [s for s in ops if str(s.get('estado') or '').startswith('CERRADA')]
-    side = ''.join(
-        f'<div class="act"><div class="r"><span>{_e(str(s.get("par") or "").replace("USDT",""))}</span>'
-        f'<span>{_n(s.get("entrada") or s.get("stop_inicial"), 4)}</span></div>'
-        f'<div class="s">{_e(s.get("dir"))} · {_e(s.get("tf"))}</div></div>'
-        for s in activas[:6]) or '<div class="s neu">sin activos operativos</div>'
+    # filas de activos CLICABLES: al hacer clic abren el detalle completo (modal del tablero)
+    _rows, _modals = [], []
+    for _i, s in enumerate(activas[:6]):
+        _par = _e(str(s.get('par') or '').replace('USDT', ''))
+        _ent = _n(s.get('entrada') or s.get('stop_inicial'), 4)
+        _rows.append(
+            f'<a class="mcard-link op-link" href="#ps-{_i}">'
+            f'<div class="act"><div class="r"><span>{_par}</span><span>{_ent}</span></div>'
+            f'<div class="s">{_e(s.get("dir"))} · {_e(s.get("tf"))}</div>'
+            f'<span class="sig-hint">ver detalle →</span></div></a>'
+        )
+        _modals.append(f'<div id="ps-{_i}" style="display:none">{detalle(s)}</div>')
+    side = ''.join(_rows) or '<div class="s neu">sin activos operativos</div>'
+    modals_pro = ''.join(_modals)
 
     # estadísticas SOLO forward (pueden estar vacías)
     vals = [float(s.get('resultado_usd') or s.get('resultado_R') or 0) for s in cerradas]
@@ -251,7 +271,7 @@ def html() -> str:
           <span data-po="historial">Historial</span><span data-po="estadisticas">Estadísticas</span></div>
       </div>
       <div class="grid">
-        <div class="side"><div class="h">Activos ({len(activas)})</div>{side}</div>
+        <div class="side"><div class="h">Activos ({len(activas)})</div>{side}{modals_pro}</div>
         <div class="main">
           <div class="po-panel on" data-po="senales">{detalle(activas[0] if activas else None)}</div>
           <div class="po-panel" data-po="analisis">{analisis_html}</div>
