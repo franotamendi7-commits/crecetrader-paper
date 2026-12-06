@@ -38,7 +38,14 @@ def caso(nombre, cond, detalle=''):
 
 
 def series(kind, n=400, step_ms=4 * 3600 * 1000):
-    """Zigzag (swing structure) para que tramos.regimen_de haya pivotes."""
+    """Zigzag (swing structure) para que tramos.regimen_de haya pivotes.
+
+    kinds: alcista / bajista / rango (default) / CORRECCION.
+    CORRECCION = zigzag alcista con pisos y techos crecientes salvo el ULTIMO
+    techo que cae (maximos[-1] < maximos[-2]) -> regimen CORRECCION.
+    """
+    if str(kind).upper() == 'CORRECCION':
+        return _series_correccion(n, step_ms)
     out, t = [], 1767225600000
     base = 100.0
     for i in range(n):
@@ -52,6 +59,32 @@ def series(kind, n=400, step_ms=4 * 3600 * 1000):
         c = base
         out.append({'ts': t + i * step_ms, 'open': c, 'high': c + 1,
                     'low': c - 1, 'close': c, 'volume': 1})
+    return out
+
+
+def _series_correccion(n=400, step_ms=4 * 3600 * 1000):
+    """Zigzag alcista con el ULTIMO maximo fallando (regimen CORRECCION). Escala a n."""
+    tail = 70
+    i0 = max(0, n - tail)
+    pts = [(i0 + 10, 5.0), (i0 + 20, 10.0), (i0 + 30, 8.0),
+           (i0 + 40, 15.0), (i0 + 50, 13.0), (i0 + 60, 14.0)]
+    closes = [0.0] * n
+
+    def fill(a, va, b, vb):
+        for i in range(a, b + 1):
+            f = (i - a) / (b - a)
+            closes[i] = va + f * (vb - va)
+
+    fill(0, 7.0, i0 + 10, 5.0)
+    for (a, va), (b, vb) in zip(pts, pts[1:]):
+        fill(a, va, b, vb)
+    fill(pts[-1][0], pts[-1][1], n - 1, pts[-1][1] - 1.0)
+
+    out, t = [], 1767225600000
+    for i in range(n):
+        c = round(closes[i], 2)
+        out.append({'ts': t + i * step_ms, 'open': c, 'high': c + 0.3,
+                    'low': c - 0.3, 'close': c, 'volume': 1})
     return out
 
 
@@ -157,6 +190,32 @@ caso('K: riesgo 1.5% (correccion, no base 0.35%)',
 caso('K: stop propio (stop_inicial < entrada, long)',
      len(corr) == 1 and corr[0].get('stop_inicial') < corr[0].get('entrada'),
      detalle(corr))
+
+# ---------- Caso M: correccion + SHORT_VALIDADAS -> LONG y SHORT ----------
+# Con SHORT_VALIDADAS el SHORT (pullback_short) tambien es valido. La correccion
+# emite AMBOS: LONG y SHORT marcados tipo_operacion='correccion', 1.5% cada uno,
+# cada uno con su propio stop (LONG stop < entrada, SHORT stop > entrada).
+ops = run_case('alcista', 'bajista', 'RANGO', short=True)
+corr = correcciones(ops)
+l = [o for o in corr if str(o.get('dir') or 'LONG').upper() != 'SHORT']
+s = [o for o in corr if str(o.get('dir') or 'LONG').upper() == 'SHORT']
+caso('M: correccion con SHORT_VALIDADAS -> LONG + SHORT', len(l) == 1 and len(s) == 1,
+     f'{len(corr)} corr ({detalle(corr)})')
+caso('M: ambos tipo_operacion=correccion (no colapsados)',
+     len(corr) == 2 and all(o.get('tipo_operacion') == 'correccion' for o in corr),
+     detalle(corr))
+caso('M: ambos riesgo 1.5%', len(corr) == 2 and all(o.get('riesgo_pct') == 1.5 for o in corr),
+     detalle(corr))
+caso('M: stops propios (LONG stop < entrada, SHORT stop > entrada)',
+     len(l) == 1 and len(s) == 1
+     and l[0].get('stop_inicial') < l[0].get('entrada')
+     and s[0].get('stop_inicial') > s[0].get('entrada'),
+     detalle(corr))
+
+# ---------- serie CORRECCION: regimen directo (no determinable por alcista/bajista/rango) ----------
+caso('serie CORRECCION -> regimen CORRECCION',
+     regimen_de(series('CORRECCION', 400))['regimen'] == 'CORRECCION',
+     regimen_de(series('CORRECCION', 400))['motivo'])
 
 # ---------- Contraste: NO correccion intactos (B y G) ----------
 # B: W/D alcista, 4H rango -> long puro, 5%, tipo_operacion='long'
