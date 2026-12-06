@@ -136,6 +136,8 @@ def _e(x) -> str:
 from panel_operativo import CSS as CSS_OPERATIVO, html as html_operativo
 from panel_pro import CSS as CSS_PRO, html as html_pro
 from tracker_paper import actualizar as actualizar_tracker
+from tracker_bos import actualizar as actualizar_bos
+from tracker_scalein import actualizar as actualizar_scalein
 
 CSS = CSS_OPERATIVO + CSS_PRO + '''
 :root{--bg:#080c12;--bg2:#0d1420;--card:#131b28;--card2:#182233;--bd:#232f42;--fg:#eaf1f9;
@@ -269,6 +271,17 @@ margin-top:3px}
 .sg-c .kpi{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
 .sg-c .kpi div{font-size:12px;color:var(--muted)}
 .sg-c .kpi b{display:block;font-size:16px;color:var(--fg);font-variant-numeric:tabular-nums;margin-top:2px}
+
+/* señales forward clicables -> modal */
+.op-link{display:block;text-decoration:none;color:inherit;border-radius:9px}
+.op-link .op{transition:border-color .15s,background .15s}
+.op-link:hover .op{border-color:var(--acc);background:rgba(90,162,255,.06)}
+.op-link:hover .sig-hint{color:var(--acc)}
+.sig-hint{display:block;margin-top:6px;font-size:11px;color:var(--acc);font-weight:700;letter-spacing:.3px}
+.opdet table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}
+.opdet th{text-align:left;color:var(--muted);font-weight:600;padding:5px 10px 5px 0;vertical-align:top;width:38%}
+.opdet td{font-variant-numeric:tabular-nums;padding:5px 0}
+.opdet .mt{color:var(--acc);font-size:12px;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
 '''
 
 
@@ -522,8 +535,36 @@ def _cartera_cards(titulo: str, archivo: str) -> str:
             f'<div class="grid">{cards_html}</div></div>' + detalles_html)
 
 
+def _op_detalle(o: dict) -> str:
+    """Detalle completo de una operación forward para el modal."""
+    def g(k):
+        v = o.get(k)
+        return v if v not in (None, '', 0, 0.0) else '—'
+    ok_vela, motivo = _entrada_en_vela(o)
+    val = 'NO VÁLIDA' if (o.get('valida') is False or ok_vela is False) else (f'ok · {motivo}' if ok_vela else motivo)
+    filas = [
+        ('Par', o.get('par')), ('Estrategia', o.get('estrategia')), ('Origen', o.get('origen')),
+        ('Estado', o.get('estado')), ('Validación', val), ('Entrada', o.get('entrada')),
+        ('Stop', o.get('stop') or o.get('stop_inicial')), ('Target', o.get('target')),
+        ('R objetivo', o.get('R_objetivo')), ('Resultado R', o.get('resultado_R')),
+        ('R actual', o.get('R_actual')), ('Stop actual', o.get('stop_actual')),
+        ('Señal (fecha)', o.get('senal_fecha')), ('Cierre', o.get('cierre_fecha')),
+        ('Unidades', o.get('unidades')), ('Capital ref', o.get('capital_referencia') or o.get('capital')),
+        ('Riesgo USD', o.get('riesgo_usd')), ('Riesgo %', o.get('riesgo_pct')),
+        ('Congelado', o.get('congelada')),
+    ]
+    rows = ''.join(f'<tr><th>{_e(str(l))}</th><td>{_e(str(v))}</td></tr>' for l, v in filas if v not in (None, '', '—'))
+    return (f'<div class="opdet"><div class="mt">{_e(str((o.get("par") or "").replace("USDT", "")))} · '
+            f'{_e(o.get("estrategia") or "")} · {_e(o.get("estado") or "")}</div>'
+            f'<table>{rows}</table></div>')
+
+
 def html_senales_unificado() -> str:
-    """Panel de señales unificado — SOLO operaciones con origen == 'forward'."""
+    """Panel de señales unificado — SOLO operaciones con origen == 'forward'.
+
+    Las ACTIVAS van primero; cada tarjeta es clicabla y abre un modal con el
+    detalle completo (reutiliza el modal #modal-overlay del cartera).
+    """
     ops_fwd = []
     for nombre in ('tracker_scalein.json', 'tracker_bos.json', 'tracker_paper.json'):
         j = cargar(PILOT / 'datos' / nombre) or {}
@@ -533,24 +574,26 @@ def html_senales_unificado() -> str:
                 o['_tracker'] = nombre
                 ops_fwd.append(o)
     ops_fwd.sort(key=lambda o: int(o.get('senal_ts') or 0))
-    # Las no válidas no pueden caerse del recorte de 10: son las que hay que ver.
+    # invalidas (no válidas / entrada fuera de vela) NO pueden caerse
     invalidas = [o for o in ops_fwd if o.get('valida') is False or _entrada_en_vela(o)[0] is False]
     resto = [o for o in ops_fwd if o not in invalidas]
-    # Se muestran TODAS las activas + las inválidas + las 10 más recientes cerradas:
-    # una operación ACTIVA no puede quedar fuera del recorte "últimas 10".
-    _act = [o for o in ops_fwd if not str(o.get('estado') or '').startswith('CERRADA')]
-    hist = list(invalidas) + [o for o in _act if o not in invalidas]
-    for _o in reversed(resto[-10:]):
-        if _o not in hist and str(_o.get('estado') or '').startswith('CERRADA'):
-            hist.append(_o)
+    act = [o for o in ops_fwd if not str(o.get('estado') or '').startswith('CERRADA')]
+    inv_cerradas = [o for o in invalidas if o not in act]
+    cerradas_rec = [o for o in reversed(resto) if str(o.get('estado') or '').startswith('CERRADA')][:10]
+    # ORDEN: activas primero, luego cerradas inválidas, luego las recientes cerradas
+    _seen, hist = set(), []
+    for o in act + inv_cerradas + cerradas_rec:
+        if id(o) not in _seen:
+            _seen.add(id(o)); hist.append(o)
     n_fwd = len(ops_fwd)
-    n_act = len([o for o in hist if not str(o.get('estado') or '').startswith('CERRADA')])
+    n_act = len(act)
     if not hist:
         items = ('<div class="vacio">Sin señales forward nuevas hoy. '
                  'El panel se carga con cada nueva señal emitida por los trackers.</div>')
+        modals = ''
     else:
-        items = ''
-        for o in hist:
+        items, modals = '', ''
+        for i, o in enumerate(hist):
             par = _e((o.get('par') or '').replace('USDT', ''))
             d = _e(o.get('senal_fecha') or '')
             ent = _e(o.get('entrada') or o.get('stop_inicial') or '—')
@@ -565,15 +608,21 @@ def html_senales_unificado() -> str:
                 vela_tag, vela_txt = 'ok', f'en vela {motivo}'
             else:
                 vela_tag, vela_txt = 'warn', motivo
-            items += (f'<div class="op"><div class="h"><span>{par} · {_e(o.get("estrategia") or "")}</span>'
-                       f'<span class="{tag}">{ec}</span>'
-                       f'<span class="{vela_tag}">{vela_txt}</span></div>'
-                       f'<div class="d">{d} · entrada {ent} · stop {sto} · tp {tgt}</div></div>')
+            items += (
+                f'<a class="mcard-link op-link" href="#op-{i}">'
+                f'<div class="op"><div class="h"><span>{par} · {_e(o.get("estrategia") or "")}</span>'
+                f'<span class="{tag}">{ec}</span>'
+                f'<span class="{vela_tag}">{vela_txt}</span></div>'
+                f'<div class="d">{d} · entrada {ent} · stop {sto} · tp {tgt}</div>'
+                f'<span class="sig-hint">ver detalle →</span></div></a>'
+            )
+            modals += f'<div id="op-{i}" style="display:none">{_op_detalle(o)}</div>'
     return (f'<div class="sg-c"><div class="mt">Señales · paper trading · FORWARD</div>'
             f'<div class="kpi"><div><span>Señales forward</span><b>{n_fwd}</b></div>'
             f'<div><span>Activas</span><b>{n_act}</b></div>'
             f'<div><span>Historial (activas + recientes)</span><b>{len(hist)}</b></div></div>'
-            f'{items}</div>')
+            f'{items}{modals}</div>')
+
 
 
 def _entrada_en_vela(o: dict):
@@ -611,12 +660,17 @@ def _vela_de(par: str, tf: str, ts):
 
 
 def _refresh_trackers():
-    """Los trackers (paper/bos/scalein) son la fuente de verdad y los mantiene el
-    diario/bot. Se dibuja con lo que YA están: no se re-ejecuta actualizar() aquí
-    porque re-deriva desde velas y podría sobrescribir las señales forward fusionadas.
-    (El refactor del bot renombró actualizar_* -> actualizar y dejó esta llamada
-    sin definir; se deja no-op hasta restablecer el refresh correctamente.)"""
-    return
+    """Actualiza los 3 trackers (paper/bos/scalein) antes de dibujar (forward en vivo).
+    Verificado: actualizar() CONSERVA las forward activas (paper: congeladas -> plan intacto;
+    bos/scalein: solo append) y es idempotente (2 ejecuciones sin pérdidas de activas/planes).
+    El clobber previo fue el merge 8fd91735 (--theirs), NO el actualizar. Un fallo no rompe el dash."""
+    for nombre, fn in (('paper', actualizar_tracker),
+                      ('bos', actualizar_bos),
+                      ('scalein', actualizar_scalein)):
+        try:
+            fn()
+        except Exception as e:
+            print(f'[tracker {nombre}] error: {e}', file=sys.stderr)
 
 
 def main() -> int:

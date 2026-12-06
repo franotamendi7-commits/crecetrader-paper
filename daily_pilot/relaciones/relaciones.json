@@ -1,7 +1,7 @@
 {
   "metodo": "instrumento y sentido por regex; nivel normalizado es-ES; agrupacion por banda relativa 0.5%; sin vision",
-  "n_claims": 22693,
-  "niveles_descartados": 10981,
+  "n_claims": 23300,
+  "niveles_descartados": 11291,
   "niveles_sin_instrumento": {
     "0prmrS6nnRk": 119,
     "5KtjJ8kefQ4": 43,
@@ -116,7 +116,10 @@
     "EX-Rx_pnNpc": 112,
     "c7AXSee1qfg": 85,
     "tKYVe6fkjdA": 105,
-    "u3T3rj62WXE": 106
+    "u3T3rj62WXE": 106,
+    "hb9YEJMgjAU": 127,
+    "Py5hHZVsvBY": 91,
+    "cwLaYdJqpfU": 91
   },
   "niveles_repetidos": [
     {
@@ -203,6 +206,20 @@
     },
     {
       "instrumento": "BTCUSD",
+      "nivel_aproximado": 56750.0,
+      "variantes": [
+        56750.0
+      ],
+      "n_videos": 4,
+      "videos": [
+        "2Sw5-yTKD3M",
+        "c7AXSee1qfg",
+        "hb9YEJMgjAU",
+        "u3T3rj62WXE"
+      ]
+    },
+    {
+      "instrumento": "BTCUSD",
       "nivel_aproximado": 69000.0,
       "variantes": [
         69000.0
@@ -240,19 +257,6 @@
         "NVZfPTaeuLc",
         "cjUwyMHygEs",
         "y9gsOU6_Bzw"
-      ]
-    },
-    {
-      "instrumento": "BTCUSD",
-      "nivel_aproximado": 56750.0,
-      "variantes": [
-        56750.0
-      ],
-      "n_videos": 3,
-      "videos": [
-        "2Sw5-yTKD3M",
-        "c7AXSee1qfg",
-        "u3T3rj62WXE"
       ]
     },
     {
@@ -442,6 +446,30 @@
       "videos": [
         "9_91uE05BPE",
         "PiuwNj15Nv8"
+      ]
+    },
+    {
+      "instrumento": "BTCUSD",
+      "nivel_aproximado": 65000.0,
+      "variantes": [
+        65000.0
+      ],
+      "n_videos": 2,
+      "videos": [
+        "c7AXSee1qfg",
+        "hb9YEJMgjAU"
+      ]
+    },
+    {
+      "instrumento": "BTCUSD",
+      "nivel_aproximado": 53994.0,
+      "variantes": [
+        53994.0
+      ],
+      "n_videos": 2,
+      "videos": [
+        "c7AXSee1qfg",
+        "hb9YEJMgjAU"
       ]
     },
     {
@@ -1237,6 +1265,79 @@
         ],
         "sentido": "neutro",
         "start": "01:02:02.160"
+      }
+    ],
+    "Py5hHZVsvBY": [
+      {
+        "published": "2026-12-05T00:00:00+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          44100.0
+        ],
+        "sentido": "neutro",
+        "start": "00:00:02.500"
+      },
+      {
+        "published": "2026-12-05T00:00:00+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          44100.0
+        ],
+        "sentido": "neutro",
+        "start": "00:07:52.195"
+      },
+      {
+        "published": "2026-12-05T00:00:00+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          51585.0
+        ],
+        "sentido": "neutro",
+        "start": "00:08:42.097"
+      },
+      {
+        "published": "2026-12-05T00:00:00+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          2022.0,
+          2022.0,
+          19000.0,
+          16000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:18:40.603"
+      },
+      {
+        "published": "2026-12-05T00:00:00+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          19000.0,
+          16000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:18:43.693"
+      },
+      {
+        "published": "2026-12-05T00:00:00+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          19000.0,
+          16000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:18:43.703"
       }
     ],
     "S2AhXNvm95c": [
@@ -2089,6 +2190,85 @@
         ],
         "sentido": "neutro",
         "start": "00:23:33.280"
+      }
+    ],
+    "hb9YEJMgjAU": [
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          56750.0
+        ],
+        "sentido": "neutro",
+        "start": "00:00:13.960"
+      },
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          56750.0
+        ],
+        "sentido": "neutro",
+        "start": "00:01:26.079"
+      },
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          53994.0
+        ],
+        "sentido": "neutro",
+        "start": "00:05:27.759"
+      },
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          56750.0
+        ],
+        "sentido": "neutro",
+        "start": "00:05:30.680"
+      },
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          65000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:12:24.880"
+      },
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          15529.0
+        ],
+        "sentido": "neutro",
+        "start": "00:14:38.600"
+      },
+      {
+        "published": "2026-11-24T10:16:06+00:00",
+        "instrumento": [
+          "XAUUSD"
+        ],
+        "numeros": [
+          6902.0
+        ],
+        "sentido": "neutro",
+        "start": "00:15:21.399"
       }
     ],
     "he6DTc8LpwE": [
