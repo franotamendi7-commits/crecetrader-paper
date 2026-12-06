@@ -95,7 +95,9 @@ def ensure_transcript(vid: str):
             out = {'video_id': vid, 'segments': segs, 'cue_count': len(segs),
                    'duration_seconds': segs[-1]['end'] if segs else 0,
                    'fuente': f'youtube-transcript-api ({lang})'}
-            local.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
+            _tmp = local.with_suffix('.json.tmp')
+            _tmp.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
+            _tmp.replace(local)
             return local
     except Exception as e:  # noqa: BLE001
         print(f'  [transcript API fallo: {e}]', file=sys.stderr)

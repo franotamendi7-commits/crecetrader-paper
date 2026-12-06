@@ -876,7 +876,9 @@ header h1,.grupo .gtit{letter-spacing:1.4px}
 </div></body></html>'''
 
     out = PILOT / 'dashboard' / 'index.html'
-    out.write_text(doc, encoding='utf-8')
+    _tmp = out.with_suffix('.html.tmp')
+    _tmp.write_text(doc, encoding='utf-8')
+    _tmp.replace(out)
     print(f'-> {out} ({len(doc)} B)')
     return 0
 
