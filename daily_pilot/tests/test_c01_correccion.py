@@ -244,5 +244,18 @@ caso('G: riesgo base 0.35% (sin sobreprecio)',
      any(o.get('riesgo_pct') == 0.35 for o in shorts),
      detalle(ops))
 
+# Fix 1: las correcciones deben estar dimensionadas a 1.5% (no 0.35%):
+# unidades == round(300 * 0.015 / |entrada - stop_inicial|), LONG y SHORT.
+def _corr_units_ok(ops_):
+    for o in ops_:
+        if o.get('tipo_operacion') != 'correccion':
+            continue
+        dist = abs(o['entrada'] - o['stop_inicial'])
+        if dist <= 0 or abs(o['unidades'] * dist - 300.0 * 0.015) > 0.01:
+            return False
+    return True
+caso('Fix1: unidades de correcciones (LONG+SHORT) == 1.5%',
+     len(corr) == 2 and _corr_units_ok(corr),
+     f"u={[o.get('unidades') for o in corr]}")
 print(f'\n{OK}/{OK + FALLO} pruebas OK')
 sys.exit(1 if FALLO else 0)

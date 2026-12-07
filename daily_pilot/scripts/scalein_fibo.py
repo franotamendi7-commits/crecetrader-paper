@@ -110,8 +110,9 @@ def detectar(v1, v4, cfg):
             pnl += und*(exit_price-entry)
         ops.append({'i':i,'entry':c[i],'ts':v1[i]['ts'],'legs':len(legs),
                     'stop':stop,'target':tgt,'exit_price':exit_price,'exit_i':exit_i,
-                    'pnl':pnl,'ret_pct':100*pnl/CAPITAL,'R':(exit_price-stop)/stop,
-                    'R_entrada':(tgt-stop)/stop if stop>0 else 0.0,
+                    'pnl':pnl,'ret_pct':100*pnl/CAPITAL,
+                    'R': (pnl / (CAPITAL*RIESGO_TOTAL*sum(p for _,_,p in legs))) if (legs and CAPITAL and RIESGO_TOTAL) else 0.0,
+                    'R_entrada':(tgt-stop)/stop if stop>0 else 0.0,  # filtro MIN_R
                     'estado':estado,'legs_detail':legs,
                     'hit_target':hit_target,'hit_stop':hit_stop})
         # salto para no solapar: desde la salida

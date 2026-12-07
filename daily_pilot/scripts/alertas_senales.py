@@ -78,9 +78,6 @@ def construir(marcar: bool = True):
             if key in vistos:
                 continue
             if o.get('origen') != 'forward':
-                if marcar:
-                    vistos.add(key)
-                    nuevas[nombre].add(key)
                 continue
             par = (o.get('par') or '').replace('USDT', '')
             fecha = o.get('senal_fecha') or ''

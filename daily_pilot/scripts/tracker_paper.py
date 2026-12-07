@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -73,6 +74,20 @@ def _escribir_json(p: Path, d: dict) -> None:
     _tmp.replace(p)
 
 
+def _respaldar() -> Path | None:
+    """Copia el journal antes de escribir (Etapa 4)."""
+    if not JOURNAL.exists():
+        return None
+    ts = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    d = PILOT / 'datos' / f'_backup_etapa4_{ts}'
+    d.mkdir(parents=True, exist_ok=True)
+    dest = d / JOURNAL.name
+    if dest.exists():
+        dest = d / f'{JOURNAL.stem}_{datetime.datetime.now(datetime.timezone.utc).strftime("%H%M%S%f")}{JOURNAL.suffix}'
+    shutil.copy2(JOURNAL, dest)
+    return dest
+
+
 def _velas_cerradas(par: str):
     """Ultimas LIMITE velas 4h cerradas, leidas del historico directo."""
     v = EV.cargar(par)
@@ -117,7 +132,13 @@ def _replay(v: list, s: dict, salida: str = 'half') -> dict:
         if lo <= st:
             realized += (0.5 * (0.0 if st == e else -1.0) if parcial
                          else (0.0 if st == e else -1.0))
-            estado = 'CERRADA_BE' if st == e else 'CERRADA_STOP'
+            # parcial 1R + stop en la misma/barra posterior con riesgo 0 neto
+            # -> PARCIAL_BE (no CERRADA_STOP con 0R). El ledger normalizaba
+            # esto en lectura; ahora la fuente lo emite con el estado correcto.
+            if parcial and abs(realized) < 1e-12 and st != e:
+                estado = 'PARCIAL_BE'
+            else:
+                estado = 'CERRADA_BE' if st == e else 'CERRADA_STOP'
             cierre_ts = v[j]['ts']
             break
         if hi >= tg:
@@ -146,12 +167,16 @@ def _replay(v: list, s: dict, salida: str = 'half') -> dict:
             'cierre_fecha': _fecha(cierre_ts) if cierre_ts else None}
 
 
+def _cerrado_paper(o: dict) -> bool:
+    """Cerrado en el paper: CERRADA_* o PARCIAL_BE/BE (parcial + R0)."""
+    est = str(o.get('estado') or '')
+    return est.startswith('CERRADA') or est in ('PARCIAL_BE', 'BE')
+
+
 def metricas_ops(ops: list) -> dict:
-    cerradas = sorted([o for o in ops
-                       if str(o.get('estado') or '').startswith('CERRADA')],
+    cerradas = sorted([o for o in ops if _cerrado_paper(o)],
                       key=lambda o: o.get('cierre_ts') or 0)
-    abiertas = [o for o in ops
-                if not str(o.get('estado') or '').startswith('CERRADA')]
+    abiertas = [o for o in ops if not _cerrado_paper(o)]
     out = [float(o.get('resultado_R') or 0.0) for o in cerradas]
     if out:
         eq = peak = dd = 0.0
@@ -171,7 +196,7 @@ def metricas_ops(ops: list) -> dict:
 
     fwd = [o for o in ops if o.get('origen') == 'forward']
     fwd_out = [float(o.get('resultado_R') or 0.0) for o in fwd
-               if str(o.get('estado') or '').startswith('CERRADA')]
+               if _cerrado_paper(o)]
     return {'n': len(ops), 'cerradas': len(cerradas), 'abiertas': len(abiertas),
             'E': m['E'], 'acierto': m['acierto'], 'total': m['total'],
             'dd': m['dd'], 'pf': m['pf'],
@@ -205,7 +230,10 @@ def _replay_short(v: list, s: dict) -> dict:
         if hi >= st:
             realized += (0.5 * (0.0 if st == e else -1.0) if parcial
                          else (0.0 if st == e else -1.0))
-            estado = 'CERRADA_BE' if st == e else 'CERRADA_STOP'
+            if parcial and abs(realized) < 1e-12 and st != e:
+                estado = 'PARCIAL_BE'
+            else:
+                estado = 'CERRADA_BE' if st == e else 'CERRADA_STOP'
             cierre_ts = v[j]['ts']; break
         if lo <= tg:
             realized += 0.5 * R if parcial else R
@@ -263,6 +291,12 @@ def actualizar(verbose: bool = False) -> dict:
     ops = j['operaciones']
     idx = {(o.get('par'), int(o.get('senal_ts') or 0)): o for o in ops}
     nuevas = actualizadas = 0
+    cambio = False
+
+    def _abierta(par: str) -> bool:
+        """Una posición por par: no abrir otra si ya hay una ABIERTA."""
+        return any(o.get('par') == par and str(o.get('estado') or '') == 'ABIERTA'
+                   for o in ops)
     # C01 — jerarquia W>D>4H (core/jerarquia.py): gate de las señales FORWARD NUEVAS.
     # Solo se emiten forward signals alineadas con la direccion de la jerarquia
     # (long/short). 'correccion' -> la SEMANAL manda (long si W alcista, short si W bajista).
@@ -303,6 +337,10 @@ def actualizar(verbose: bool = False) -> dict:
                 continue  # C01: no emitir forward LONG que contradiga (incl. no_operar con W dir)
             if o is None:
                 _is_corr = par in correccion
+                if ts > desde_ts and not _is_corr and _abierta(par):
+                    # una posicion por par para señales forward normales
+                    # (una correccion emite LONG+SHORT a proposito: test_c01 M).
+                    continue
                 _pct = (0.015 if _is_corr else (EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT))
                 o = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
                      'senal_fecha': _fecha(ts),
@@ -314,6 +352,7 @@ def actualizar(verbose: bool = False) -> dict:
                 ops.append(o)
                 idx[(par, ts)] = o
                 nuevas += 1
+                cambio = True
 
             if par == 'SHY':
                 tipo = 'rango_shy'
@@ -324,7 +363,7 @@ def actualizar(verbose: bool = False) -> dict:
             # Solo el resultado (_replay) se actualiza con velas nuevas.
             if not o.get('congelado'):
                 sz = EV.size_position(s['entry'], s['stop'],
-                                      pct=EV.RIESGO_SHY if par == 'SHY' else EV.RIESGO_PCT) or {}
+                                      pct=_pct) or {}
                 o.update({
                     'estrategia': tipo,
                     'entrada': round(s['entry'], 8),
@@ -340,15 +379,23 @@ def actualizar(verbose: bool = False) -> dict:
                     'margen_20x_usd': sz.get('margen_20x'),
                     'congelado': True,
                 })
-            o.update(_replay(v, s, salida='full' if par == 'SHY' else 'half'))
-            o['actualizado'] = ahora
-            actualizadas += 1
+            res = _replay(v, s, salida='full' if par == 'SHY' else 'half')
+            campos = ('estado', 'resultado_R', 'R_actual', 'parcial', 'be',
+                      'stop_actual', 'barras', 'cierre_ts', 'cierre_fecha')
+            old = {k: o.get(k) for k in campos}
+            o.update(res)
+            if old != {k: o.get(k) for k in campos}:
+                o['actualizado'] = ahora
+                actualizadas += 1
+                cambio = True
 
     # SHORTs validados (solo combinaciones con ventaja estadística).
     # Si el modulo no define SHORT_VALIDADAS (aun no hay shorts validados), se omite
     # la seccion en lugar de revientar el updater con AttributeError.
     idx_short = {(o.get('par'), int(o.get('senal_ts') or 0), 'short'): o
                  for o in ops if str(o.get('dir') or '').upper() == 'SHORT'}
+    # No hay shorts validados: SHORT_VALIDADAS queda indefinido a propósito y
+    # esta sección es no-op (getattr devuelve {}).
     for par, (tipo_short, cfg_short) in getattr(EV, 'SHORT_VALIDADAS', {}).items():
         if par not in datos:
             continue
@@ -366,6 +413,10 @@ def actualizar(verbose: bool = False) -> dict:
                 continue  # C01: no emitir forward SHORT que contradiga (incl. no_operar con W dir)
             if o is None:
                 _is_corr = par in correccion
+                if ts > desde_ts and not _is_corr and _abierta(par):
+                    # una posicion por par para señales forward normales
+                    # (una correccion emite LONG+SHORT a proposito: test_c01 M).
+                    continue
                 _pct = 0.015 if _is_corr else EV.RIESGO_PCT
                 o = {'id': f'{par}-S-{ts}', 'par': par, 'senal_ts': ts,
                      'senal_fecha': _fecha(ts), 'dir': 'SHORT',
@@ -377,9 +428,10 @@ def actualizar(verbose: bool = False) -> dict:
                 ops.append(o)
                 idx_short[(par, ts, 'short')] = o
                 nuevas += 1
+                cambio = True
             risk = s['stop'] - s['entry']
             if not o.get('congelado'):
-                sz = EV.size_position_short(s['entry'], s['stop']) or {}
+                sz = EV.size_position_short(s['entry'], s['stop'], pct=_pct) or {}
                 o.update({
                     'estrategia': tipo_short,
                     'entrada': round(s['entry'], 8),
@@ -395,9 +447,15 @@ def actualizar(verbose: bool = False) -> dict:
                     'margen_20x_usd': sz.get('margen_20x'),
                     'congelado': True,
                 })
-            o.update(_replay_short(v, s))
-            o['actualizado'] = ahora
-            actualizadas += 1
+            res = _replay_short(v, s)
+            campos = ('estado', 'resultado_R', 'R_actual', 'parcial', 'be',
+                      'stop_actual', 'barras', 'cierre_ts', 'cierre_fecha')
+            old = {k: o.get(k) for k in campos}
+            o.update(res)
+            if old != {k: o.get(k) for k in campos}:
+                o['actualizado'] = ahora
+                actualizadas += 1
+                cambio = True
 
     ventanas = {par: v[0]['ts'] for par, (v, _sen) in datos.items()}
     antes = len(ops)
@@ -406,6 +464,8 @@ def actualizar(verbose: bool = False) -> dict:
                       and o.get('par') in ventanas
                       and int(o.get('senal_ts') or 0) < ventanas[o['par']])]
     podadas = antes - len(ops)
+    if podadas:
+        cambio = True
     ops.sort(key=lambda o: (o.get('senal_ts') or 0, o.get('par') or ''))
 
     j['version'] = 2
@@ -419,11 +479,22 @@ def actualizar(verbose: bool = False) -> dict:
     }
     j['fuente_velas'] = list(pares)
     j['errores'] = errores
+    resumen_old = j.get('resumen')
     j['resumen'] = metricas_ops(ops)
-    _escribir_json(JOURNAL, j)
+    if j['resumen'] != resumen_old:
+        cambio = True
+
+    nuevo = not JOURNAL.exists()
+    if cambio or nuevo:
+        _respaldar()
+        _escribir_json(JOURNAL, j)
 
     if verbose:
-        _imprimir_resumen(j, nuevas, actualizadas, podadas)
+        if cambio or nuevo:
+            _imprimir_resumen(j, nuevas, actualizadas, podadas)
+        else:
+            print(f"TRACKER PAPER · sin cambios ({len(ops)} operaciones, "
+                  f"+{nuevas} nuevas / {actualizadas} actualizadas / -{podadas} podadas)")
     return j
 
 
@@ -446,7 +517,7 @@ def _imprimir_resumen(j: dict, nuevas: int = 0, actualizadas: int = 0,
     for e in j.get('errores') or []:
         print(f"  ERROR {e.get('par')}: {e.get('error')}")
     abiertas = [o for o in j.get('operaciones') or []
-                if not str(o.get('estado') or '').startswith('CERRADA')]
+                if not _cerrado_paper(o)]
     for o in abiertas:
         print(f"  ABIERTA {o['par']} @ {o['entrada']} stop {o['stop_actual']} "
               f"target {o['target']} R_actual {o['R_actual']} ({o['estado']})")
