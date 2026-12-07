@@ -18,12 +18,16 @@ PARESES = [
 ]
 LIM = 1000
 
+# Techo global del paso (seg). Si Binance no responde se corta y se siguen con las
+# velas existentes (vienen del repo de datos, 0/5). Evita que el job se cancele a los 10 min.
+DEADLINE_SEC = 120
 
-def fetch(par: str, tf: str, desde: int | None):
-    return klines_page(par, tf, desde or 1483228800000, LIM)
+
+def fetch(par: str, tf: str, desde: int | None, timeout: int = 10):
+    return klines_page(par, tf, desde or 1483228800000, LIM, timeout=timeout)
 
 
-def actualizar(par: str, tf: str, verbose=False) -> dict:
+def actualizar(par: str, tf: str, verbose=False, deadline: float | None = None) -> dict:
     path = DIR / f'{par}_{tf}.json'
     velas = json.loads(path.read_text()).get('velas', []) if path.exists() else []
     if not velas:
@@ -34,9 +38,13 @@ def actualizar(par: str, tf: str, verbose=False) -> dict:
         path.write_text(json.dumps({'par':par,'tf':tf,'fuente':'binance','velas':vs}, indent=1, ensure_ascii=False))
         return {'par':par,'tf':tf,'nuevas':len(vs),'total':len(vs),
                 'ultima':datetime.datetime.utcfromtimestamp(vs[-1]['ts']/1000).strftime('%Y-%m-%d %H:%M') if vs else ''}
+    if deadline and time.monotonic() > deadline:
+        return {'par':par,'tf':tf,'nuevas':0,'total':len(velas),'techo':'techo global alcanzado'}
     desde = velas[-1]['ts'] + 1
     nuevas = []
     for _ in range(5):
+        if deadline and time.monotonic() > deadline:
+            break
         lote = fetch(par, tf, desde)
         if not lote:
             break
@@ -60,11 +68,15 @@ def main():
     ap.add_argument('--pares',nargs='*',default=PARESES)
     ap.add_argument('--tf',nargs='+',default=['1h','4h'])
     a=ap.parse_args()
+    deadline = time.monotonic() + DEADLINE_SEC
     res=[]
     for par in a.pares:
+        if time.monotonic() > deadline:
+            print(f'[techo {DEADLINE_SEC}s] se corta el incremental; se quedan con las velas existentes', flush=True)
+            break
         for tf in a.tf:
             try:
-                r=actualizar(par,tf)
+                r=actualizar(par,tf,deadline=deadline)
             except Exception as e:
                 r={'par':par,'tf':tf,'nuevas':-1,'error':f'{type(e).__name__}: {e}'}
             res.append(r)

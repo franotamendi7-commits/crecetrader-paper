@@ -33,7 +33,7 @@ BINANCE_TF = {'1m': '1m', '5m': '5m', '15m': '15m', '1h': '1h',
 PAPER_ONLY = True
 
 
-def klines_page(par, tf, start_ms, limit=1000):
+def klines_page(par, tf, start_ms, limit=1000, timeout=30):
     path = (f'/api/v3/klines?symbol={par}&interval={BINANCE_TF[tf]}'
             f'&startTime={start_ms}&limit={limit}')
     for base in (BINANCE, BINANCE_FALLBACK):
@@ -41,7 +41,7 @@ def klines_page(par, tf, start_ms, limit=1000):
         for attempt in range(2):
             try:
                 req = urllib.request.Request(url, headers={'User-Agent': 'CreceTrader-pilot/0.2'})
-                with urllib.request.urlopen(req, timeout=30) as r:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
                     return json.loads(r.read().decode())
             except Exception as e:
                 code = getattr(e, 'code', None)

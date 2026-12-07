@@ -49,7 +49,9 @@ jobs:
 
       - name: 2/5 · Actualizar velas (13 pares, 1h+4h, incremental)
         working-directory: ./daily_pilot
-        run: python3 scripts/actualizar_velas.py
+        # Techo duro: si Binance no responde se corta y se siguen con las velas del repo de datos (0/5).
+        run: |
+          timeout 240 python3 scripts/actualizar_velas.py || echo "2/5 no completo: se siguen con las velas del repo de datos"
 
       - name: 3/5 · Trackers (scale-in, paper, BOS)
         working-directory: ./daily_pilot
