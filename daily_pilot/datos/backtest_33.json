@@ -1,0 +1,290 @@
+[
+ {
+  "par": "BTCUSDT",
+  "tramo_dir": "bajista",
+  "n": 15,
+  "acierto": 20.0,
+  "fb": 2.03,
+  "esperanza": 0.824,
+  "dd": -11.0
+ },
+ {
+  "par": "ETHUSDT",
+  "tramo_dir": "bajista",
+  "n": 7,
+  "acierto": 71.4,
+  "fb": 28.522,
+  "esperanza": 7.863,
+  "dd": -2.0
+ },
+ {
+  "par": "SOLUSDT",
+  "tramo_dir": "bajista",
+  "n": 15,
+  "acierto": 26.7,
+  "fb": 5.087,
+  "esperanza": 2.997,
+  "dd": -7.0
+ },
+ {
+  "par": "BNBUSDT",
+  "tramo_dir": "bajista",
+  "n": 20,
+  "acierto": 25.0,
+  "fb": 4.17,
+  "esperanza": 2.378,
+  "dd": -15.0
+ },
+ {
+  "par": "XRPUSDT",
+  "tramo_dir": "bajista",
+  "n": 14,
+  "acierto": 7.1,
+  "fb": 1.185,
+  "esperanza": 0.172,
+  "dd": -13.0
+ },
+ {
+  "par": "ADAUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "AVAXUSDT",
+  "tramo_dir": "bajista",
+  "n": 10,
+  "acierto": 10.0,
+  "fb": 2.743,
+  "esperanza": 1.569,
+  "dd": -9.0
+ },
+ {
+  "par": "DOGEUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "LINKUSDT",
+  "tramo_dir": "bajista",
+  "n": 45,
+  "acierto": 31.1,
+  "fb": 3.351,
+  "esperanza": 1.619,
+  "dd": -20.0
+ },
+ {
+  "par": "DOTUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "LTCUSDT",
+  "tramo_dir": "bajista",
+  "n": 19,
+  "acierto": 10.5,
+  "fb": 1.413,
+  "esperanza": 0.369,
+  "dd": -13.0
+ },
+ {
+  "par": "ATOMUSDT",
+  "tramo_dir": "bajista",
+  "n": 4,
+  "acierto": 25.0,
+  "fb": 7.56,
+  "esperanza": 4.92,
+  "dd": -3.0
+ },
+ {
+  "par": "NEARUSDT",
+  "tramo_dir": "bajista",
+  "n": 23,
+  "acierto": 8.7,
+  "fb": 0.61,
+  "esperanza": -0.356,
+  "dd": -11.0
+ },
+ {
+  "par": "UNIUSDT",
+  "tramo_dir": "bajista",
+  "n": 59,
+  "acierto": 11.9,
+  "fb": 1.132,
+  "esperanza": 0.116,
+  "dd": -19.03
+ },
+ {
+  "par": "AAVEUSDT",
+  "tramo_dir": "bajista",
+  "n": 14,
+  "acierto": 7.1,
+  "fb": 1.111,
+  "esperanza": 0.103,
+  "dd": -7.0
+ },
+ {
+  "par": "APTUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "ARBUSDT",
+  "tramo_dir": "bajista",
+  "n": 19,
+  "acierto": 0.0,
+  "fb": 0.0,
+  "esperanza": -1.0,
+  "dd": -19.0
+ },
+ {
+  "par": "OPUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "FILUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "HBARUSDT",
+  "tramo_dir": "bajista",
+  "n": 6,
+  "acierto": 33.3,
+  "fb": 6.635,
+  "esperanza": 3.756,
+  "dd": -4.0
+ },
+ {
+  "par": "INJUSDT",
+  "tramo_dir": "bajista",
+  "n": 68,
+  "acierto": 11.8,
+  "fb": 1.202,
+  "esperanza": 0.178,
+  "dd": -25.0
+ },
+ {
+  "par": "MANAUSDT",
+  "tramo_dir": "bajista",
+  "n": 4,
+  "acierto": 75.0,
+  "fb": 81.819,
+  "esperanza": 20.205,
+  "dd": -1.0
+ },
+ {
+  "par": "SANDUSDT",
+  "tramo_dir": "bajista",
+  "n": 3,
+  "acierto": 33.3,
+  "fb": 9.375,
+  "esperanza": 5.583,
+  "dd": -2.0
+ },
+ {
+  "par": "STXUSDT",
+  "tramo_dir": "bajista",
+  "n": 54,
+  "acierto": 37.0,
+  "fb": 4.039,
+  "esperanza": 1.913,
+  "dd": -8.0
+ },
+ {
+  "par": "THETAUSDT",
+  "tramo_dir": "bajista",
+  "n": 11,
+  "acierto": 18.2,
+  "fb": 4.762,
+  "esperanza": 3.078,
+  "dd": -9.0
+ },
+ {
+  "par": "ALGOUSDT",
+  "tramo_dir": "bajista",
+  "n": 18,
+  "acierto": 11.1,
+  "fb": 1.522,
+  "esperanza": 0.464,
+  "dd": -12.0
+ },
+ {
+  "par": "EGLDUSDT",
+  "tramo_dir": "bajista",
+  "n": 11,
+  "acierto": 27.3,
+  "fb": 6.977,
+  "esperanza": 4.347,
+  "dd": -8.0
+ },
+ {
+  "par": "FTMUSDT",
+  "tramo_dir": "bajista",
+  "n": 57,
+  "acierto": 10.5,
+  "fb": 0.804,
+  "esperanza": -0.176,
+  "dd": -32.24
+ },
+ {
+  "par": "TONUSDT",
+  "tramo_dir": "bajista",
+  "n": 61,
+  "acierto": 3.3,
+  "fb": 0.272,
+  "esperanza": -0.704,
+  "dd": -54.0
+ },
+ {
+  "par": "NEOUSDT",
+  "tramo_dir": "bajista",
+  "n": 0,
+  "acierto": null,
+  "fb": null,
+  "esperanza": null,
+  "dd": null
+ },
+ {
+  "par": "ONDOUSDT",
+  "tramo_dir": "bajista",
+  "n": 41,
+  "acierto": 4.9,
+  "fb": 0.526,
+  "esperanza": -0.451,
+  "dd": -29.0
+ },
+ {
+  "par": "RUNEUSDT",
+  "tramo_dir": "bajista",
+  "n": 63,
+  "acierto": 19.0,
+  "fb": 1.423,
+  "esperanza": 0.343,
+  "dd": -25.0
+ }
+]

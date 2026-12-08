@@ -129,6 +129,9 @@ def setup(journal_path, cartera_path, w, d, h, short=False):
     EV.cargar = cargar
     EV.senales_pullback = sp
     EV.senales_pullback_short = sps
+    # fixture autocontenido: THETA es el par pullback del caso (independiente de
+    # qué pares estén validados en producción).
+    EV.PULLBACK = {'THETAUSDT': {}}
     if short:
         EV.SHORT_VALIDADAS = {'THETAUSDT': ('pullback_short', {})}
     else:

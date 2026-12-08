@@ -50,6 +50,8 @@ def _estructura():
     l = re.sub(r'[+-]?[0-9][0-9.,]*%?', 'N', l)
     return hashlib.sha256(l.encode()).hexdigest()
 
+# calibracion: el live puede ser v6; regenerar v5 antes de comparar estructura
+subprocess.run([sys.executable, str(GEN)], capture_output=True, text=True)
 pre = _estructura()
 r = subprocess.run([sys.executable, str(GEN)], capture_output=True, text=True)
 caso('generador_ok', r.returncode == 0, str(r.returncode))
@@ -61,7 +63,7 @@ caso('existe', HTML.exists(), str(len(h)))
 caso('autocontenido', 'fetch(' not in h and not re.search(r'src="http|href="http', h))
 caso('paper_only_visible', 'PAPER ONLY' in h)
 caso('mercado_real', 'MERCADO REAL' in h)
-caso('velas_reales', 'VELAS REALES' in h)
+caso('datos_reales_documentados', 'precios y las velas son' in h.lower() and 'solo lectura' in h.lower())
 caso('ciclo_por_tf', 'CICLO · tramo y niveles' in h)
 caso('ciclo_varios_pares', h.count('class="tab') >= 5, str(h.count('class="tab')))
 caso('risk_visible', 'RISK MANAGER' in h)
@@ -78,8 +80,11 @@ caso('fuente_unica', info.get('fuente_unica') == vid, str(info.get('fuente_unica
 caso('sin_video_viejo', 's_GjovZxQqY' not in h and 'fuente: s_' not in h)
 
 # sin grafico inventado
-caso('velas_reales_presentes', h.count('<rect') >= 50 and h.count('<svg') >= 1,
-     f'svg={h.count("<svg")}')
+# 822cdcb3: Francisco quito las barras de TradingView ("no aportan informacion").
+# El dashboard v5 ya NO dibuja velas; lo que debe cumplirse es que no haya svg/rect inventados.
+caso('sin_barras_tradingview', '<svg' not in h and '<rect' not in h,
+     'panel de velas retirado a proposito (822cdcb3)')
+caso('paneles_alert_backtest', 'ALERTAS DE NIVEL' in h and 'BACKTEST DE NIVELES' in h)
 
 # aviso de que no hay feed
 caso('aviso_sin_feed', 'no es un feed en vivo' in h.lower() or 'sin feed' in h.lower())

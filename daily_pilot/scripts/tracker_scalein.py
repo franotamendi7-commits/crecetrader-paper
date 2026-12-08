@@ -4,18 +4,18 @@
 Registra en daily_pilot/datos/tracker_scalein.json las operaciones del
 scale-in Fibonacci con filtro R>=4%, riesgo 2% del capital.
 
-CORRECCIÓN 2026-12-05: las operaciones FORWARD ahora se evalúan EN VIVO con
-las velas actualizadas en cada ejecución. Antes se marcaban CERRADAS al
-detectarlas con el PnL del backtest y nunca se reevaluaban (el forward se
-congelaba con un resultado falso). Ahora:
-  · replay (histórico): queda congelado con su PnL de backtest.
-  · forward: se re-evalúa en cada corrida; cierra en target/stop/time con el
-    resultado REAL y, si no, queda ABIERTA con R no realizado.
+MODO: REPLAY SIEMPRE. Scale-in es una estrategia histórica (backtest): no se
+evalúa en vivo, no se generan filas forward y no entra al forward del ledger.
+Las filas se conservan congeladas con su resultado de backtest (CERRADA_SCALEIN)
+y no se reescriben. El ledger las clasifica como otra liga (replay/backtest),
+nunca como forward.
 
 Idempotente: merge por (par, timestamp). Lee velas directo del historico.
+Escritura atómica (.tmp + replace) y respaldo previo en
+datos/_backup_etapa4_<timestamp>/ antes de cada escritura.
 """
 from __future__ import annotations
-import argparse, datetime, json, sys
+import argparse, datetime, json, shutil, sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[2]
@@ -42,6 +42,27 @@ def leer(p):
         return json.loads(p.read_text()) if p.exists() else None
     except Exception:
         return None
+
+
+def _respaldar() -> Path | None:
+    """Copia el journal antes de escribir (Etapa 4)."""
+    if not JOURNAL.exists():
+        return None
+    ts = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    d = PILOT / 'datos' / f'_backup_etapa4_{ts}'
+    d.mkdir(parents=True, exist_ok=True)
+    dest = d / JOURNAL.name
+    if dest.exists():
+        dest = d / f'{JOURNAL.stem}_{datetime.datetime.now(datetime.timezone.utc).strftime("%H%M%S%f")}{JOURNAL.suffix}'
+    shutil.copy2(JOURNAL, dest)
+    return dest
+
+
+def _escribir(j: dict) -> None:
+    """Escritura atomica: .tmp + replace."""
+    _tmp = JOURNAL.with_suffix('.json.tmp')
+    _tmp.write_text(json.dumps(j, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    _tmp.replace(JOURNAL)
 
 
 def _cerrado(o):
@@ -109,7 +130,8 @@ def actualizar(verbose=False):
             if key not in idx:
                 rec = {'id': f'{par}-{ts}', 'par': par, 'senal_ts': ts,
                        'senal_fecha': fecha(ts),
-                       'origen': 'replay' if not j.get('desde_ts') or ts <= j['desde_ts'] else 'forward'}
+                       # scale-in es replay/backtest siempre: nunca forward
+                       'origen': 'replay'}
                 rec.update({'estrategia': 'scalein_fibo', 'legs': o['legs'],
                             'entrada': round(o.get('entry') or o['legs_detail'][0][1], 8),
                             'stop': round(o['stop'], 8), 'target': round(o['target'], 8),
@@ -126,12 +148,9 @@ def actualizar(verbose=False):
                 nuevas += 1
             # señal congelada: NO reescribir (evita falsear entrada con velas ya cambiadas)
 
-    if not j.get('desde_ts'):
-        j['desde_ts'] = max([o['senal_ts'] for o in ops], default=0)
-        j['desde'] = fecha(j['desde_ts']) if j['desde_ts'] else ''
     ops.sort(key=lambda o: (o['senal_ts'], o['par']))
 
-    # Resumen: replay (backtest congelado) vs forward (vivo), y cerradas vs abiertas.
+    # Resumen: replay (backtest congelado) vs forward (siempre 0: replay-only).
     def _agg(sub):
         sub = [o for o in sub if o.get('estado') != 'SIN_RE_DETECTAR']
         cer = [o for o in sub if _cerrado(o)]
@@ -160,22 +179,24 @@ def actualizar(verbose=False):
     rs['config'] = {'filtro': 'R>=4%', 'riesgo_pct': 2.0, 'pares': S.PARES_VALIDADOS}
     j['generado'] = ahora
     j['resumen'] = rs
-    _tmp = JOURNAL.with_suffix('.json.tmp')
-    _tmp.write_text(json.dumps(j, indent=2, ensure_ascii=False) + '\n')
-    _tmp.replace(JOURNAL)
+    nuevo = not JOURNAL.exists()
+    if nuevas or nuevo:
+        _respaldar()
+        _escribir(j)
 
     if verbose:
-        f = rs.get('forward') or {}
-        rp = rs.get('replay') or {}
-        print(f"TRACKER SCALE-IN · {rs['n']} ops · replay {rp.get('n',0)} "
-              f"(${rp.get('total_usd',0):+.2f}) · forward {rs['forward_n']} "
-              f"({f.get('cerradas',0)} cerradas / {f.get('abiertas',0)} abiertas) "
-              f"· forward cerradas ${rs['forward_total_usd']:+.2f} "
-              f"· +{nuevas} nuevas / {actualizadas} actualizadas")
-        for o in fwd:
-            if not _cerrado(o):
-                print(f"  ABIERTA {o['par']} @ {o.get('entrada')} stop {o.get('stop')} "
-                      f"tp {o.get('target')} R_actual {o.get('R')} ({o.get('estado')})")
+        if nuevas or nuevo:
+            f = rs.get('forward') or {}
+            rp = rs.get('replay') or {}
+            print(f"TRACKER SCALE-IN · {rs['n']} ops · replay {rp.get('n',0)} "
+                  f"(${rp.get('total_usd',0):+.2f}) · forward 0 (replay-only) "
+                  f"· +{nuevas} nuevas / {actualizadas} actualizadas")
+            for o in fwd:
+                if not _cerrado(o):
+                    print(f"  ABIERTA {o['par']} @ {o.get('entrada')} stop {o.get('stop')} "
+                          f"tp {o.get('target')} R_actual {o.get('R')} ({o.get('estado')})")
+        else:
+            print(f"TRACKER SCALE-IN · sin cambios ({len(ops)} ops, +{nuevas} nuevas)")
     return j
 
 

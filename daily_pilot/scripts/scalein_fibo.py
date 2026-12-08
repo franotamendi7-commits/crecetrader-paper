@@ -120,7 +120,7 @@ def detectar(v1, v4, cfg):
     return ops
 
 
-PARES_VALIDADOS = ['BTCUSDT','XRPUSDT','HBARUSDT','LINKUSDT','AVAXUSDT','FILUSDT','NEARUSDT']
+PARES_VALIDADOS = []  # re-baseline 2026-12-07: scale-in INVALIDADO por look-ahead (filtro por R realizado)
 
 
 def detectar_validados(v1, v4):

@@ -30,11 +30,18 @@ _ESTADOS = {
 _OP_ESTADOS = {
     'ABIERTA': ('ABIERTA', 'abierta'),
     'EN_BE': ('EN BE', 'abierta'),
+    'PARCIAL_BE': ('PARCIAL BE', 'sin'),
     'CERRADA_TARGET': ('TARGET', 'abierta'),
     'CERRADA_BE': ('BE', 'sin'),
     'CERRADA_STOP': ('STOP', 'cerrada'),
     'CERRADA_TIEMPO': ('TIEMPO', 'sin'),
 }
+
+
+def _cerrado_panel(o: dict) -> bool:
+    """Cerrado en el paper: CERRADA_* o PARCIAL_BE/BE (parcial + R0)."""
+    est = str(o.get('estado') or '')
+    return est.startswith('CERRADA') or est in ('PARCIAL_BE', 'BE')
 
 
 def _e(s) -> str:
@@ -183,7 +190,7 @@ def html() -> str:
 
     # posiciones abiertas ----------------------------------------------
     abiertas = sorted([o for o in ops
-                       if not str(o.get('estado') or '').startswith('CERRADA')],
+                       if not _cerrado_panel(o)],
                       key=lambda o: -(o.get('R_actual') or 0))
     abiertas_html = ''
     for o in abiertas:
@@ -211,7 +218,7 @@ def html() -> str:
 
     # ultimas cerradas --------------------------------------------------
     cerradas = sorted([o for o in ops
-                       if str(o.get('estado') or '').startswith('CERRADA')],
+                       if _cerrado_panel(o)],
                       key=lambda o: o.get('cierre_ts') or 0, reverse=True)[:8]
     cerradas_html = ''
     if cerradas:

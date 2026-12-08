@@ -25,15 +25,10 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parents[2]
 VELAS = BASE / 'daily_pilot' / 'datos' / 'velas'
 
-PULLBACK = {
-    'BTCUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
-    'THETAUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
-    'HBARUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
-    'ETCUSDT': dict(ema_fast=13, ema_trend=200, swing_n=5, regimen='ret_pos', fibo_ext=1.618, be_at=1.0),
-}
+# re-baseline 2026-12-07 (null circular): BTC/THETA/HBAR/ETC pullback = RUIDO -> sin pullback validado.
+PULLBACK = {}
 REVERSION = {
-    'ARBUSDT': dict(caida=0.12, rebote=0.45),
-    'XRPUSDT': dict(caida=0.12, rebote=0.45),
+    'ARBUSDT': dict(caida=0.12, rebote=0.45),  # sobrevive null circular; XRP reversion = RUIDO
 }
 # SHY: rango lateral validado 29/11 (n=194, E=+1.234, 15/20 seeds, 3 WF +).
 # NO es la reversion caida/rebote de arriba: usa detectar_rango de

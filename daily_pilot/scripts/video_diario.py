@@ -324,11 +324,16 @@ def main() -> int:
         print(f'ERROR: no se pudo generar resumen para {vid}.')
         return 1
     _run([sys.executable, str(PILOT / 'scripts' / 'informe_dia.py')], timeout=300)
+    _run([sys.executable, str(PILOT / 'scripts' / 'analisis_dia.py')], timeout=120)
     _run([sys.executable, str(PILOT / 'scripts' / 'generar_dashboard_v6.py')], timeout=300)
 
     inf = json.loads((DATOS / 'informe_hoy.json').read_text(encoding='utf-8')) if (DATOS / 'informe_hoy.json').exists() else {}
+    ana_path = DATOS / 'analisis_dia.json'
+    ana = json.loads(ana_path.read_text(encoding='utf-8')) if ana_path.exists() else {}
     print(f'OK: {vid} importado+analizado+claims. informe -> {inf.get("video_id")} '
           f'| niveles {len(inf.get("niveles_top") or [])} | precio_ref {inf.get("precio_referencia")}')
+    print(f'análisis -> {ana.get("estado")} | fuente {ana.get("fuente")} | '
+          f'niveles {ana.get("n_niveles")} | +{ana.get("arriba")}/-{ana.get("abajo")}')
     print('dashboard regenerado. PAPER_ONLY (referencia del canal, no operacion).')
     return 0
 

@@ -1,140 +1,103 @@
 {
-  "video_id": "subONxt5iag",
-  "titulo": "Bitcoin 10 de Noviembre: ETF vs Dato del IPC",
-  "publicado": "2026-11-10T18:00:00+00:00",
-  "duracion_min": 17.2,
-  "fuente": "transcripcion real de data_new/subONxt5iag (437 segmentos, sin vision)",
-  "sesgo": "BAJISTA/CONSERVADOR",
-  "tesis": "Presión alcista en zona de aumento; esperar entrada con riesgo controlado si respalda zona.",
+  "video_id": "_pOQnxRrL_Q",
+  "titulo": "Bitcoin ya tiene un plan contra la amenaza cuántica: precios clave antes de la Fed",
+  "url": "https://www.youtube.com/watch?v=_pOQnxRrL_Q",
+  "publicado": "2026-12-08T00:00:00+00:00",
+  "duracion_min": 15.6,
+  "fuente": "transcript real (785 cues) + analisis _pOQnxRrL_Q_analisis.json (textual, sin vision)",
+  "sesgo": "Referencia textual. Niveles citados: 44,100 - 51,585. Lectura del texto, no prediccion. PAPER_ONLY.",
+  "tesis": "CreceTrader analiza el mercado. Instrumentos: BTC 18, NQ 9, XAUUSD 6, ETH 6. Timeframes: Weekly 9, Daily 8, Intradia 8, 4H 6. Conceptos: liquidez (21), tendencia (12), holders (9), objetivo (6), entrada (6). Niveles mas citados: 51,585 (12), 46,385 (11), 49,041 (9), 44,100 (6), 48,349 (6).",
   "niveles": [
     {
-      "precio": 2.286,
-      "tipo": "soporte",
-      "detalle": "de compra. Primero, 2,286, 2156,"
+      "precio": 51585,
+      "tipo": "nivel clave",
+      "detalle": "12 menciones. 'los niveles para esos son 51,585,'",
+      "menciones": 12
     },
     {
-      "precio": 5.047,
-      "tipo": "soporte",
-      "detalle": "objetivo de largo plazo de los 5,047 que"
+      "precio": 46385,
+      "tipo": "nivel clave",
+      "detalle": "11 menciones. 'la semana está alcista o bajista. La semana comenzó en 46.385,'",
+      "menciones": 11
     },
     {
-      "precio": 7.592,
-      "tipo": "soporte",
-      "detalle": "este nivel, 7,592."
+      "precio": 49041,
+      "tipo": "nivel clave",
+      "detalle": "9 menciones. 'quedó muy cerca, llegó hasta los 48.730. A partir de 49.041 podríamos ver si es'",
+      "menciones": 9
     },
     {
-      "precio": 7.592,
-      "tipo": "soporte",
-      "detalle": "justamente ahí detenido, 7,592"
+      "precio": 44100,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'para esos son 51,585, 44,100 y 46,385.'",
+      "menciones": 6
     },
     {
-      "precio": 25.4,
-      "tipo": "soporte",
-      "detalle": "niveles 25,400 y 479."
+      "precio": 48349,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'en la parte superior el último está en 48.349,'",
+      "menciones": 6
     },
     {
-      "precio": 28.026,
-      "tipo": "soporte",
-      "detalle": "28,026,"
+      "precio": 47625,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'alcista. Le está costando un poco, ahora mismo el precio está en 47,625'",
+      "menciones": 3
     },
     {
-      "precio": 28.4,
-      "tipo": "soporte",
-      "detalle": "28,400"
+      "precio": 48730,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'Vale, los precios de compra ayer se quedó muy cerca, llegó hasta los 48.730.'",
+      "menciones": 3
     },
     {
-      "precio": 65.52,
-      "tipo": "soporte",
-      "detalle": "aunque 65,520"
+      "precio": 51105,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'precios. Este coincide casi casi los 51.105 con los 51.585.'",
+      "menciones": 3
     },
     {
-      "precio": 65.52,
-      "tipo": "soporte",
-      "detalle": "en 79,000 y 65,520 que vendrían siendo"
+      "precio": 47401,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'los negociadores intradiarios con sus promedios. Y comienza en 47.401,'",
+      "menciones": 3
     },
     {
-      "precio": 65.52,
-      "tipo": "soporte",
-      "detalle": "los 65,520, sino que tenemos que"
-    },
-    {
-      "precio": 65.52,
-      "tipo": "soporte",
-      "detalle": "Si no, 65,520."
-    },
-    {
-      "precio": 69.0,
-      "tipo": "soporte",
-      "detalle": "hasta los 69,000. Toda esta parte de"
-    },
-    {
-      "precio": 69.0,
-      "tipo": "soporte",
-      "detalle": "y 69,000."
-    },
-    {
-      "precio": 69.0,
-      "tipo": "soporte",
-      "detalle": "y este vendría siendo como los 69,000 en"
-    },
-    {
-      "precio": 69.0,
-      "tipo": "soporte",
-      "detalle": "te lo muestro. 69,000 sería el o y"
-    },
-    {
-      "precio": 69.0,
-      "tipo": "soporte",
-      "detalle": "los 71,500, los 69,000, ¿vale? En 71,020"
-    },
-    {
-      "precio": 69.84,
-      "tipo": "soporte",
-      "detalle": "los 710,020 o los 69,840."
-    },
-    {
-      "precio": 69.84,
-      "tipo": "soporte",
-      "detalle": "todos estos tres? 71,020 y 69,840 que"
-    },
-    {
-      "precio": 69.997,
-      "tipo": "soporte",
-      "detalle": "y 69,997,"
-    },
-    {
-      "precio": 71.02,
-      "tipo": "soporte",
-      "detalle": "los 71,500, los 69,000, ¿vale? En 71,020"
+      "precio": 46453,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'por la parte de abajo el precio está en 46.453.'",
+      "menciones": 3
     }
   ],
   "escenarios": [
     {
-      "nombre": "Rango vigente",
-      "probabilidad": "base",
-      "detalle": "BTC se mantiene en rango tras 6 de 7 dias de salida de ETFs; nivel clave a 59.000-60.000."
+      "nombre": "Rango / consenso del video",
+      "probabilidad": "referencia",
+      "detalle": "Zona entre 44,100 y 51,585 segun los niveles mencionados."
     },
     {
-      "nombre": "Ruptura de soporte",
-      "probabilidad": "riesgo",
-      "detalle": "Si se pierde la zona 59.000, la referencia bajista es la zona de 57.000-58.000."
-    },
-    {
-      "nombre": "Ruptura de resistencia",
+      "nombre": "Ruptura hacia arriba",
       "probabilidad": "vigilada",
-      "detalle": "Si supera 60.500, el objetivo inmediato es 61.000-62.000."
+      "detalle": "Superar 51,585 cambia el contexto."
+    },
+    {
+      "nombre": "Ruptura hacia abajo",
+      "probabilidad": "riesgo",
+      "detalle": "Ceder 44,100 abre referencia bajista."
     }
   ],
   "macro": [
-    "Los ETFs siguieron vendiendo durante 6 de los 7 dias previos.",
-    "Se cito el dato del IPC en Estados Unidos.",
-    "La inflacion podria influir en la cotizacion de bitcoin.",
-    "Hablaron de levels y objetivos en la transmision."
+    "Instrumentos: BTC 18, NQ 9, XAUUSD 6, ETH 6.",
+    "Timeframes: Weekly 9, Daily 8, Intradia 8, 4H 6.",
+    "Conceptos: liquidez (21), tendencia (12), holders (9), objetivo (6), entrada (6)."
   ],
   "frases_clave": [
-    "De 7 dias, seis ha estado vendiendo desde los ETFs."
+    "los niveles para esos son 51,585,",
+    "la semana está alcista o bajista. La semana comenzó en 46.385,",
+    "quedó muy cerca, llegó hasta los 48.730. A partir de 49.041 podríamos ver si es"
   ],
-  "conexion_estrategia": "La lectura textual coincide con un contexto lateral/conservador. Subraya el riesgo de seguimiento de la salida de ETFs y la importancia de operar con maxima precaucion. PAPER_ONLY: no cambia cartera.",
-  "analizado_at": "2026-11-30T09:20:00Z",
-  "n_cues": 437
+  "conexion_estrategia": "Referencia del video (textual). No cambia la cartera automaticamente. PAPER_ONLY.",
+  "veredicto": "Referencia del video - no es senal operativa automatizada. PAPER_ONLY.",
+  "analizado_at": "2026-12-08T21:00:19.457997+00:00",
+  "procedencia": "extraccion textual de la transcripcion (sin vision)"
 }

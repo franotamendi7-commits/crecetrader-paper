@@ -1,7 +1,7 @@
 {
   "metodo": "instrumento y sentido por regex; nivel normalizado es-ES; agrupacion por banda relativa 0.5%; sin vision",
-  "n_claims": 23300,
-  "niveles_descartados": 11291,
+  "n_claims": 24465,
+  "niveles_descartados": 11865,
   "niveles_sin_instrumento": {
     "0prmrS6nnRk": 119,
     "5KtjJ8kefQ4": 43,
@@ -119,7 +119,12 @@
     "u3T3rj62WXE": 106,
     "hb9YEJMgjAU": 127,
     "Py5hHZVsvBY": 91,
-    "cwLaYdJqpfU": 91
+    "cwLaYdJqpfU": 91,
+    "DTdABF5Fggw": 80,
+    "DTmS7zDo6TE": 37,
+    "P3sAcTVAgxA": 201,
+    "xN563fOmWZE": 92,
+    "2YBfXRigHnw": 158
   },
   "niveles_repetidos": [
     {
@@ -147,9 +152,10 @@
         69997.0,
         70000.0
       ],
-      "n_videos": 5,
+      "n_videos": 6,
       "videos": [
         "1AT8NRqOXrw",
+        "DTmS7zDo6TE",
         "KCT7c1zKSxg",
         "Vm7nUxLCMZQ",
         "bCc--rvyHpY",
@@ -298,6 +304,18 @@
     },
     {
       "instrumento": "XAUUSD",
+      "nivel_aproximado": 4000.0,
+      "variantes": [
+        4000.0
+      ],
+      "n_videos": 2,
+      "videos": [
+        "DTmS7zDo6TE",
+        "ac6-r7g8pao"
+      ]
+    },
+    {
+      "instrumento": "XAUUSD",
       "nivel_aproximado": 4400.0,
       "variantes": [
         4400.0
@@ -411,6 +429,18 @@
     },
     {
       "instrumento": "BTCUSD",
+      "nivel_aproximado": 60000.0,
+      "variantes": [
+        60000.0
+      ],
+      "n_videos": 2,
+      "videos": [
+        "DTmS7zDo6TE",
+        "qIdDEiZRmtc"
+      ]
+    },
+    {
+      "instrumento": "BTCUSD",
       "nivel_aproximado": 64000.0,
       "variantes": [
         64000.0,
@@ -470,6 +500,30 @@
       "videos": [
         "c7AXSee1qfg",
         "hb9YEJMgjAU"
+      ]
+    },
+    {
+      "instrumento": "BTCUSD",
+      "nivel_aproximado": 61247.0,
+      "variantes": [
+        61247.0
+      ],
+      "n_videos": 2,
+      "videos": [
+        "DTdABF5Fggw",
+        "u3T3rj62WXE"
+      ]
+    },
+    {
+      "instrumento": "BTCUSD",
+      "nivel_aproximado": 44100.0,
+      "variantes": [
+        44100.0
+      ],
+      "n_videos": 2,
+      "videos": [
+        "2YBfXRigHnw",
+        "Py5hHZVsvBY"
       ]
     },
     {
@@ -641,6 +695,30 @@
         ],
         "sentido": "neutro",
         "start": "00:01:16.119"
+      }
+    ],
+    "2YBfXRigHnw": [
+      {
+        "published": "",
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          44100.0
+        ],
+        "sentido": "neutro",
+        "start": "00:09:08.797"
+      },
+      {
+        "published": "",
+        "instrumento": [
+          "QQQ"
+        ],
+        "numeros": [
+          27770.0
+        ],
+        "sentido": "neutro",
+        "start": "00:21:06.305"
       }
     ],
     "2nNCsRt6XxY": [
@@ -887,6 +965,109 @@
         ],
         "sentido": "neutro",
         "start": "00:09:16.040"
+      }
+    ],
+    "DTdABF5Fggw": [
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          58799.0
+        ],
+        "sentido": "neutro",
+        "start": "00:00:27.880"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          5390.0
+        ],
+        "sentido": "neutro",
+        "start": "00:02:15.760"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          61247.0
+        ],
+        "sentido": "neutro",
+        "start": "00:12:55.120"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          7330.0
+        ],
+        "sentido": "neutro",
+        "start": "00:19:49.480"
+      }
+    ],
+    "DTmS7zDo6TE": [
+      {
+        "published": null,
+        "instrumento": [
+          "XAUUSD"
+        ],
+        "numeros": [
+          4000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:15:57.440"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          60000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:16:48.240"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          70000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:17:24.240"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          70000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:17:26.230"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          70000.0
+        ],
+        "sentido": "neutro",
+        "start": "00:17:26.240"
       }
     ],
     "EX-Rx_pnNpc": [
@@ -1218,6 +1399,31 @@
         ],
         "sentido": "neutro",
         "start": "00:01:41.760"
+      }
+    ],
+    "P3sAcTVAgxA": [
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          59700.0,
+          2427.0
+        ],
+        "sentido": "neutro",
+        "start": "00:02:51.200"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "BTCUSD"
+        ],
+        "numeros": [
+          894700.0
+        ],
+        "sentido": "neutro",
+        "start": "00:06:22.199"
       }
     ],
     "PiuwNj15Nv8": [
@@ -3273,6 +3479,41 @@
         ],
         "sentido": "neutro",
         "start": "00:07:52.015"
+      }
+    ],
+    "xN563fOmWZE": [
+      {
+        "published": null,
+        "instrumento": [
+          "QQQ"
+        ],
+        "numeros": [
+          25400.0
+        ],
+        "sentido": "bajista",
+        "start": "00:13:56.320"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "QQQ"
+        ],
+        "numeros": [
+          25400.0
+        ],
+        "sentido": "neutro",
+        "start": "00:13:59.189"
+      },
+      {
+        "published": null,
+        "instrumento": [
+          "QQQ"
+        ],
+        "numeros": [
+          25400.0
+        ],
+        "sentido": "neutro",
+        "start": "00:13:59.199"
       }
     ],
     "y9gsOU6_Bzw": [
