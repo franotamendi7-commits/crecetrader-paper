@@ -71,7 +71,7 @@
         "USDBRL"
       ],
       "validacion": "20 seeds doble verificación, p=0.048, WF test positivo en 3 pares",
-      "nota": "11 de 12 DESCARTADOS por null circular; queda USDBRL."
+      "nota": "11 de 12 DESCARTADOS por null circular; queda USDBRL. DOGE cerrado además por auditoría max-null 2026-12-09 (sin edge)."
     }
   ],
   "pares": [
@@ -264,17 +264,48 @@
     {
       "par": "DOGEUSDT",
       "estrategia": "bos",
-      "estado": "DESCARTADA · null circular 2026-12-07",
+      "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
       "por_mes": 3.5,
       "E_R": 0.064,
       "acierto_pct": 50.7,
       "dd_R": -13.25,
       "pf": 1.2,
-      "nota": "BOS 4h+1h: 349 ops, +22.50R, p=0.0476, WF +9.5→+13.0R.",
+      "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real (+5.1 / +50.8) < mediana(null-max) (+8.8 / +77.4) en ambos; P=0.63/0.76. WF anidado n=27 (fold3 E=-1.5, fold4 E=+4.5), muestra fina (~7 trades/año). Los por_mes/E_R/pf son históricos del BOS (no son la evidencia del cierre). Null circular previo: RUIDO (p=0.619).",
       "p_circular": 0.619,
       "veredicto_circular": "RUIDO",
       "real_R_circular": 19.5,
-      "null_media_circular": 19.31
+      "null_media_circular": 19.31,
+      "veredicto": "SIN EDGE",
+      "auditoria": {
+        "max_null_20261209": {
+          "universos": {
+            "CLEAN_2_4_decisional": {
+              "configs": 206,
+              "B": 300,
+              "best_real_R": 5.1,
+              "cfg_mejor": "ema50/200 6h",
+              "null_max_mediana_R": 8.8,
+              "null_max_p95_R": 68.8,
+              "P_max_null_ge_real": 0.63
+            },
+            "FULL_geoms": {
+              "configs": 618,
+              "B": 120,
+              "best_real_R": 50.8,
+              "cfg_mejor": "donchian_macro55 4h 2/6",
+              "null_max_mediana_R": 77.4,
+              "null_max_p95_R": 229.0,
+              "P_max_null_ge_real": 0.76
+            }
+          },
+          "conclusion": "best_real < mediana(null-max) en ambos universos -> azar, sin edge",
+          "wf_anidado": {
+            "folds": "1-2 train sin muestra; 3 TEST n=17 E=-1.5; 4 TEST n=10 E=+4.5",
+            "pooled_n": 27
+          },
+          "informe": "investigacion/AUDITORIA_DOGE_20261209.md"
+        }
+      }
     },
     {
       "par": "DOTUSDT",
