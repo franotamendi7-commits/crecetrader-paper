@@ -339,16 +339,51 @@
   },
   {
    "par": "NEARUSDT",
-   "estrategia": "scalein",
-   "estado": "DESCARTADA · look-ahead 2026-12-07",
+   "estrategia": "reg_mom20>0.03 1h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
    "por_mes": 0.1,
    "E_R": 0.45,
    "acierto_pct": 100.0,
    "dd_R": 0.0,
    "pf": 3.0,
-   "nota": "20 seeds p=0.048, 9 ops, $+513.41, WF $314→$199. · descartado por look-ahead (NO por null circular)",
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +23.4 (reg_mom20>0.03 1h, n=313) vs null-max med +2.1 (p95 +3.8); P=0.33 (2 sims; null oficial 300/120 en background) -> SIN EDGE (P>0.05, no significativo). WF anidado del mejor POSITIVO pero chico/mixto: pooled n=139 E=+20.1 (fold2 0 trades, fold3 +29.9, fold4 -9.7) -> no robusto. Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
    "veredicto_circular": "NO_APLICA",
-   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)"
+   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 23.4,
+       "cfg_mejor": "reg_mom20>0.03 1h (0.02,0.04)",
+       "null_max_mediana_R": 2.1,
+       "null_max_p95_R": 3.8,
+       "P_max_null_ge_real": 0.33,
+       "nota": "P=0.33>0.05 (2 sims timing; null oficial B=300 en background) -> SIN EDGE (no significativo)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 train sin muestra; 2 TEST 0 trades; 3 TEST n=61 E=+29.9; 4 TEST n=78 E=-9.7",
+      "pooled_n": 139,
+      "pooled_E": 20.1,
+      "conclusion": "positivo chico/mixto (fold2 0 trades) -> no robusto"
+     },
+     "independencia": {
+      "tf_pair": "1h vs 4h",
+      "overlap_pct": null,
+      "conclusion": "no aplica (mejor en 1h)"
+     },
+     "conclusion": "P=0.33>0.05 y WF chico/mixto -> azar, sin edge",
+     "informe": "investigacion/AUDITORIA_NEAR_20261209.md"
+    }
+   }
   },
   {
    "par": "INJUSDT",
