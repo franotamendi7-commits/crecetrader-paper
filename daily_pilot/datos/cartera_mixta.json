@@ -109,7 +109,10 @@
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": 20.0,
+       "null_max_mediana_R": 20.8,
+       "P_max_null_ge_real": 0.5124,
+       "nota": "P=0.5124>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -123,7 +126,7 @@
       "overlap_pct": 8,
       "conclusion": "8% solapado (sin problema)"
      },
-     "conclusion": "P=0.33>0.05 y WF negativo (n=197 E=-4.9) -> azar, sin edge",
+     "conclusion": "P(CLEAN)=0.1262 y P(FULL)=0.5124 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_THETA_20261209.md"
     }
    }
