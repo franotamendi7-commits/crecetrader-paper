@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado_en": "2026-12-09T16:45:47Z",
+  "generado_en": "2026-12-09T17:05:33Z",
   "snapshot_ts": 1796565900000,
   "paper_only": true,
   "fuentes": [
@@ -3201,7 +3201,7 @@
       "reason": null,
       "verification": {
        "source_file": "USDBRL_4h.json",
-       "source_sha256": "7fc857738dfa845367530f4dccfe5343b7ec267d9cb870a950cd4c073375b228",
+       "source_sha256": "9329da809127d3adeb0be7e45dee0bbe68d6869debed676b0a60a53f8f8951c1",
        "n_candles": 80,
        "all_closed": true,
        "all_match": true,
