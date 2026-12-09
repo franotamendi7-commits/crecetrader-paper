@@ -9,7 +9,7 @@ Protocolo: PRE-REGISTRO congelado → búsqueda exhaustiva → White Reality Che
 - Mejor real: E=-15.3 — `ema50/200 6h (0.02,0.04)`, n=55, win 29.1%. (Resto: todos negativos, max -21.0.)
 
 ## Max-null (White Reality Check) — decisivo CLEAN / en ejecución FULL
-- CLEAN 2/4 (206 cfg, B=300): mejor real -15.3 vs null-max med -1.4, p95 +2.1, P(max>=real)=1.0 (2 sims). **best << mediana y P=1.0** → SIN EDGE decisivo. Null oficial B=300/120 en background.
+- CLEAN 2/4 (206 cfg, B=300): mejor real -15.3 vs null-max med -1.4, p95 +2.1, P(max>=real)=1.0 (2 sims). **best << mediana y P=1.0** → SIN EDGE decisivo. Null oficial B=300/120 COMPLETADO: CLEAN P=1.0000, FULL best -11.3 vs med +66.9 P=1.0000 (>0.05) -> SIN EDGE. Guardado en datos/resultados_research_hbar_null.json.
 - FULL geoms (618 cfg, B=120): en ejecución; confirmará SIN EDGE.
 
 ## WF OOS anidado (mejor: ema50/200 6h, K=5)

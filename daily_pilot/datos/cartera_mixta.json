@@ -197,7 +197,10 @@
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": -11.3,
+       "null_max_mediana_R": 66.9,
+       "P_max_null_ge_real": 1.0,
+       "nota": "P=1.0000>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -211,7 +214,7 @@
       "overlap_pct": 9,
       "conclusion": "9% solapado (sin problema)"
      },
-     "conclusion": "best_real CLEAN -15.3 << mediana(null-max) -1.4 y P=1.0 -> azar, sin edge (decisivo)",
+     "conclusion": "P(CLEAN)=1.0000 y P(FULL)=1.0000 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_HBAR_20261209.md"
     }
    }
