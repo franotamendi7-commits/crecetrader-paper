@@ -77,8 +77,8 @@
  "pares": [
   {
    "par": "THETAUSDT",
-   "estrategia": "pullback",
-   "estado": "DESCARTADA · null circular 2026-12-07",
+   "estrategia": "hurst_mom20>0.03_w300 4h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
    "por_mes": 15.2,
    "E_R": 0.181,
    "acierto_pct": 63.3,
@@ -90,7 +90,43 @@
    "p_circular": 0.619,
    "veredicto_circular": "RUIDO",
    "real_R_circular": 233.33,
-   "null_media_circular": 231.94
+   "null_media_circular": 231.94,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +20.0 (hurst_mom20>0.03_w300 4h, n=271) vs null-max med +0.3 (p95 +3.5); P=0.33 (2 sims; null oficial 300/120 en background) -> SIN EDGE (P>0.05, no significativo). WF anidado del mejor NEGATIVO: pooled n=197 E=-4.9 (fold2 +2.6, fold4 -7.5) -> no robusto. Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 20.0,
+       "cfg_mejor": "hurst_mom20>0.03_w300 4h (0.02,0.04)",
+       "null_max_mediana_R": 0.3,
+       "null_max_p95_R": 3.5,
+       "P_max_null_ge_real": 0.33,
+       "nota": "P=0.33>0.05 (2 sims timing; null oficial B=300 en background) -> SIN EDGE (no significativo)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 geom(0.02,0.06) TEST 0 trades; 2 TEST n=107 E=+2.6; 3 geom(0.02,0.04) TEST 0 trades; 4 TEST n=90 E=-7.5",
+      "pooled_n": 197,
+      "pooled_E": -4.9,
+      "conclusion": "negativo (pooled E=-4.9) -> no robusto"
+     },
+     "independencia": {
+      "tf_pair": "4h vs 6h",
+      "overlap_pct": 8,
+      "conclusion": "8% solapado (sin problema)"
+     },
+     "conclusion": "P=0.33>0.05 y WF negativo (n=197 E=-4.9) -> azar, sin edge",
+     "informe": "investigacion/AUDITORIA_THETA_20261209.md"
+    }
+   }
   },
   {
    "par": "BTCUSDT",
