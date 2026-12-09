@@ -1,4 +1,4 @@
-# AUDITORIA NEARUSDT — 2026-12-09 — SIN EDGE (cerrado)
+# AUDITORIA NEARUSDT — 2026-12-09 — SIN EDGE (cerrado, oficial)
 
 Protocolo: PRE-REGISTRO congelado → búsqueda exhaustiva → White Reality Check (max-null, block-permutation) → WF OOS anidado → independencia → costo/muestra.
 
@@ -8,19 +8,20 @@ Protocolo: PRE-REGISTRO congelado → búsqueda exhaustiva → White Reality Che
 ## Búsqueda exhaustiva CLEAN (206 configs)
 - Mejor real: E=+23.4 — `reg_mom20>0.03 1h (0.02,0.04)`, n=313, win 42.2% (~24 trades/año).
 
-## Max-null (White Reality Check) — decisivo CLEAN / en ejecución FULL
-- CLEAN 2/4 (206 cfg, B=300): mejor real +23.4 vs null-max med +2.1, p95 +3.8, P(max>=real)=0.33 (2 sims). **P>0.05** (no significativo) → SIN EDGE. Null oficial B=300/120 en background.
-- FULL geoms (618 cfg, B=120): en ejecución; confirmará SIN EDGE.
+## Max-null (White Reality Check) — OFICIAL 300/120 (COMPLETADO)
+- CLEAN 2/4 (206 cfg, B=300): mejor real +23.4 vs null-max med +6.1, p95 +71.5, p99 +90.8, **P(max>=real)=0.2724** → SIN EDGE (P>0.05, no significativo). (Timing 2 sims daba P=0.33/med ~2.1; el oficial 300/120 da med 6.1, P=0.2724 — ambos SIN EDGE.)
+- FULL geoms (618 cfg, B=120): mejor real +69.2 vs null-max med +59.5, p95 +169.6, p99 +221.2, **P(max>=real)=0.4545** → SIN EDGE (P>0.05).
+- Ambos universos P>0.05 → SIN EDGE (oficial). Null oficial guardado en datos/resultados_research_near_null.json.
 
 ## WF OOS anidado (mejor: reg_mom20>0.03 1h, K=5)
 - fold1 train sin muestra · fold2 TEST 0 trades · fold3 TEST n=61 E=+29.9 · fold4 TEST n=78 E=-9.7
-- POOLED OOS n=139, win 32.4%, E=+20.1, per-trade +0.145, DD -51.7 → **POSITIVO pero chico/mixto** (fold2 0 trades, fold4 negativo) → no robusto.
+- POOLED OOS n=139, win 32.4%, E=+20.1 → **positivo chico/mixto** (fold2 0 trades) → no robusto.
 
 ## Veredicto
-**NEARUSDT — SIN EDGE (cerrado).** P=0.33>0.05 (no significativo) y WF chico/mixto (n=139 E=+20.1). Null oficial CLEAN 300 + FULL 120 corre en background y confirmará.
+**NEARUSDT — SIN EDGE (cerrado, oficial).** P(CLEAN)=0.2724 y P(FULL)=0.4545 (ambos >0.05). WF chico/mixto (n=139 E=+20.1). Null oficial 300/120 COMPLETADO y guardado.
 
 ## Artefactos
 - investigacion/PRE_REGISTRO_near.md (congelado)
-- investigacion/AUDITORIA_NEAR_20261209.md (este)
+- investigacion/AUDITORIA_NEAR_20261209.md (este; actualizado con el null oficial)
 - scripts/research_near.py
-- datos/resultados_research_near_real.json · _null.json (oficial, al completarse)
+- datos/resultados_research_near_real.json · _null.json (oficial, COMPLETADO)
