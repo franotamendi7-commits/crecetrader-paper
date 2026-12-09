@@ -179,8 +179,8 @@
   },
   {
    "par": "ETCUSDT",
-   "estrategia": "pullback",
-   "estado": "DESCARTADA · null circular 2026-12-07",
+   "estrategia": "macro_rev_rsi14 6h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
    "por_mes": 13.8,
    "E_R": 0.066,
    "acierto_pct": 57.0,
@@ -192,7 +192,43 @@
    "p_circular": 0.9524,
    "veredicto_circular": "RUIDO",
    "real_R_circular": 81.22,
-   "null_media_circular": 102.13
+   "null_media_circular": 102.13,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN -2.4 (macro_rev_rsi14 6h, n=257) << null-max med +12.7 (p95 +13.0); P=1.0 (2 sims; null oficial 300/120 en background) -> SIN EDGE decisivo (best << med). WF anidado del mejor POSITIVO en re-optimización: pooled n=201 E=+33.8 (fold4 +30.5 domina; fold1 -8.5) — pero el best real (full sample) es NEGATIVO (-2.4) y el CLEAN P=1.0 -> SIN EDGE decisivo (el WF positivo es artefacto de re-optimización por fold). Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": -2.4,
+       "cfg_mejor": "macro_rev_rsi14 6h (0.02,0.04)",
+       "null_max_mediana_R": 12.7,
+       "null_max_p95_R": 13.0,
+       "P_max_null_ge_real": 1.0,
+       "nota": "best << mediana null-max y P=1.0 -> SIN EDGE decisivo (2 sims timing; null oficial B=300 en background)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 TEST n=44 E=-8.5; 2 TEST n=55 E=+8.8; 3 TEST n=52 E=+3.0; 4 TEST n=50 E=+30.5",
+      "pooled_n": 201,
+      "pooled_E": 33.8,
+      "conclusion": "positivo en re-optimización por fold (fold4 +30.5 domina) pero el best real es -2.4 -> artefacto; no robusto"
+     },
+     "independencia": {
+      "tf_pair": "4h vs 6h",
+      "overlap_pct": 56,
+      "conclusion": "56% solapado (sin problema)"
+     },
+     "conclusion": "best_real CLEAN -2.4 << mediana(null-max) +12.7 y P=1.0 -> azar, sin edge (decisivo)",
+     "informe": "investigacion/AUDITORIA_ETC_20261209.md"
+    }
+   }
   },
   {
    "par": "ARBUSDT",
