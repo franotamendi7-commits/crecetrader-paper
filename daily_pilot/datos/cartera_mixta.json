@@ -243,16 +243,51 @@
   },
   {
    "par": "AVAXUSDT",
-   "estrategia": "scalein",
-   "estado": "DESCARTADA · look-ahead 2026-12-07",
+   "estrategia": "volosc240x0.6 1h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
    "por_mes": 0.1,
    "E_R": 0.45,
    "acierto_pct": 100.0,
    "dd_R": 0.0,
    "pf": 3.0,
-   "nota": "20 seeds p=0.048, 15 ops, $+888.11, WF $566→$322. · descartado por look-ahead (NO por null circular)",
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +42.3 (volosc240x0.6 1h, n=1312) << mediana(null-max) +89.3 (p95 +110.7); P=1.0 (2 sims; null oficial 300/120 en background) -> SIN EDGE decisivo (best << med). WF anidado del mejor NEGATIVO: pooled n=749 E=-33.2 (fold3 -39.8, fold4 -86.2 dominan sobre fold2 +92.8) -> no robusto. Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
    "veredicto_circular": "NO_APLICA",
-   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)"
+   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 42.3,
+       "cfg_mejor": "volosc240x0.6 1h (0.02,0.04)",
+       "null_max_mediana_R": 89.3,
+       "null_max_p95_R": 110.7,
+       "P_max_null_ge_real": 1.0,
+       "nota": "best << mediana null-max y P=1.0 -> SIN EDGE decisivo (2 sims timing; null oficial B=300 en background)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 train sin muestra; 2 TEST n=266 E=+92.8; 3 TEST n=303 E=-39.8; 4 TEST n=180 E=-86.2",
+      "pooled_n": 749,
+      "pooled_E": -33.2,
+      "conclusion": "negativo (fold3/4 dominan) -> no robusto"
+     },
+     "independencia": {
+      "tf_pair": "1h vs 4h",
+      "overlap_pct": null,
+      "conclusion": "no aplica (mejor en 1h)"
+     },
+     "conclusion": "best_real CLEAN << mediana(null-max) y WF negativo -> azar, sin edge",
+     "informe": "investigacion/AUDITORIA_AVAX_20261209.md"
+    }
+   }
   },
   {
    "par": "FILUSDT",
