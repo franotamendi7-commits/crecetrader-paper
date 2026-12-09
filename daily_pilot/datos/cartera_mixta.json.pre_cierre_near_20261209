@@ -1,0 +1,637 @@
+{
+ "generado": "2026-12-07 (rebaseline null circular)",
+ "aviso": "PAPER ONLY",
+ "cartera": {
+  "nombre": "Cartera mixta 6 pares",
+  "senales_por_mes": 63.9,
+  "esperanza_R": 0.142,
+  "acierto_pct": 58.6,
+  "dd_R": -98.1,
+  "pf": 1.39,
+  "dd_usd_300_035pct": -103,
+  "capital": 300,
+  "riesgo_por_operacion_pct": 0.35,
+  "riesgo_usd": 1.05,
+  "mejora": "DD de -127.6R a -98.1R. 2018 de -30R a -6R. 2025 de -53R a -19R.",
+  "ultimos_meses": [
+   {
+    "mes": "Ago 2026",
+    "ops": 79,
+    "R": -5.36
+   },
+   {
+    "mes": "Sep 2026",
+    "ops": 140,
+    "R": 8.98
+   },
+   {
+    "mes": "Oct 2026",
+    "ops": 45,
+    "R": -1.26
+   },
+   {
+    "mes": "Nov 2026",
+    "ops": 7,
+    "R": 2.79
+   }
+  ]
+ },
+ "estrategias": [
+  {
+   "clave": "pullback",
+   "nombre": "Pullback bull-run",
+   "regla": "Pullback a EMA13 con retorno 30 velas positivo · stop swing fijo · 50% en 1R → Break-Even → target Fib 1.5",
+   "pares": [],
+   "nota": "4 pares (BTC/THETA/HBAR/ETC) DESCARTADOS por null circular 2026-12-07; BTC cerrado además por auditoría max-null 2026-12-08 (sin edge)."
+  },
+  {
+   "clave": "reversion",
+   "nombre": "Reversión por caída 12%",
+   "regla": "Caída del 12% en 8 velas 4h · cierre sobre el mínimo · stop en el mínimo de entrada · target 30% del retroceso",
+   "pares": [
+    "ARBUSDT"
+   ],
+   "null_info": "Permutación de signos conservando magnitudes (null corregido)",
+   "nota": "XRP reversion descartado (real_R == null). ARB sobrevive."
+  },
+  {
+   "clave": "scalein",
+   "nombre": "Scale-in Fibonacci 1h+4h",
+   "regla": "Fase1 subida → Fase2 retroceso 38,2% → Fase3 entradas en 61,8% y 100%. Stop fijo, filtro R≥4%.",
+   "riesgo_pct": 2.0,
+   "pares": [],
+   "validacion": "INVALIDADO 2026-12-07: look-ahead (filtro por R realizado)"
+  },
+  {
+   "clave": "bos",
+   "nombre": "BOS 4h + confirmación 1h",
+   "regla": "Ruptura de estructura en 4h con confirmación de cierre en 1h. Stop en swing, target 1.5R, BE en 1R.",
+   "riesgo_pct": 0.0035,
+   "pares": [
+    "USDBRL"
+   ],
+   "validacion": "20 seeds doble verificación, p=0.048, WF test positivo en 3 pares",
+   "nota": "11 de 12 DESCARTADOS por null circular; queda USDBRL. DOGE cerrado además por auditoría max-null 2026-12-09 (sin edge)."
+  }
+ ],
+ "pares": [
+  {
+   "par": "THETAUSDT",
+   "estrategia": "pullback",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 15.2,
+   "E_R": 0.181,
+   "acierto_pct": 63.3,
+   "dd_R": -34.8,
+   "pf": 1.52,
+   "null_p": 0.0,
+   "seeds": "7/7",
+   "wf_test": 0.119,
+   "p_circular": 0.619,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 233.33,
+   "null_media_circular": 231.94
+  },
+  {
+   "par": "BTCUSDT",
+   "estrategia": "pullback",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-08)",
+   "por_mes": 21.5,
+   "E_R": 0.157,
+   "acierto_pct": 62.1,
+   "dd_R": -56.0,
+   "pf": 1.45,
+   "null_p": 0.013,
+   "seeds": "5/7",
+   "wf_test": 0.107,
+   "nota": "Cierre por White Reality Check (max-null) sobre 493 configs (v1+v2+geometría). Los por_mes/E_R/pf son históricos del pullback (no son la evidencia del cierre). Scale-in Fibo = look-ahead (no aplica). Null circular previo: RUIDO (p=0.1429).",
+   "p_circular": 0.1429,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 383.43,
+   "null_media_circular": 357.88,
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261208": {
+     "configs_total": 493,
+     "configs_todas_geom": 315,
+     "mejor_E_real_R": 567.6,
+     "config_ganador": "macro_mom 4h (3/9)",
+     "null_max_mediana_R": 805.0,
+     "null_max_p95_R": 1159.0,
+     "P_max_null_ge_real": 0.85,
+     "conclusion": "mejor real < mediana null-max → azar, sin edge",
+     "informe": "investigacion/AUDITORIA_VOLBREAK_20261208.md"
+    }
+   }
+  },
+  {
+   "par": "HBARUSDT",
+   "estrategia": "pullback",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 14.5,
+   "E_R": 0.084,
+   "acierto_pct": 57.6,
+   "dd_R": -58.4,
+   "pf": 1.21,
+   "null_p": 0.0,
+   "seeds": "7/7",
+   "wf_test": -0.154,
+   "p_circular": 0.619,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 118.49,
+   "null_media_circular": 116.44
+  },
+  {
+   "par": "ETCUSDT",
+   "estrategia": "pullback",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 13.8,
+   "E_R": 0.066,
+   "acierto_pct": 57.0,
+   "dd_R": -67.4,
+   "pf": 1.16,
+   "null_p": 0.025,
+   "seeds": "5/7",
+   "wf_test": -0.147,
+   "p_circular": 0.9524,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 81.22,
+   "null_media_circular": 102.13
+  },
+  {
+   "par": "ARBUSDT",
+   "estrategia": "reversion",
+   "estado": "VALIDADA",
+   "por_mes": 4.1,
+   "E_R": 0.367,
+   "acierto_pct": 36.6,
+   "dd_R": -6.3,
+   "pf": 2.32,
+   "null_seeds": "5/8",
+   "wf_train": 0.309,
+   "wf_test": 0.504,
+   "nota": "Walk-forward MEJORA 63%. Mejor E de toda la cartera. · sobrevive null circular 2026-12-07",
+   "p_circular": 0.0476,
+   "veredicto_circular": "OK",
+   "real_R_circular": 77.88,
+   "null_media_circular": 72.13
+  },
+  {
+   "par": "XRPUSDT",
+   "estrategia": "reversion",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 3.6,
+   "E_R": 0.27,
+   "acierto_pct": 38.0,
+   "dd_R": -10.0,
+   "pf": 1.82,
+   "null_seeds": "4/8",
+   "wf_train": 0.264,
+   "wf_test": 0.307,
+   "nota": "Walk-forward mejora 16%. · TAMBIÉN tiene scale-in Fibo validado.",
+   "p_circular": 0.0952,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 108.4,
+   "null_media_circular": 108.61
+  },
+  {
+   "par": "LINKUSDT",
+   "estrategia": "ema50/200 4h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
+   "por_mes": 0.2,
+   "E_R": 0.45,
+   "acierto_pct": 100.0,
+   "dd_R": 0.0,
+   "pf": 3.0,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +4.1 (ema50/200 4h, n=93, 39.8% win, ~7 trades/año) < mediana(null-max) ~+22 (P=0.67, 2 sims; null oficial 300/120 corre en background). WF anidado inconsistente (fold3 -5.9, pooled n=61 E=+13.9). 4h vs 6h 8% solapado (señales distintas, no confirman). Los por_mes/E_R/pf son históricos del scale-in (NO son la evidencia del cierre; ese scale-in era look-ahead). Null circular previo: NO_APLICA (look-ahead scale-in).",
+   "veredicto_circular": "NO_APLICA",
+   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 4.1,
+       "cfg_mejor": "ema50/200 4h (0.02,0.04)",
+       "null_max_mediana_R": 22.4,
+       "P_max_null_ge_real": 0.67,
+       "nota": "P y mediana de 2 sims (timing); null oficial B=300 en ejecución, confirmará SIN EDGE"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 train sin muestra; 2 TEST n=21 E=+11.8; 3 TEST n=26 E=-5.9; 4 TEST n=14 E=+7.9",
+      "pooled_n": 61,
+      "pooled_E": 13.9,
+      "conclusion": "inconsistente (fold3 negativo), folds pequeños"
+     },
+     "independencia": {
+      "tf_pair": "4h vs 6h",
+      "overlap_pct": 8,
+      "conclusion": "señales distintas, no confirmaciones"
+     },
+     "conclusion": "best_real CLEAN < mediana(null-max) y WF inconsistente -> azar, sin edge",
+     "informe": "investigacion/AUDITORIA_LINK_20261209.md"
+    }
+   }
+  },
+  {
+   "par": "AVAXUSDT",
+   "estrategia": "volosc240x0.6 1h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
+   "por_mes": 0.1,
+   "E_R": 0.45,
+   "acierto_pct": 100.0,
+   "dd_R": 0.0,
+   "pf": 3.0,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +42.3 (volosc240x0.6 1h, n=1312) << mediana(null-max) +89.3 (p95 +110.7); P=1.0 (2 sims; null oficial 300/120 en background) -> SIN EDGE decisivo (best << med). WF anidado del mejor NEGATIVO: pooled n=749 E=-33.2 (fold3 -39.8, fold4 -86.2 dominan sobre fold2 +92.8) -> no robusto. Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
+   "veredicto_circular": "NO_APLICA",
+   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 42.3,
+       "cfg_mejor": "volosc240x0.6 1h (0.02,0.04)",
+       "null_max_mediana_R": 89.3,
+       "null_max_p95_R": 110.7,
+       "P_max_null_ge_real": 1.0,
+       "nota": "best << mediana null-max y P=1.0 -> SIN EDGE decisivo (2 sims timing; null oficial B=300 en background)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 train sin muestra; 2 TEST n=266 E=+92.8; 3 TEST n=303 E=-39.8; 4 TEST n=180 E=-86.2",
+      "pooled_n": 749,
+      "pooled_E": -33.2,
+      "conclusion": "negativo (fold3/4 dominan) -> no robusto"
+     },
+     "independencia": {
+      "tf_pair": "1h vs 4h",
+      "overlap_pct": null,
+      "conclusion": "no aplica (mejor en 1h)"
+     },
+     "conclusion": "best_real CLEAN << mediana(null-max) y WF negativo -> azar, sin edge",
+     "informe": "investigacion/AUDITORIA_AVAX_20261209.md"
+    }
+   }
+  },
+  {
+   "par": "FILUSDT",
+   "estrategia": "volosc240x0.6 1h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
+   "por_mes": 0.1,
+   "E_R": 0.45,
+   "acierto_pct": 100.0,
+   "dd_R": 0.0,
+   "pf": 3.0,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +13.3 (volosc240x0.6 1h, n=2038, ~157 trades/año) < mediana(null-max) +17.8 (p95 +27.1); P=0.67 (2 sims; null oficial 300/120 en background) -> SIN EDGE (best < med). WF anidado del mejor MIXTO/NEGATIVO: pooled n=1657 E=-6.9 (fold2 -111.7, fold3 -61.2 dominan sobre fold4 +167.5) -> no robusto. Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
+   "veredicto_circular": "NO_APLICA",
+   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 13.3,
+       "cfg_mejor": "volosc240x0.6 1h (0.02,0.04)",
+       "null_max_mediana_R": 17.8,
+       "null_max_p95_R": 27.1,
+       "P_max_null_ge_real": 0.67,
+       "nota": "best < mediana null-max y P=0.67>0.05 -> SIN EDGE (2 sims timing; null oficial B=300 en background)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 TEST n=229 E=-1.4; 2 TEST n=521 E=-111.7; 3 TEST n=205 E=-61.2; 4 TEST n=702 E=+167.5",
+      "pooled_n": 1657,
+      "pooled_E": -6.9,
+      "conclusion": "mixto/negativo (fold2/3 muy negativos, fold4 positivo) -> no robusto"
+     },
+     "independencia": {
+      "tf_pair": "1h vs 4h",
+      "overlap_pct": null,
+      "conclusion": "no aplica (mejor en 1h)"
+     },
+     "conclusion": "best_real CLEAN < mediana(null-max) y WF no robusto -> azar, sin edge",
+     "informe": "investigacion/AUDITORIA_FIL_20261209.md"
+    }
+   }
+  },
+  {
+   "par": "NEARUSDT",
+   "estrategia": "scalein",
+   "estado": "DESCARTADA · look-ahead 2026-12-07",
+   "por_mes": 0.1,
+   "E_R": 0.45,
+   "acierto_pct": 100.0,
+   "dd_R": 0.0,
+   "pf": 3.0,
+   "nota": "20 seeds p=0.048, 9 ops, $+513.41, WF $314→$199. · descartado por look-ahead (NO por null circular)",
+   "veredicto_circular": "NO_APLICA",
+   "motivo_circular": "look-ahead (scale-in muerto; no se testea con circular)"
+  },
+  {
+   "par": "INJUSDT",
+   "estrategia": "ema50/200 6h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
+   "por_mes": 2.3,
+   "E_R": 0.118,
+   "acierto_pct": 53.1,
+   "dd_R": -14.5,
+   "pf": 1.2,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +10.6 (ema50/200 6h, ~7 trades/año) vs null-max med +2.9 / p95 +8.0; P=0.33 (2 sims; null oficial 300/120 en background) -> no significativo (P>0.05). WF anidado del mejor VACÍO (folds 1-3 sin muestra, fold4 n=8 E=-0.2, pooled n=8 E=-0.2). 6h vs 4h 16% solapado (señales distintas). Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
+   "p_circular": 0.619,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 24.75,
+   "null_media_circular": 24.62,
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 10.6,
+       "cfg_mejor": "ema50/200 6h (0.02,0.04)",
+       "null_max_mediana_R": 2.9,
+       "null_max_p95_R": 8.0,
+       "P_max_null_ge_real": 0.33,
+       "nota": "P y mediana de 2 sims (timing); null oficial B=300 en ejecución, confirmará SIN EDGE (P>0.05)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1-3 train sin muestra; 4 TEST n=8 E=-0.2",
+      "pooled_n": 8,
+      "pooled_E": -0.2,
+      "conclusion": "WF vacío/insignificante (n=8)"
+     },
+     "independencia": {
+      "tf_pair": "6h vs 4h",
+      "overlap_pct": 16,
+      "conclusion": "señales distintas, no confirman"
+     },
+     "conclusion": "best_real CLEAN < p95? no; P=0.33>0.05 y WF vacío -> sin edge",
+     "informe": "investigacion/AUDITORIA_INJ_20261209.md"
+    }
+   }
+  },
+  {
+   "par": "DOGEUSDT",
+   "estrategia": "bos",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
+   "por_mes": 3.5,
+   "E_R": 0.064,
+   "acierto_pct": 50.7,
+   "dd_R": -13.25,
+   "pf": 1.2,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real (+5.1 / +50.8) < mediana(null-max) (+8.8 / +77.4) en ambos; P=0.63/0.76. WF anidado n=27 (fold3 E=-1.5, fold4 E=+4.5), muestra fina (~7 trades/año). Los por_mes/E_R/pf son históricos del BOS (no son la evidencia del cierre). Null circular previo: RUIDO (p=0.619).",
+   "p_circular": 0.619,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 19.5,
+   "null_media_circular": 19.31,
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 5.1,
+       "cfg_mejor": "ema50/200 6h",
+       "null_max_mediana_R": 8.8,
+       "null_max_p95_R": 68.8,
+       "P_max_null_ge_real": 0.63
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "best_real_R": 50.8,
+       "cfg_mejor": "donchian_macro55 4h 2/6",
+       "null_max_mediana_R": 77.4,
+       "null_max_p95_R": 229.0,
+       "P_max_null_ge_real": 0.76
+      }
+     },
+     "conclusion": "best_real < mediana(null-max) en ambos universos -> azar, sin edge",
+     "wf_anidado": {
+      "folds": "1-2 train sin muestra; 3 TEST n=17 E=-1.5; 4 TEST n=10 E=+4.5",
+      "pooled_n": 27
+     },
+     "informe": "investigacion/AUDITORIA_DOGE_20261209.md"
+    }
+   }
+  },
+  {
+   "par": "DOTUSDT",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.9,
+   "E_R": 0.032,
+   "acierto_pct": 48.1,
+   "dd_R": -21.0,
+   "pf": 1.2,
+   "nota": "BOS 4h+1h: 289 ops, +9.25R, p=0.0476, WF +6.2→+3.0R.",
+   "p_circular": 0.8571,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 9.25,
+   "null_media_circular": 10.61
+  },
+  {
+   "par": "USDBRL",
+   "estrategia": "bos",
+   "estado": "VALIDADA",
+   "por_mes": 7.4,
+   "E_R": 0.238,
+   "acierto_pct": 54.7,
+   "dd_R": -19.0,
+   "pf": 1.2,
+   "nota": "Division Quantfury. BOS 4h+1h: 148 ops, +35.25R, doble verificacion p=0.048, null -4.05. · sobrevive null circular 2026-12-07",
+   "p_circular": 0.0476,
+   "veredicto_circular": "OK",
+   "real_R_circular": 36.5,
+   "null_media_circular": 33.35
+  },
+  {
+   "par": "BOVA11",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.0,
+   "E_R": 0.128,
+   "acierto_pct": 44.7,
+   "dd_R": -7.0,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 47 ops, +6.0R, doble verificacion p=0.048.",
+   "p_circular": 0.5238,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 6.0,
+   "null_media_circular": 4.94
+  },
+  {
+   "par": "COPX",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.1,
+   "E_R": 0.172,
+   "acierto_pct": 51.0,
+   "dd_R": -12.5,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 51 ops, +8.75R, doble verificacion p=0.048.",
+   "p_circular": 0.2857,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 8.75,
+   "null_media_circular": 7.15
+  },
+  {
+   "par": "DIA",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.9,
+   "E_R": 0.121,
+   "acierto_pct": 45.7,
+   "dd_R": -4.5,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 70 ops, +8.5R, doble verificacion p=0.048.",
+   "p_circular": 0.6667,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 8.5,
+   "null_media_circular": 8.07
+  },
+  {
+   "par": "ECH",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.0,
+   "E_R": 0.34,
+   "acierto_pct": 57.4,
+   "dd_R": -4.75,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 47 ops, +16.0R, doble verificacion p=0.048.",
+   "p_circular": 0.4762,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 16.0,
+   "null_media_circular": 15.46
+  },
+  {
+   "par": "EWY",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.1,
+   "E_R": 0.23,
+   "acierto_pct": 54.9,
+   "dd_R": -6.0,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 51 ops, +11.75R, doble verificacion p=0.048, null negativo.",
+   "p_circular": 0.8095,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 12.25,
+   "null_media_circular": 12.3
+  },
+  {
+   "par": "GDX",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.3,
+   "E_R": 0.67,
+   "acierto_pct": 78.6,
+   "dd_R": -4.0,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 56 ops, +37.5R, doble verificacion p=0.048, null negativo.",
+   "p_circular": 0.1429,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 37.5,
+   "null_media_circular": 33.85
+  },
+  {
+   "par": "GLD",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.6,
+   "E_R": 0.401,
+   "acierto_pct": 58.7,
+   "dd_R": -5.5,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 63 ops, +25.25R, doble verificacion p=0.048, null negativo.",
+   "p_circular": 0.3333,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 25.25,
+   "null_media_circular": 22.39
+  },
+  {
+   "par": "SLV",
+   "estrategia": "bos",
+   "estado": "DESCARTADA · null circular 2026-12-07",
+   "por_mes": 2.2,
+   "E_R": 0.556,
+   "acierto_pct": 68.5,
+   "dd_R": -6.25,
+   "pf": 1.2,
+   "nota": "ETF. BOS 4h+1h: 54 ops, +30.0R, doble verificacion p=0.048, null negativo.",
+   "p_circular": 0.0952,
+   "veredicto_circular": "RUIDO",
+   "real_R_circular": 30.0,
+   "null_media_circular": 27.62
+  },
+  {
+   "par": "SHY",
+   "estado": "VALIDADA",
+   "estrategia": "rango_shy",
+   "por_mes": 8.6,
+   "E_R": 1.234,
+   "acierto_pct": 39.2,
+   "dd_R": -28.0,
+   "pf": 1.45,
+   "null_p": 0.0,
+   "seeds": "15/20",
+   "wf_test": 0.838,
+   "nota": "ETF. Rango lateral 4h: n=194, E=+1.234R, 15/20 seeds p<0.05, WF 3 splits +. Riesgo 2%. · sobrevive sign-null 15/20 (no circular)",
+   "veredicto_circular": "NO_APLICA",
+   "motivo_circular": "sign-null 15/20 (rango lateral = mean-reversion)"
+  }
+ ],
+ "tracker_paper": {
+  "estado": "ACTIVO",
+  "script": "daily_pilot/scripts/tracker_paper.py",
+  "launchd": "~/Library/LaunchAgents/com.crecetrader.tracker-paper.plist",
+  "frecuencia": "cada 4h (StartInterval 14400) + RunAtLoad",
+  "pares": [
+   "ARBUSDT"
+  ],
+  "journal": "daily_pilot/datos/tracker_paper.json",
+  "nota": "Re-baseline 2026-12-07: pullback (BTC/THETA/HBAR/ETC) y XRP reversion descartados; queda ARB reversion."
+ },
+ "rebaseline_circular": {
+  "fecha": "2026-12-07",
+  "metodo": "null circular (desplaza OHLC, preserva tendencia)",
+  "sobrevivientes": [
+   "ARBUSDT( reversion)",
+   "USDBRL (bos)",
+   "SHY (rango)"
+  ],
+  "descartados": 20
+ }
+}
