@@ -42,7 +42,7 @@
       "nombre": "Pullback bull-run",
       "regla": "Pullback a EMA13 con retorno 30 velas positivo · stop swing fijo · 50% en 1R → Break-Even → target Fib 1.5",
       "pares": [],
-      "nota": "4 pares (BTC/THETA/HBAR/ETC) DESCARTADOS por null circular 2026-12-07"
+      "nota": "4 pares (BTC/THETA/HBAR/ETC) DESCARTADOS por null circular 2026-12-07; BTC cerrado además por auditoría max-null 2026-12-08 (sin edge)."
     },
     {
       "clave": "reversion",
@@ -95,7 +95,7 @@
     {
       "par": "BTCUSDT",
       "estrategia": "pullback",
-      "estado": "DESCARTADA · null circular 2026-12-07",
+      "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-08)",
       "por_mes": 21.5,
       "E_R": 0.157,
       "acierto_pct": 62.1,
@@ -104,11 +104,25 @@
       "null_p": 0.013,
       "seeds": "5/7",
       "wf_test": 0.107,
-      "nota": " · TAMBIÉN tiene scale-in Fibo validado.",
+      "nota": "Cierre por White Reality Check (max-null) sobre 493 configs (v1+v2+geometría). Los por_mes/E_R/pf son históricos del pullback (no son la evidencia del cierre). Scale-in Fibo = look-ahead (no aplica). Null circular previo: RUIDO (p=0.1429).",
       "p_circular": 0.1429,
       "veredicto_circular": "RUIDO",
       "real_R_circular": 383.43,
-      "null_media_circular": 357.88
+      "null_media_circular": 357.88,
+      "veredicto": "SIN EDGE",
+      "auditoria": {
+        "max_null_20261208": {
+          "configs_total": 493,
+          "configs_todas_geom": 315,
+          "mejor_E_real_R": 567.6,
+          "config_ganador": "macro_mom 4h (3/9)",
+          "null_max_mediana_R": 805.0,
+          "null_max_p95_R": 1159.0,
+          "P_max_null_ge_real": 0.85,
+          "conclusion": "mejor real < mediana null-max → azar, sin edge",
+          "informe": "investigacion/AUDITORIA_VOLBREAK_20261208.md"
+        }
+      }
     },
     {
       "par": "HBARUSDT",

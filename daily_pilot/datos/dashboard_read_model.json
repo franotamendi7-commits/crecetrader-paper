@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado_en": "2026-12-08T19:50:18Z",
+  "generado_en": "2026-12-09T00:30:37Z",
   "snapshot_ts": 1796565900000,
   "paper_only": true,
   "fuentes": [
@@ -2436,7 +2436,7 @@
       "reason": null,
       "verification": {
        "source_file": "ARBUSDT_4h.json",
-       "source_sha256": "6a69bb134917b78e3a008e3ae02ff6dc5fb133372725caa7e2eafda97cbe9743",
+       "source_sha256": "cf5970c8d60cb0ac7e50748a8915c59033c9de2c0b4f0317ec0bdd01d88a6737",
        "n_candles": 80,
        "all_closed": true,
        "all_match": true,
@@ -3201,7 +3201,7 @@
       "reason": null,
       "verification": {
        "source_file": "USDBRL_4h.json",
-       "source_sha256": "58996dbb9e354da71377af8c2abeb6a7173b8add91c010ceace422370132b126",
+       "source_sha256": "4cd127a46a8ef03ee90077a3c760c75f31b1d7a2707b856759a077a30de3c88f",
        "n_candles": 80,
        "all_closed": true,
        "all_match": true,
