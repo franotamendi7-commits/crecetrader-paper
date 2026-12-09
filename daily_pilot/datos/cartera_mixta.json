@@ -370,15 +370,19 @@
        "B": 300,
        "best_real_R": 42.3,
        "cfg_mejor": "volosc240x0.6 1h (0.02,0.04)",
-       "null_max_mediana_R": 89.3,
-       "null_max_p95_R": 110.7,
-       "P_max_null_ge_real": 1.0,
-       "nota": "best << mediana null-max y P=1.0 -> SIN EDGE decisivo (2 sims timing; null oficial B=300 en background)"
+       "null_max_mediana_R": 41.7,
+       "null_max_p95_R": 161.7,
+       "P_max_null_ge_real": 0.4917,
+       "nota": "P=0.4917>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       },
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": 111.3,
+       "null_max_mediana_R": 106.5,
+       "null_max_p95_R": 281.8,
+       "P_max_null_ge_real": 0.4711,
+       "nota": "P=0.4711>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -392,7 +396,7 @@
       "overlap_pct": null,
       "conclusion": "no aplica (mejor en 1h)"
      },
-     "conclusion": "best_real CLEAN << mediana(null-max) y WF negativo -> azar, sin edge",
+     "conclusion": "P(CLEAN)=0.4917 y P(FULL)=0.4711 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_AVAX_20261209.md"
     }
    }
