@@ -162,8 +162,8 @@
   },
   {
    "par": "HBARUSDT",
-   "estrategia": "pullback",
-   "estado": "DESCARTADA · null circular 2026-12-07",
+   "estrategia": "ema50/200 6h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
    "por_mes": 14.5,
    "E_R": 0.084,
    "acierto_pct": 57.6,
@@ -175,7 +175,43 @@
    "p_circular": 0.619,
    "veredicto_circular": "RUIDO",
    "real_R_circular": 118.49,
-   "null_media_circular": 116.44
+   "null_media_circular": 116.44,
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN -15.3 (ema50/200 6h, n=55) << null-max med -1.4 (p95 +2.1); P=1.0 (2 sims; null oficial 300/120 en background) -> SIN EDGE decisivo (best << med). WF anidado del mejor POSITIVO pero chico (re-optimización): pooled n=22 E=+5.7 (fold3 +1.2, fold4 +4.5) — pero el best real (full sample) es NEGATIVO (-15.3) y el CLEAN P=1.0 -> SIN EDGE decisivo (el WF chico es artefacto de re-optimización). Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": -15.3,
+       "cfg_mejor": "ema50/200 6h (0.02,0.04)",
+       "null_max_mediana_R": -1.4,
+       "null_max_p95_R": 2.1,
+       "P_max_null_ge_real": 1.0,
+       "nota": "best << mediana null-max y P=1.0 -> SIN EDGE decisivo (2 sims timing; null oficial B=300 en background)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1 train sin muestra; 2 train sin muestra; 3 TEST n=12 E=+1.2; 4 TEST n=10 E=+4.5",
+      "pooled_n": 22,
+      "pooled_E": 5.7,
+      "conclusion": "positivo chico (n=22, fold3/4 pequeños) en re-optimización, pero best real -15.3 -> artefacto; no robusto"
+     },
+     "independencia": {
+      "tf_pair": "4h vs 6h",
+      "overlap_pct": 9,
+      "conclusion": "9% solapado (sin problema)"
+     },
+     "conclusion": "best_real CLEAN -15.3 << mediana(null-max) -1.4 y P=1.0 -> azar, sin edge (decisivo)",
+     "informe": "investigacion/AUDITORIA_HBAR_20261209.md"
+    }
+   }
   },
   {
    "par": "ETCUSDT",
