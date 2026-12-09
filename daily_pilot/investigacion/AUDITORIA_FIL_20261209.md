@@ -17,7 +17,7 @@ Protocolo: PRE-REGISTRO congelado → búsqueda exhaustiva → White Reality Che
 - POOLED OOS n=1657, win 35.2%, E=-6.9, per-trade -0.004, DD -248.3 → **MIXTO/NEGATIVO** (fold2/3 muy negativos, fold4 positivo) → no robusto.
 
 ## Veredicto
-**FILUSDT — SIN EDGE (cerrado).** best_real CLEAN (+13.3) < mediana(null-max) (+17.8) y P=0.67>0.05; WF no robusto (n=1657 E=-6.9). Null oficial CLEAN 300 + FULL 120 corre en background y confirmará.
+**FILUSDT — SIN EDGE (cerrado).** best_real CLEAN (+13.3) < mediana(null-max) (+17.8) y P(CLEAN)=0.8837>0.05 y P(FULL)=1.0>0.05 (oficial 300/120); WF no robusto (n=1657 E=-6.9). Null oficial CLEAN 300 + FULL 120 corre en background y confirmará.
 
 ## Artefactos
 - investigacion/PRE_REGISTRO_fil.md (congelado)

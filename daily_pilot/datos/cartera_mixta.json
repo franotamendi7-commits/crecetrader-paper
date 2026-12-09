@@ -322,15 +322,17 @@
        "configs": 206,
        "B": 300,
        "best_real_R": 4.1,
-       "cfg_mejor": "ema50/200 4h (0.02,0.04)",
-       "null_max_mediana_R": 22.4,
-       "P_max_null_ge_real": 0.67,
-       "nota": "P y mediana de 2 sims (timing); null oficial B=300 en ejecución, confirmará SIN EDGE"
+       "null_max_mediana_R": 16.2,
+       "P_max_null_ge_real": 0.8306,
+       "nota": "P=0.8306>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       },
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": 12.7,
+       "null_max_mediana_R": 62.8,
+       "P_max_null_ge_real": 0.9504,
+       "nota": "P=0.9504>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -344,7 +346,7 @@
       "overlap_pct": 8,
       "conclusion": "señales distintas, no confirmaciones"
      },
-     "conclusion": "best_real CLEAN < mediana(null-max) y WF inconsistente -> azar, sin edge",
+     "conclusion": "P(CLEAN)=0.8306 y P(FULL)=0.9504 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_LINK_20261209.md"
     }
    }
@@ -420,17 +422,18 @@
       "CLEAN_2_4_decisional": {
        "configs": 206,
        "B": 300,
-       "best_real_R": 13.3,
-       "cfg_mejor": "volosc240x0.6 1h (0.02,0.04)",
-       "null_max_mediana_R": 17.8,
-       "null_max_p95_R": 27.1,
-       "P_max_null_ge_real": 0.67,
-       "nota": "best < mediana null-max y P=0.67>0.05 -> SIN EDGE (2 sims timing; null oficial B=300 en background)"
+       "best_real_R": 14.2,
+       "null_max_mediana_R": 65.0,
+       "P_max_null_ge_real": 0.8837,
+       "nota": "P=0.8837>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       },
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": 24.9,
+       "null_max_mediana_R": 157.0,
+       "P_max_null_ge_real": 1.0,
+       "nota": "P=1.0>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -444,7 +447,7 @@
       "overlap_pct": null,
       "conclusion": "no aplica (mejor en 1h)"
      },
-     "conclusion": "best_real CLEAN < mediana(null-max) y WF no robusto -> azar, sin edge",
+     "conclusion": "P(CLEAN)=0.8837 y P(FULL)=1.0 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_FIL_20261209.md"
     }
    }
@@ -523,16 +526,17 @@
        "configs": 206,
        "B": 300,
        "best_real_R": 10.6,
-       "cfg_mejor": "ema50/200 6h (0.02,0.04)",
-       "null_max_mediana_R": 2.9,
-       "null_max_p95_R": 8.0,
-       "P_max_null_ge_real": 0.33,
-       "nota": "P y mediana de 2 sims (timing); null oficial B=300 en ejecución, confirmará SIN EDGE (P>0.05)"
+       "null_max_mediana_R": 3.2,
+       "P_max_null_ge_real": 0.2824,
+       "nota": "P=0.2824>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       },
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": 10.6,
+       "null_max_mediana_R": 54.6,
+       "P_max_null_ge_real": 0.8678,
+       "nota": "P=0.8678>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -546,7 +550,7 @@
       "overlap_pct": 16,
       "conclusion": "señales distintas, no confirman"
      },
-     "conclusion": "best_real CLEAN < p95? no; P=0.33>0.05 y WF vacío -> sin edge",
+     "conclusion": "P(CLEAN)=0.2824 y P(FULL)=0.8678 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_INJ_20261209.md"
     }
    }

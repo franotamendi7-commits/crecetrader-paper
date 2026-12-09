@@ -20,7 +20,7 @@ Protocolo: PRE-REGISTRO congelado → búsqueda exhaustiva → White Reality Che
 - 4h: 93 entradas · 6h: 43 entradas · solapado 7/43 (16%) → señales distintas, no confirman.
 
 ## Veredicto
-**INJUSDT — SIN EDGE (cerrado).** P=0.33>0.05 (no significativo) y WF vacío (n=8). Null oficial CLEAN 300 + FULL 120 corre en background y confirmará.
+**INJUSDT — SIN EDGE (cerrado).** P(CLEAN)=0.2824>0.05 y P(FULL)=0.8678>0.05 (oficial 300/120) (no significativo) y WF vacío (n=8). Null oficial CLEAN 300 + FULL 120 corre en background y confirmará.
 
 ## Artefactos
 - investigacion/PRE_REGISTRO_inj.md (congelado)
