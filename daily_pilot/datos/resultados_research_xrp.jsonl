@@ -1,0 +1,84 @@
+{"tf": "1w", "regla": "ema5/20", "n": 29, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "ema10/50", "n": 9, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "ema20/100", "n": 9, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "ema50/200", "n": 6, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "sma10/50", "n": 10, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "sma20/100", "n": 4, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "donchian10", "n": 46, "win": 17.4, "E_neta_R": -28.9, "dd_R": -28.4, "train_R": -18.8, "test_R": -10.1, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "donchian20", "n": 21, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "donchian55", "n": 18, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "donchian100", "n": 9, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "rsi14@30/70", "n": 32, "win": 21.9, "E_neta_R": -15.8, "dd_R": -14.9, "train_R": -10.3, "test_R": -5.5, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "rsi14@20/80", "n": 9, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1w", "regla": "rsi2@10/90", "n": 97, "win": 15.5, "E_neta_R": -66.55, "dd_R": -67.2, "train_R": -53.05, "test_R": -13.5, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "mom5>0.02", "n": 399, "win": 18.5, "E_neta_R": -236.85, "dd_R": -235.7, "train_R": -164.85, "test_R": -72.0, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "mom20>0.05", "n": 375, "win": 14.9, "E_neta_R": -263.25, "dd_R": -263.6, "train_R": -190.3, "test_R": -72.95, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "mom50>0.1", "n": 348, "win": 17.0, "E_neta_R": -223.2, "dd_R": -226.6, "train_R": -168.45, "test_R": -54.75, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "atr20x2.0", "n": 153, "win": 16.3, "E_neta_R": -100.95, "dd_R": -103.3, "train_R": -78.05, "test_R": -22.9, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "atr55x2.5", "n": 207, "win": 16.9, "E_neta_R": -133.05, "dd_R": -135.7, "train_R": -114.6, "test_R": -18.45, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "atr100x3.0", "n": 134, "win": 14.2, "E_neta_R": -97.1, "dd_R": -96.0, "train_R": -79.95, "test_R": -17.15, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "boll20", "n": 41, "win": 19.5, "E_neta_R": -23.15, "dd_R": -22.0, "train_R": -17.2, "test_R": -5.95, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1w", "regla": "boll50", "n": 34, "win": 11.8, "E_neta_R": -27.1, "dd_R": -25.9, "train_R": -17.45, "test_R": -9.65, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "ema5/20", "n": 176, "win": 34.1, "E_neta_R": -22.4, "dd_R": -45.2, "train_R": -36.45, "test_R": 14.05, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "ema10/50", "n": 78, "win": 35.9, "E_neta_R": -5.7, "dd_R": -15.7, "train_R": -14.1, "test_R": 8.4, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "ema20/100", "n": 50, "win": 26.0, "E_neta_R": -18.5, "dd_R": -17.4, "train_R": -10.25, "test_R": -8.25, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "ema50/200", "n": 20, "veredicto": "MUESTRA_CHICA"}
+{"tf": "1d", "regla": "sma10/50", "n": 84, "win": 25.0, "E_neta_R": -33.6, "dd_R": -37.4, "train_R": -36.7, "test_R": 3.1, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "sma20/100", "n": 50, "win": 36.0, "E_neta_R": -3.5, "dd_R": -12.8, "train_R": -7.25, "test_R": 3.75, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "donchian10", "n": 360, "win": 24.2, "E_neta_R": -153.0, "dd_R": -161.9, "train_R": -141.65, "test_R": -11.35, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "donchian20", "n": 244, "win": 21.7, "E_neta_R": -121.6, "dd_R": -126.3, "train_R": -93.5, "test_R": -28.1, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "donchian55", "n": 113, "win": 26.5, "E_neta_R": -39.95, "dd_R": -50.9, "train_R": -27.85, "test_R": -12.1, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "donchian100", "n": 57, "win": 21.1, "E_neta_R": -29.55, "dd_R": -32.8, "train_R": -20.85, "test_R": -8.7, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "rsi14@30/70", "n": 244, "win": 23.0, "E_neta_R": -112.6, "dd_R": -111.5, "train_R": -75.5, "test_R": -37.1, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "rsi14@20/80", "n": 73, "win": 26.0, "E_neta_R": -26.95, "dd_R": -32.0, "train_R": -16.65, "test_R": -10.3, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "rsi2@10/90", "n": 675, "win": 27.0, "E_neta_R": -230.25, "dd_R": -241.9, "train_R": -182.8, "test_R": -47.45, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "mom5>0.02", "n": 2328, "win": 29.9, "E_neta_R": -585.41, "dd_R": -590.9, "train_R": -472.35, "test_R": -113.06, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "mom20>0.05", "n": 2299, "win": 29.1, "E_neta_R": -639.06, "dd_R": -644.1, "train_R": -530.35, "test_R": -108.71, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "mom50>0.1", "n": 2119, "win": 27.1, "E_neta_R": -714.06, "dd_R": -720.5, "train_R": -580.45, "test_R": -133.61, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "atr20x2.0", "n": 1414, "win": 27.7, "E_neta_R": -449.31, "dd_R": -449.2, "train_R": -339.35, "test_R": -109.96, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "atr55x2.5", "n": 1780, "win": 26.6, "E_neta_R": -624.21, "dd_R": -627.5, "train_R": -487.9, "test_R": -136.31, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "atr100x3.0", "n": 1647, "win": 26.7, "E_neta_R": -574.05, "dd_R": -579.2, "train_R": -436.8, "test_R": -137.25, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "boll20", "n": 389, "win": 25.4, "E_neta_R": -150.35, "dd_R": -156.4, "train_R": -111.8, "test_R": -38.55, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1d", "regla": "boll50", "n": 397, "win": 24.9, "E_neta_R": -159.55, "dd_R": -172.8, "train_R": -123.55, "test_R": -36.0, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "ema5/20", "n": 1138, "win": 34.3, "E_neta_R": -147.03, "dd_R": -172.2, "train_R": -136.31, "test_R": -10.72, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "ema10/50", "n": 517, "win": 31.9, "E_neta_R": -96.81, "dd_R": -110.3, "train_R": -81.8, "test_R": -15.01, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "ema20/100", "n": 243, "win": 34.6, "E_neta_R": -25.83, "dd_R": -36.1, "train_R": -29.38, "test_R": 3.55, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "ema50/200", "n": 115, "win": 34.8, "E_neta_R": -10.49, "dd_R": -16.5, "train_R": -8.0, "test_R": -2.49, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "sma10/50", "n": 512, "win": 36.3, "E_neta_R": -32.45, "dd_R": -54.1, "train_R": -36.04, "test_R": 3.59, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "sma20/100", "n": 260, "win": 36.5, "E_neta_R": -14.07, "dd_R": -38.0, "train_R": -18.83, "test_R": 4.76, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "donchian10", "n": 2252, "win": 33.8, "E_neta_R": -316.32, "dd_R": -337.4, "train_R": -231.01, "test_R": -85.3, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "donchian20", "n": 1457, "win": 33.3, "E_neta_R": -223.82, "dd_R": -257.9, "train_R": -121.09, "test_R": -102.73, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "donchian55", "n": 778, "win": 34.1, "E_neta_R": -99.64, "dd_R": -127.4, "train_R": -45.7, "test_R": -53.94, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "donchian100", "n": 549, "win": 36.2, "E_neta_R": -36.51, "dd_R": -74.3, "train_R": 2.4, "test_R": -38.91, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "rsi14@30/70", "n": 1306, "win": 33.2, "E_neta_R": -217.24, "dd_R": -236.9, "train_R": -189.78, "test_R": -27.46, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "rsi14@20/80", "n": 506, "win": 35.8, "E_neta_R": -43.39, "dd_R": -55.8, "train_R": -17.29, "test_R": -26.09, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "rsi2@10/90", "n": 4047, "win": 33.7, "E_neta_R": -599.58, "dd_R": -659.6, "train_R": -575.84, "test_R": -23.74, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "mom5>0.02", "n": 8509, "win": 32.6, "E_neta_R": -1497.56, "dd_R": -1544.6, "train_R": -1143.22, "test_R": -354.34, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "mom20>0.05", "n": 7260, "win": 32.9, "E_neta_R": -1197.53, "dd_R": -1255.9, "train_R": -888.85, "test_R": -308.68, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "mom50>0.1", "n": 5843, "win": 32.0, "E_neta_R": -1122.4, "dd_R": -1159.2, "train_R": -755.35, "test_R": -367.05, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "atr20x2.0", "n": 7988, "win": 33.9, "E_neta_R": -1099.69, "dd_R": -1172.0, "train_R": -955.98, "test_R": -143.71, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "atr55x2.5", "n": 10689, "win": 34.3, "E_neta_R": -1364.97, "dd_R": -1451.7, "train_R": -877.22, "test_R": -487.75, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "atr100x3.0", "n": 11769, "win": 35.4, "E_neta_R": -1147.89, "dd_R": -1192.2, "train_R": -582.88, "test_R": -565.01, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "boll20", "n": 2437, "win": 29.7, "E_neta_R": -645.63, "dd_R": -656.3, "train_R": -528.11, "test_R": -117.52, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "4h", "regla": "boll50", "n": 2671, "win": 30.0, "E_neta_R": -701.18, "dd_R": -705.6, "train_R": -558.08, "test_R": -143.1, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "ema5/20", "n": 4820, "win": 36.8, "E_neta_R": -665.12, "dd_R": -664.6, "train_R": -557.73, "test_R": -107.39, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "ema10/50", "n": 2104, "win": 37.5, "E_neta_R": -247.61, "dd_R": -266.6, "train_R": -192.1, "test_R": -55.51, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "ema20/100", "n": 999, "win": 37.5, "E_neta_R": -99.24, "dd_R": -111.3, "train_R": -89.71, "test_R": -9.53, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "ema50/200", "n": 451, "win": 37.5, "E_neta_R": -52.19, "dd_R": -61.9, "train_R": -53.14, "test_R": 0.95, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "sma10/50", "n": 2137, "win": 36.7, "E_neta_R": -275.38, "dd_R": -285.3, "train_R": -243.9, "test_R": -31.47, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "sma20/100", "n": 1031, "win": 38.0, "E_neta_R": -112.14, "dd_R": -135.1, "train_R": -94.57, "test_R": -17.57, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "donchian10", "n": 8881, "win": 35.4, "E_neta_R": -1284.37, "dd_R": -1296.7, "train_R": -930.89, "test_R": -353.48, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "donchian20", "n": 5719, "win": 35.4, "E_neta_R": -792.04, "dd_R": -820.8, "train_R": -537.63, "test_R": -254.41, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "donchian55", "n": 2986, "win": 35.2, "E_neta_R": -370.61, "dd_R": -395.6, "train_R": -203.11, "test_R": -167.51, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "donchian100", "n": 1989, "win": 35.7, "E_neta_R": -203.01, "dd_R": -233.7, "train_R": -93.56, "test_R": -109.44, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "rsi14@30/70", "n": 5238, "win": 37.4, "E_neta_R": -865.58, "dd_R": -881.5, "train_R": -632.99, "test_R": -232.6, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "rsi14@20/80", "n": 1809, "win": 35.5, "E_neta_R": -394.4, "dd_R": -405.7, "train_R": -321.38, "test_R": -73.02, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "rsi2@10/90", "n": 16431, "win": 37.5, "E_neta_R": -2287.59, "dd_R": -2341.8, "train_R": -1956.95, "test_R": -330.64, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "mom5>0.02", "n": 14575, "win": 33.6, "E_neta_R": -2483.33, "dd_R": -2508.4, "train_R": -1843.8, "test_R": -639.54, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "mom20>0.05", "n": 11010, "win": 33.2, "E_neta_R": -1884.92, "dd_R": -1938.9, "train_R": -1152.4, "test_R": -732.51, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "mom50>0.1", "n": 7468, "win": 32.0, "E_neta_R": -1491.59, "dd_R": -1491.3, "train_R": -1049.99, "test_R": -441.59, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "atr20x2.0", "n": 32122, "win": 36.0, "E_neta_R": -4047.5, "dd_R": -4213.8, "train_R": -3009.89, "test_R": -1037.62, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "atr55x2.5", "n": 41599, "win": 36.0, "E_neta_R": -5381.07, "dd_R": -5604.0, "train_R": -4649.0, "test_R": -732.07, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "atr100x3.0", "n": 44838, "win": 36.2, "E_neta_R": -5540.75, "dd_R": -5752.2, "train_R": -4182.23, "test_R": -1358.52, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "boll20", "n": 9106, "win": 37.7, "E_neta_R": -1421.18, "dd_R": -1438.3, "train_R": -1105.85, "test_R": -315.33, "p_null": null, "veredicto": "RUIDO"}
+{"tf": "1h", "regla": "boll50", "n": 10610, "win": 36.0, "E_neta_R": -2035.65, "dd_R": -2072.8, "train_R": -1678.09, "test_R": -357.56, "p_null": null, "veredicto": "RUIDO"}

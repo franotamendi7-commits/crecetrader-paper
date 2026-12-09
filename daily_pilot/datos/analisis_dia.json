@@ -1,75 +1,75 @@
 {
   "estado": "ok",
   "fuente": "analisis/resumen_video.json",
-  "video_id": "_pOQnxRrL_Q",
-  "titulo": "Bitcoin ya tiene un plan contra la amenaza cuántica: precios clave antes de la Fed",
-  "publicado": "2026-12-08T00:00:00+00:00",
+  "video_id": "M-zBWUFV2r4",
+  "titulo": "Bitcoin sube antes de la Fed: ¡Los precios que importan hoy!",
+  "publicado": "2026-12-09T00:00:00+00:00",
   "niveles": [
-    {
-      "precio": 51585,
-      "tipo": "nivel clave",
-      "menciones": 12,
-      "detalle": "12 menciones. 'los niveles para esos son 51,585,'"
-    },
     {
       "precio": 46385,
       "tipo": "nivel clave",
-      "menciones": 11,
-      "detalle": "11 menciones. 'la semana está alcista o bajista. La semana comenzó en 46.385,'"
+      "menciones": 15,
+      "detalle": "15 menciones. 'semana que hemos marcado con ese eje central en los 46,385'"
     },
     {
-      "precio": 49041,
+      "precio": 51585,
       "tipo": "nivel clave",
       "menciones": 9,
-      "detalle": "9 menciones. 'quedó muy cerca, llegó hasta los 48.730. A partir de 49.041 podríamos ver si es'"
+      "detalle": "9 menciones. 'central en los 46,385 y como primer objetivo de subida 51,585,'"
     },
     {
       "precio": 44100,
       "tipo": "referencia",
       "menciones": 6,
-      "detalle": "6 menciones. 'para esos son 51,585, 44,100 y 46,385.'"
+      "detalle": "6 menciones. 'Habíamos dejado marcado como único objetivo bajista los 44,100'"
     },
     {
-      "precio": 48349,
+      "precio": 49041,
       "tipo": "referencia",
       "menciones": 6,
-      "detalle": "6 menciones. 'en la parte superior el último está en 48.349,'"
+      "detalle": "6 menciones. '[se aclara la garganta] partir de los 49,041.'"
     },
     {
-      "precio": 47625,
+      "precio": 48231,
+      "tipo": "referencia",
+      "menciones": 6,
+      "detalle": "6 menciones. 'todos. El último está calculado en los 48,231.'"
+    },
+    {
+      "precio": 56750,
       "tipo": "nivel menor",
       "menciones": 3,
-      "detalle": "3 menciones. 'alcista. Le está costando un poco, ahora mismo el precio está en 47,625'"
+      "detalle": "3 menciones. 'semana 51,585. Tenemos otro que son los 56,750,'"
     },
     {
       "precio": 48730,
       "tipo": "nivel menor",
       "menciones": 3,
-      "detalle": "3 menciones. 'Vale, los precios de compra ayer se quedó muy cerca, llegó hasta los 48.730.'"
+      "detalle": "3 menciones. 'El máximo es el del 7 de diciembre que lo tenemos en 48,730.'"
     },
     {
       "precio": 51105,
       "tipo": "nivel menor",
       "menciones": 3,
-      "detalle": "3 menciones. 'precios. Este coincide casi casi los 51.105 con los 51.585.'"
+      "detalle": "3 menciones. '49,041. Lo tenemos un poquito más arriba, 51,105'"
     },
     {
-      "precio": 47401,
+      "precio": 47285,
       "tipo": "nivel menor",
       "menciones": 3,
-      "detalle": "3 menciones. 'los negociadores intradiarios con sus promedios. Y comienza en 47.401,'"
+      "detalle": "3 menciones. 'han completado. El eje central está en 47,285'"
     },
     {
-      "precio": 46453,
+      "precio": 46812,
       "tipo": "nivel menor",
       "menciones": 3,
-      "detalle": "3 menciones. 'por la parte de abajo el precio está en 46.453.'"
+      "detalle": "3 menciones. '47,285 y desde ahí bajó incluso a los 46,812'"
     }
   ],
   "n_niveles": 10,
-  "referencia": 51585,
-  "arriba": 0,
-  "abajo": 9,
+  "referencia": 46385,
+  "arriba": 8,
+  "abajo": 1,
   "papel_only": true,
   "nota": "Lectura del video; no es predicción.",
   "fallback": {
@@ -80,11 +80,11 @@
   "escenarios": [
     {
       "nombre": "Rango / consenso del video",
-      "detalle": "Zona entre 44,100 y 51,585 segun los niveles mencionados."
+      "detalle": "Zona entre 44,100 y 56,750 segun los niveles mencionados."
     },
     {
       "nombre": "Ruptura hacia arriba",
-      "detalle": "Superar 51,585 cambia el contexto."
+      "detalle": "Superar 56,750 cambia el contexto."
     },
     {
       "nombre": "Ruptura hacia abajo",

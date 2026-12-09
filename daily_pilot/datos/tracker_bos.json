@@ -19224,21 +19224,21 @@
       "abierta_en": 1796328000000,
       "stop_actual": 5.53700018,
       "estado": "ABIERTA",
-      "resultado_R": 0.2911,
-      "R_actual": 0.2911,
+      "resultado_R": 0.2139,
+      "R_actual": 0.2139,
       "emitida": "2026-12-08T17:03:03Z",
-      "actualizado": "2026-12-08T20:03:03Z",
+      "actualizado": "2026-12-09T12:03:03Z",
       "congelada": true,
-      "barras": 18,
+      "barras": 22,
       "cierre_ts": null
     }
   ],
   "desde_ts": 1795435200000,
-  "generado": "2026-12-08T20:03:03Z",
+  "generado": "2026-12-09T12:03:03Z",
   "resumen": {
     "n": 1278,
     "win": 52.5,
-    "total_R": 194.78,
+    "total_R": 194.7,
     "dd_R": -27.5,
     "forward_n": 12
   },

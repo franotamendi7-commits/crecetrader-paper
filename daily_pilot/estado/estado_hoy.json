@@ -2,15 +2,15 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "VIDEO NUEVO ANALIZADO",
-  "ultima_revision": "2026-12-08T20:53:14Z",
-  "deteccion_at": "2026-12-08T16:53:49.677278+00:00",
-  "analisis_at": "2026-12-08T16:53:49Z",
+  "estado": "ANALISIS PENDIENTE",
+  "ultima_revision": "2026-12-09T12:53:22Z",
+  "deteccion_at": "2026-12-09T10:53:22Z",
+  "analisis_at": null,
   "video": {
-    "video_id": "_pOQnxRrL_Q",
-    "titulo": "Bitcoin ya tiene un plan contra la amenaza cuántica: precios clave antes de la Fed",
-    "url": "https://www.youtube.com/watch?v=_pOQnxRrL_Q",
-    "publicado": "2026-12-08T09:28:42+00:00",
+    "video_id": "M-zBWUFV2r4",
+    "titulo": "Bitcoin sube antes de la Fed: ¡Los precios que importan hoy!",
+    "url": "https://www.youtube.com/watch?v=M-zBWUFV2r4",
+    "publicado": "2026-12-09T10:00:35+00:00",
     "fuente": "RSS CreceTrader"
   },
   "situacion": {

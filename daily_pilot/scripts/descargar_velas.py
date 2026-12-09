@@ -87,7 +87,7 @@ def descargar(par, tf):
             if nuevos == 0:
                 break
         time.sleep(0.2)
-        if len(out) > 200_000:
+        if len(out) > 320_000:
             break
     out.sort(key=lambda x: x['ts'])
     # dedup final

@@ -1207,6 +1207,16 @@
    "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/_pOQnxRrL_Q/_pOQnxRrL_Q_transcript.json",
    "estado": "transcrito",
    "fuente": "importacion_diaria"
+  },
+  "M-zBWUFV2r4": {
+   "video_id": "M-zBWUFV2r4",
+   "title": "Bitcoin sube antes de la Fed: ¡Los precios que importan hoy!",
+   "published": "",
+   "url": "https://www.youtube.com/watch?v=M-zBWUFV2r4",
+   "detectado": "2026-12-09T13:00:17.380531+00:00",
+   "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/M-zBWUFV2r4/M-zBWUFV2r4_transcript.json",
+   "estado": "transcrito",
+   "fuente": "importacion_diaria"
   }
  }
 }

@@ -1,0 +1,390 @@
+{
+  "video_id": "M-zBWUFV2r4",
+  "analizado_at": "2026-12-09T13:00:17Z",
+  "metodo": "extraccion textual asistida sobre la transcripcion (sin vision)",
+  "n_cues": 619,
+  "sha256_transcript": "f688427c6db7353d1a5a432b6dd1e43ea9387c4a1d855889cc486fff7cca14eb",
+  "transcript_path": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/M-zBWUFV2r4/M-zBWUFV2r4_transcript.json",
+  "instrumentos": {
+    "BTC": 18,
+    "ETH": 9,
+    "XAUUSD": 9,
+    "NQ": 6
+  },
+  "temporalidades": {
+    "Weekly": 3,
+    "4H": 16,
+    "Daily": 3,
+    "Intradia": 6
+  },
+  "conceptos": {
+    "liquidez": {
+      "menciones": 9,
+      "primeros": [
+        "00:06",
+        "00:06",
+        "00:06",
+        "00:11",
+        "00:11",
+        "00:11"
+      ]
+    },
+    "holders": {
+      "menciones": 6,
+      "primeros": [
+        "00:00",
+        "00:00",
+        "00:00",
+        "00:02",
+        "00:02",
+        "00:02"
+      ]
+    },
+    "tendencia": {
+      "menciones": 20,
+      "primeros": [
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:03",
+        "00:03",
+        "00:03"
+      ]
+    },
+    "objetivo": {
+      "menciones": 6,
+      "primeros": [
+        "00:01",
+        "00:01",
+        "00:01",
+        "00:04",
+        "00:04",
+        "00:04"
+      ]
+    },
+    "entrada": {
+      "menciones": 5,
+      "primeros": [
+        "00:05",
+        "00:06",
+        "00:06",
+        "00:06",
+        "00:06"
+      ]
+    }
+  },
+  "niveles_explicitos_top": [
+    {
+      "valor": "46385",
+      "menciones": 15,
+      "ejemplos": [
+        {
+          "minuto": "00:00",
+          "contexto": "semana que hemos marcado con ese eje central en los 46,385"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "central en los 46,385"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "central en los 46,385 y como primer objetivo de subida 51,585,"
+        }
+      ]
+    },
+    {
+      "valor": "51585",
+      "menciones": 9,
+      "ejemplos": [
+        {
+          "minuto": "00:00",
+          "contexto": "central en los 46,385 y como primer objetivo de subida 51,585,"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "y como primer objetivo de subida 51,585,"
+        },
+        {
+          "minuto": "00:00",
+          "contexto": "y como primer objetivo de subida 51,585, ya sabes, el objetivo de largo plazo."
+        }
+      ]
+    },
+    {
+      "valor": "44100",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:03",
+          "contexto": "Habíamos dejado marcado como único objetivo bajista los 44,100"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "objetivo bajista los 44,100"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "objetivo bajista los 44,100 pero eh la predisposición era alcista y"
+        }
+      ]
+    },
+    {
+      "valor": "49041",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:05",
+          "contexto": "[se aclara la garganta] partir de los 49,041."
+        },
+        {
+          "minuto": "00:05",
+          "contexto": "49,041."
+        },
+        {
+          "minuto": "00:05",
+          "contexto": "49,041. Lo tenemos un poquito más arriba, 51,105"
+        }
+      ]
+    },
+    {
+      "valor": "48231",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "todos. El último está calculado en los 48,231."
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "48,231."
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "48,231. Fíjate la volatilidad que está habiendo"
+        }
+      ]
+    },
+    {
+      "valor": "56750",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:03",
+          "contexto": "semana 51,585. Tenemos otro que son los 56,750,"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "Tenemos otro que son los 56,750,"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "Tenemos otro que son los 56,750, pero vamos a centrarnos en la parte más"
+        }
+      ]
+    },
+    {
+      "valor": "48730",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:04",
+          "contexto": "El máximo es el del 7 de diciembre que lo tenemos en 48,730."
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "lo tenemos en 48,730."
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "lo tenemos en 48,730. Todavía no ha sido alcanzado y el primer"
+        }
+      ]
+    },
+    {
+      "valor": "51105",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:05",
+          "contexto": "49,041. Lo tenemos un poquito más arriba, 51,105"
+        },
+        {
+          "minuto": "00:05",
+          "contexto": "Lo tenemos un poquito más arriba, 51,105"
+        },
+        {
+          "minuto": "00:05",
+          "contexto": "Lo tenemos un poquito más arriba, 51,105 y eso lo podría llevar al objetivo de la"
+        }
+      ]
+    },
+    {
+      "valor": "47285",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "han completado. El eje central está en 47,285"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "47,285"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "47,285 y desde ahí bajó incluso a los 46,812"
+        }
+      ]
+    },
+    {
+      "valor": "46812",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "47,285 y desde ahí bajó incluso a los 46,812"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "y desde ahí bajó incluso a los 46,812"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "y desde ahí bajó incluso a los 46,812 exactamente y fue donde se propició toda"
+        }
+      ]
+    },
+    {
+      "valor": "46339",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "exactamente y fue donde se propició toda esta subida. Por debajo estaba en 46,339"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "esta subida. Por debajo estaba en 46,339"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "esta subida. Por debajo estaba en 46,339 que lo acercaba a ese eje central de la"
+        }
+      ]
+    },
+    {
+      "valor": "47994",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "en el día de hoy solo en sesión asiática y y apertura europea. 47,994,"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "y y apertura europea. 47,994,"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "y y apertura europea. 47,994, esto fue en la apertura europea. Esta"
+        }
+      ]
+    },
+    {
+      "valor": "45000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "fue la liquidez que llegó al precio desde los 45,000"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "desde los 45,000"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "desde los 45,000 eh 47,577."
+        }
+      ]
+    },
+    {
+      "valor": "47577",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:06",
+          "contexto": "desde los 45,000 eh 47,577."
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "eh 47,577."
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "eh 47,577. Vale. Bueno, ahí se acaba el la"
+        }
+      ]
+    },
+    {
+      "valor": "40700",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:07",
+          "contexto": "diciembre. 3 de diciembre estaba en 40,700, el 5 de"
+        },
+        {
+          "minuto": "00:08",
+          "contexto": "3 de diciembre estaba en 40,700, el 5 de"
+        },
+        {
+          "minuto": "00:08",
+          "contexto": "3 de diciembre estaba en 40,700, el 5 de diciembre, etcétera. Vale, pues ahora"
+        }
+      ]
+    },
+    {
+      "valor": "58000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:08",
+          "contexto": "desploma, dice se desplomó desde desde hace tres días, desde los 58,000 y ya lo"
+        },
+        {
+          "minuto": "00:08",
+          "contexto": "hace tres días, desde los 58,000 y ya lo"
+        },
+        {
+          "minuto": "00:08",
+          "contexto": "hace tres días, desde los 58,000 y ya lo estamos otra vez ahí visitando. Vamos a"
+        }
+      ]
+    },
+    {
+      "valor": "30000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:09",
+          "contexto": "los mismos comentarios y cuando está a 20 o 30,000 dólares arriba es cuando"
+        },
+        {
+          "minuto": "00:09",
+          "contexto": "20 o 30,000 dólares arriba es cuando"
+        },
+        {
+          "minuto": "00:09",
+          "contexto": "20 o 30,000 dólares arriba es cuando dicen, ay."
+        }
+      ]
+    }
+  ],
+  "procedencia_niveles": "A (dicho por CreceTrader segun la transcripcion)",
+  "limitaciones": [
+    "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
+    "Los numeros provienen de la transcripcion; no contrastados con feed.",
+    "No se infirieron niveles: solo se transcribio lo dicho."
+  ]
+}
