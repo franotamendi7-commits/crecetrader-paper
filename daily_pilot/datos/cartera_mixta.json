@@ -253,7 +253,10 @@
       "FULL_geoms": {
        "configs": 618,
        "B": 120,
-       "nota": "null FULL en ejecución (background), confirmará SIN EDGE"
+       "best_real_R": 43.5,
+       "null_max_mediana_R": 27.5,
+       "P_max_null_ge_real": 0.2479,
+       "nota": "P=0.2479>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
       }
      },
      "wf_anidado": {
@@ -267,7 +270,7 @@
       "overlap_pct": 56,
       "conclusion": "56% solapado (sin problema)"
      },
-     "conclusion": "best_real CLEAN -2.4 << mediana(null-max) +12.7 y P=1.0 -> azar, sin edge (decisivo)",
+     "conclusion": "P(CLEAN)=0.8339 y P(FULL)=0.2479 (>0.05) -> azar, sin edge (oficial 300/120)",
      "informe": "investigacion/AUDITORIA_ETC_20261209.md"
     }
    }
