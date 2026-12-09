@@ -591,18 +591,57 @@
   },
   {
    "par": "DOTUSDT",
-   "estrategia": "bos",
-   "estado": "DESCARTADA · null circular 2026-12-07",
+   "estrategia": "linreg_rev240x2.5 6h (max-null best)",
+   "estado": "CERRADO · SIN EDGE (auditoría max-null 2026-12-09)",
    "por_mes": 2.9,
    "E_R": 0.032,
    "acierto_pct": 48.1,
    "dd_R": -21.0,
    "pf": 1.2,
-   "nota": "BOS 4h+1h: 289 ops, +9.25R, p=0.0476, WF +6.2→+3.0R.",
+   "nota": "Cierre por White Reality Check (max-null) sobre 36 detectores x 6 TF x geometría (CLEAN 206 / FULL 618 configs). best_real CLEAN +15.9 (linreg_rev240x2.5 6h, n=234) vs null-max CLEAN med +6.8 (p95 +53.6); P=0.2591 (CLEAN 300/120 oficial) -> SIN EDGE (P>0.05, no significativo). FULL geoms: best +35.3 vs null med +28.8 (p95 +117.4); P=0.4628 -> SIN EDGE (P>0.05). WF anidado del mejor POSITIVO: pooled n=153 E=+25.1 (folds 1-4) — pero el null CLEAN P=0.2591 y FULL P=0.4628 (ambos >0.05) -> SIN EDGE (el WF positivo no supera el umbral max-null). Los por_mes/E_R/pf son históricos (NO son la evidencia del cierre). Null circular previo: NO_APLICA (look-ahead).",
    "p_circular": 0.8571,
    "veredicto_circular": "RUIDO",
    "real_R_circular": 9.25,
-   "null_media_circular": 10.61
+   "null_media_circular": 10.61,
+   "veredicto": "SIN EDGE",
+   "auditoria": {
+    "max_null_20261209": {
+     "universos": {
+      "CLEAN_2_4_decisional": {
+       "configs": 206,
+       "B": 300,
+       "best_real_R": 15.9,
+       "cfg_mejor": "linreg_rev240x2.5 6h (0.02,0.04)",
+       "null_max_mediana_R": 6.8,
+       "null_max_p95_R": 53.6,
+       "P_max_null_ge_real": 0.2591,
+       "nota": "P=0.2591>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
+      },
+      "FULL_geoms": {
+       "configs": 618,
+       "B": 120,
+       "best_real_R": 35.3,
+       "null_max_mediana_R": 28.8,
+       "null_max_p95_R": 117.4,
+       "P_max_null_ge_real": 0.4628,
+       "nota": "P=0.4628>0.05 (oficial 300/120) -> SIN EDGE (no significativo)"
+      }
+     },
+     "wf_anidado": {
+      "folds": "1-4 (pooled n=153 E=+25.1)",
+      "pooled_n": 153,
+      "pooled_E": 25.1,
+      "conclusion": "positivo (n=153 E=+25.1) pero el null CLEAN P=0.2591 y FULL P=0.4628 (>0.05) -> no robusto"
+     },
+     "independencia": {
+      "tf_pair": "6h vs 4h",
+      "overlap_pct": 56,
+      "conclusion": "56% solapado (sin problema)"
+     },
+     "conclusion": "P(CLEAN)=0.2591 y P(FULL)=0.4628 (>0.05) -> azar, sin edge (oficial)",
+     "informe": "investigacion/AUDITORIA_DOT_20261209.md"
+    }
+   }
   },
   {
    "par": "USDBRL",
