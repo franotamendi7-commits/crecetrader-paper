@@ -2,62 +2,61 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "SIN VIDEO NUEVO",
-  "ultima_revision": "2026-12-10T03:14:53Z",
-  "deteccion_at": "2026-12-09T21:00:42.592727+00:00",
-  "analisis_at": "2026-12-09T13:00:17Z",
+  "estado": "VIDEO NUEVO ANALIZADO",
+  "ultima_revision": "2026-12-10T19:34:15Z",
+  "deteccion_at": "2026-12-10T13:05:44.092541+00:00",
+  "analisis_at": "2026-12-10T13:05:44Z",
   "video": {
-    "video_id": "M-zBWUFV2r4",
-    "titulo": "Bitcoin sube antes de la Fed: ¡Los precios que importan hoy!",
-    "url": "https://www.youtube.com/watch?v=M-zBWUFV2r4",
-    "publicado": "2026-12-09T10:00:35+00:00",
+    "video_id": "DYCX_9lW6P0",
+    "titulo": "La Fed sube tipos y Bitcoin corrige: los precios que importan hoy",
+    "url": "https://www.youtube.com/watch?v=DYCX_9lW6P0",
+    "publicado": "2026-12-10T10:14:57+00:00",
     "fuente": "RSS CreceTrader"
   },
   "situacion": {
-    "frase": "Último análisis real: M-zBWUFV2r4 · 619 cues · instrumentos ['BTC', 'ETH', 'XAUUSD', 'NQ']",
+    "frase": "Último análisis real: DYCX_9lW6P0 · 734 cues · instrumentos ['BTC', 'NQ', 'XAUUSD']",
     "instrumento": [
       "BTC",
-      "ETH",
-      "XAUUSD",
-      "NQ"
+      "NQ",
+      "XAUUSD"
     ],
     "temporalidad": "NO DISPONIBLE",
     "evidencia": {
-      "video_id": "M-zBWUFV2r4",
-      "analizado_at": "2026-12-09T13:00:17Z",
-      "sha256_transcript": "f688427c6db7353d1a5a432b6dd1e43ea9387c4a1d855889cc486fff7cca14eb"
+      "video_id": "DYCX_9lW6P0",
+      "analizado_at": "2026-12-10T13:05:44Z",
+      "sha256_transcript": "a6b8138e4363864c662d4fa31eca431ebaa86ed2abde5d83bdd12ff7f33530c0"
     },
     "limitaciones": [
       "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
       "Los numeros provienen de la transcripcion; no contrastados con feed.",
       "No se infirieron niveles: solo se transcribio lo dicho."
     ],
-    "fuente": "analisis/M-zBWUFV2r4_analisis.json"
+    "fuente": "analisis/DYCX_9lW6P0_analisis.json"
   },
   "escenarios": {
-    "video_id": "M-zBWUFV2r4",
+    "video_id": "DYCX_9lW6P0",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "macro": {
-    "video_id": "M-zBWUFV2r4",
+    "video_id": "DYCX_9lW6P0",
     "estado": "NO DETERMINADO",
     "motivo": "no corresponde al ultimo analisis; recalcular desde analisis/"
   },
   "ultimo_analizado": {
-    "video_id": "M-zBWUFV2r4",
-    "analizado_at": "2026-12-09T13:00:17Z",
-    "n_cues": 619,
-    "sha256_transcript": "f688427c6db7353d1a5a432b6dd1e43ea9387c4a1d855889cc486fff7cca14eb",
-    "archivo": "daily_pilot/analisis/M-zBWUFV2r4_analisis.json"
+    "video_id": "DYCX_9lW6P0",
+    "analizado_at": "2026-12-10T13:05:44Z",
+    "n_cues": 734,
+    "sha256_transcript": "a6b8138e4363864c662d4fa31eca431ebaa86ed2abde5d83bdd12ff7f33530c0",
+    "archivo": "daily_pilot/analisis/DYCX_9lW6P0_analisis.json"
   },
   "errores": [],
   "ultimo_analisis_completo": {
-    "video_id": "M-zBWUFV2r4",
-    "analizado_at": "2026-12-09T13:00:17Z",
-    "n_cues": 619,
-    "sha256_transcript": "f688427c6db7353d1a5a432b6dd1e43ea9387c4a1d855889cc486fff7cca14eb",
-    "archivo": "daily_pilot/analisis/M-zBWUFV2r4_analisis.json"
+    "video_id": "DYCX_9lW6P0",
+    "analizado_at": "2026-12-10T13:05:44Z",
+    "n_cues": 734,
+    "sha256_transcript": "a6b8138e4363864c662d4fa31eca431ebaa86ed2abde5d83bdd12ff7f33530c0",
+    "archivo": "daily_pilot/analisis/DYCX_9lW6P0_analisis.json"
   },
   "escenarios_estado": null,
   "n_cues": 1185,
