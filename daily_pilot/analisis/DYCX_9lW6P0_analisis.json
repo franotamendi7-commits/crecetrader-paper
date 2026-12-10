@@ -1,0 +1,356 @@
+{
+  "video_id": "DYCX_9lW6P0",
+  "analizado_at": "2026-12-10T13:05:44Z",
+  "metodo": "extraccion textual asistida sobre la transcripcion (sin vision)",
+  "n_cues": 734,
+  "sha256_transcript": "a6b8138e4363864c662d4fa31eca431ebaa86ed2abde5d83bdd12ff7f33530c0",
+  "transcript_path": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/DYCX_9lW6P0/DYCX_9lW6P0_transcript.json",
+  "instrumentos": {
+    "BTC": 30,
+    "NQ": 9,
+    "XAUUSD": 3
+  },
+  "temporalidades": {
+    "Weekly": 6,
+    "4H": 7,
+    "Daily": 3,
+    "Intradia": 3
+  },
+  "conceptos": {
+    "holders": {
+      "menciones": 12,
+      "primeros": [
+        "00:02",
+        "00:02",
+        "00:02",
+        "00:05",
+        "00:05",
+        "00:05"
+      ]
+    },
+    "estructura": {
+      "menciones": 1,
+      "primeros": [
+        "00:03"
+      ]
+    },
+    "tendencia": {
+      "menciones": 9,
+      "primeros": [
+        "00:02",
+        "00:02",
+        "00:02",
+        "00:04",
+        "00:04",
+        "00:04"
+      ]
+    },
+    "objetivo": {
+      "menciones": 9,
+      "primeros": [
+        "00:02",
+        "00:02",
+        "00:02",
+        "00:02",
+        "00:02",
+        "00:02"
+      ]
+    }
+  },
+  "niveles_explicitos_top": [
+    {
+      "valor": "51585",
+      "menciones": 12,
+      "ejemplos": [
+        {
+          "minuto": "00:01",
+          "contexto": "semanal, que todavía es alcanzable de los 51,585."
+        },
+        {
+          "minuto": "00:01",
+          "contexto": "los 51,585."
+        },
+        {
+          "minuto": "00:01",
+          "contexto": "los 51,585. Mira el día de proporción en en la"
+        }
+      ]
+    },
+    {
+      "valor": "44100",
+      "menciones": 12,
+      "ejemplos": [
+        {
+          "minuto": "00:02",
+          "contexto": "un cierre de sesión por debajo de los 44,100"
+        },
+        {
+          "minuto": "00:02",
+          "contexto": "44,100"
+        },
+        {
+          "minuto": "00:02",
+          "contexto": "44,100 podía proporcionar señal de compras a"
+        }
+      ]
+    },
+    {
+      "valor": "49041",
+      "menciones": 9,
+      "ejemplos": [
+        {
+          "minuto": "00:04",
+          "contexto": "precio estaba cerca de colocarse en zona de compra como 49,041"
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "de compra como 49,041"
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "de compra como 49,041 y ahora cuando bajemos a una hora, 30"
+        }
+      ]
+    },
+    {
+      "valor": "46385",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:02",
+          "contexto": "esta semana con el eje central en los 46,385"
+        },
+        {
+          "minuto": "00:02",
+          "contexto": "46,385"
+        },
+        {
+          "minuto": "00:02",
+          "contexto": "46,385 así comenzamos el pasado lunes."
+        }
+      ]
+    },
+    {
+      "valor": "51086",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:02",
+          "contexto": "[se aclara la garganta] de ayer esto se quedó a poco, 51,086."
+        },
+        {
+          "minuto": "00:02",
+          "contexto": "quedó a poco, 51,086."
+        },
+        {
+          "minuto": "00:02",
+          "contexto": "quedó a poco, 51,086. Y ahora fíjate, porque sabes que para"
+        }
+      ]
+    },
+    {
+      "valor": "51105",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:04",
+          "contexto": "un par de dólares, los 51,500, perdón, 51,105."
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "perdón, 51,105."
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "perdón, 51,105. Esto se nos quedó a 51,086,"
+        }
+      ]
+    },
+    {
+      "valor": "50000",
+      "menciones": 6,
+      "ejemplos": [
+        {
+          "minuto": "00:07",
+          "contexto": "ver si se mantiene. Ah, de hecho llegó al nivel psicológico de los 50,000"
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "al nivel psicológico de los 50,000"
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "al nivel psicológico de los 50,000 dólares, ha estado ayer ahí,"
+        }
+      ]
+    },
+    {
+      "valor": "41000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:03",
+          "contexto": "podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "41,000 40,000 dólares y los 50 51,000"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "41,000 40,000 dólares y los 50 51,000 dólares. Esa fase todavía sigue siendo"
+        }
+      ]
+    },
+    {
+      "valor": "40000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:03",
+          "contexto": "podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "41,000 40,000 dólares y los 50 51,000"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "41,000 40,000 dólares y los 50 51,000 dólares. Esa fase todavía sigue siendo"
+        }
+      ]
+    },
+    {
+      "valor": "51000",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:03",
+          "contexto": "podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "41,000 40,000 dólares y los 50 51,000"
+        },
+        {
+          "minuto": "00:03",
+          "contexto": "41,000 40,000 dólares y los 50 51,000 dólares. Esa fase todavía sigue siendo"
+        }
+      ]
+    },
+    {
+      "valor": "51500",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:04",
+          "contexto": "faltaron un par de dólares, los 51,500,"
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "un par de dólares, los 51,500,"
+        },
+        {
+          "minuto": "00:04",
+          "contexto": "un par de dólares, los 51,500, perdón, 51,105."
+        }
+      ]
+    },
+    {
+      "valor": "53170",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:05",
+          "contexto": "los 51,105 este segundo, para arriba tenemos los 53,170,"
+        },
+        {
+          "minuto": "00:05",
+          "contexto": "tenemos los 53,170,"
+        },
+        {
+          "minuto": "00:05",
+          "contexto": "tenemos los 53,170, ¿vale? Entonces, vamos a ver cómo cómo"
+        }
+      ]
+    },
+    {
+      "valor": "49575",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:05",
+          "contexto": "las compras justamente aquí en estos 49,575"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "49,575"
+        },
+        {
+          "minuto": "00:06",
+          "contexto": "49,575 y finalmente buscan apoyos"
+        }
+      ]
+    },
+    {
+      "valor": "42100",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:07",
+          "contexto": "bolsa de Chicago, mercado CME. Desde que encontró los 42,100 todas estas compras,"
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "encontró los 42,100 todas estas compras,"
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "encontró los 42,100 todas estas compras, bueno, estamos viendo como el precio"
+        }
+      ]
+    },
+    {
+      "valor": "53994",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:07",
+          "contexto": "bueno, estamos viendo como el precio está intentando subir a los 53,994."
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "está intentando subir a los 53,994."
+        },
+        {
+          "minuto": "00:07",
+          "contexto": "está intentando subir a los 53,994. Misma imagen que tenemos en el contado"
+        }
+      ]
+    },
+    {
+      "valor": "50430",
+      "menciones": 3,
+      "ejemplos": [
+        {
+          "minuto": "00:07",
+          "contexto": "lo consigue recuperar. El contexto. Bueno, pues como te decía ayer, 50,430"
+        },
+        {
+          "minuto": "00:08",
+          "contexto": "Bueno, pues como te decía ayer, 50,430"
+        },
+        {
+          "minuto": "00:08",
+          "contexto": "Bueno, pues como te decía ayer, 50,430 y consiguió tras cerrar en ese precio,"
+        }
+      ]
+    }
+  ],
+  "procedencia_niveles": "A (dicho por CreceTrader segun la transcripcion)",
+  "limitaciones": [
+    "Analisis TEXTUAL: sin verificacion visual de graficos (vision no autorizada).",
+    "Los numeros provienen de la transcripcion; no contrastados con feed.",
+    "No se infirieron niveles: solo se transcribio lo dicho."
+  ]
+}

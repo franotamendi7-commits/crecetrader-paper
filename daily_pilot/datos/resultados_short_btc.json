@@ -1,0 +1,14 @@
+{
+ "sym": "BTCUSDT",
+ "tf": "4h",
+ "rule": "short when close<EMA; exit reversal/horizon/stop/target",
+ "best_real": 0.07361251037039364,
+ "best_cfg": "(200, 32, 3, 6)",
+ "n_trades": 1068,
+ "null_med": 0.009394801561500559,
+ "null_p95": 0.02244672156387794,
+ "null_p99": 0.026438514763184474,
+ "P": 0.0,
+ "B": 300,
+ "verdict": "EDGE"
+}
