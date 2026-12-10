@@ -54,7 +54,7 @@ def klines_page(par, tf, start_ms, limit=1000, timeout=30):
 def descargar(par, tf):
     ms = TF_MS[tf]
     # empezar desde el origen: 2017-01-01
-    start = 1704067200000  # 2024-01-01 (rapido para scalping)
+    start = 1483228800000  # 2017-01-01 (origen, historia completa)
     out = []
     seen = set()
     while True:
