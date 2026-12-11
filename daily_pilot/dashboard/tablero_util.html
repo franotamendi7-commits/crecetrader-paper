@@ -1,0 +1,67 @@
+<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>tablero útil · v2 nuevo 10-12-2026</title><style>
+:root{--bg:#0d1117;--card:#161b22;--border:#2a313c;--fg:#e6edf3;--muted:#8b949e;--ok:#2ecc71;--bad:#e5484d;--warn:#e0aa4c;--accent:#5aa9ff;--radius:12px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 18px 40px}header{margin-bottom:16px}
+h1{font-size:22px;margin:0 0 2px}.sub{color:var(--muted);font-size:13px}
+.pill{display:inline-block;background:#1b2733;color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:3px 10px;font-size:11px;font-weight:600;margin-left:8px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin:14px 0}
+.card h2{font-size:15px;margin:0 0 10px;color:var(--fg)} .card h2 .n{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:7px 9px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+tr:last-child td{border-bottom:0} .simyes{color:var(--ok);font-weight:700} .simno{color:var(--bad);font-weight:700}
+.big{font-size:26px;font-weight:700}.muted{color:var(--muted);font-size:13px}.small{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:8px 0}
+.kv{background:#131a22;border:1px solid var(--border);border-radius:10px;padding:10px 12px}.kv .l{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+.kv .v{font-size:19px;font-weight:700;margin-top:2px} .kv .v.pos{color:var(--ok)} .kv .v.neg{color:var(--bad)}
+.note{background:#1a2230;border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--fg);margin-top:10px}
+footer{color:var(--muted);font-size:12px;margin-top:22px;border-top:1px solid var(--border);padding-top:12px}
+.banner{background:#1b2733;border:1px solid var(--accent);color:var(--accent);border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px;margin:0 0 16px}
+</style></head><body>
+<div class="banner">✓ TABLERO NUEVO · 10/12/2026 · v2 — solo lo útil (antes había un dashboard viejo de cues/claims)</div>
+<div class="wrap">
+<header><h1>YouTubeTradingAgent · tablero útil<span class="pill">PAPER_ONLY</span></h1>
+<div class="sub">Qué sirve y qué no — 2026-12-10. Hecho para no llenar de ruido.</div></header>
+
+<div class="card"><h2><span class="n">1 ·</span> Qué sirve / qué no</h2>
+<table><tr><th>Quién / qué</th><th>Resultado</th><th>¿Sirve?</th></tr>
+<tr><td>Carry funding (long/short k=5)</td><td><b>EDGE</b> — 4/4 folds, null P=0</td><td class="simyes">SÍ — la única</td></tr>
+<tr><td>Momentum 12-1 / sweeps (entrada)</td><td>SIN EDGE — 11/11 pares, 0/12 sweeps</td><td class="simno">No</td></tr>
+<tr><td>Cues / claims de videos (137.695 / 24.911)</td><td>SIN EDGE para trading</td><td class="simno">No (no son señales)</td></tr>
+<tr><td>Momentum transversal long-only</td><td>SIN EDGE</td><td class="simno">No</td></tr>
+</table>
+<div class="note">El único edge es el carry de funding — y es <b>modesto</b>. Todo lo demás (señales de entrada y los cues/claims de los videos) no tuvieron edge: no se sigue tirando en esa dirección.</div>
+</div>
+
+<div class="card"><h2><span class="n">2 ·</span> Carry funding — la única con edge (paper)</h2>
+<div class="grid">
+<div class="kv"><div class="l">Capital → final</div><div class="v">500 → 535.83</div></div>
+<div class="kv"><div class="l">Retorno total</div><div class="v pos">+7.2%</div></div>
+<div class="kv"><div class="l">Funding acum.</div><div class="v pos">+157</div></div>
+<div class="kv"><div class="l">Neto (long+short+fund-cost)</div><div class="v">+36</div></div>
+</div>
+<div class="small" style="margin-top:8px">Long precio +729 · Short precio −840 · costos 10. El <b>short</b> es el que pesa: en bull pierde (−764/−229/−308), en bear gana (+182/+279). El neto de cada año = cuánto ganó el long vs perdió el short + funding chico.</div>
+<div class="small" style="margin-top:8px"><b>Honesto:</b> modesta y el precio domina (años buenos y malos). Para dinero real hace falta API keys + cuenta con short + tu autorización (hoy todo paper).</div>
+<table style="margin-top:10px"><tr><th>Año</th><th>Mercado</th><th>Neto</th></tr>
+<tr><td>2021</td><td>BULL (+60% BTC)</td><td class="neg">−132</td></tr>
+<tr><td>2022</td><td>BEAR (−64%)</td><td class="pos">+29</td></tr>
+<tr><td>2023</td><td>BULL (+156%)</td><td class="pos">+220</td></tr>
+<tr><td>2024</td><td>BULL (+121%)</td><td class="neg">−63</td></tr>
+<tr><td>2025</td><td>BEAR (−6%)</td><td class="pos">+168</td></tr>
+<tr><td>2026</td><td>BEAR (−46%)</td><td class="neg">−186</td></tr>
+</table></div>
+
+<div class="card"><h2><span class="n">3 ·</span> Agente de videos (diario) — operativo</h2>
+<div class="grid">
+<div class="kv"><div class="l">Videos</div><div class="v">125</div></div>
+<div class="kv"><div class="l">Cues</div><div class="v">137.695</div></div>
+<div class="kv"><div class="l">Claims</div><div class="v">24.911</div></div>
+<div class="kv"><div class="l">Escenarios manuales</div><div class="v">8</div></div>
+<div class="kv"><div class="l">Source files</div><div class="v">252</div></div>
+</div>
+<div class="note">Último procesado: <b>hoy 2026-12-10 13:05</b> (el agente trabaja diario).<br>
+<b>Ojo:</b> los cues/claims NO generan edge de trading — no se usan como señales. Esto es el <b>procesamiento</b> del agente, no señales de trade. Por eso el dash no los muestra como oportunidades.</div>
+</div>
+
+<footer>Fuentes: store.db (E1 canónico) + datos de funding. PAPER_ONLY; nada commiteado/pusheado. Tablero nuevo (no modifica el dashboard anterior).</footer>
+</div>
+</body></html>

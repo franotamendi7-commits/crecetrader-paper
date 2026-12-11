@@ -1,75 +1,75 @@
 {
   "estado": "ok",
   "fuente": "analisis/resumen_video.json",
-  "video_id": "DYCX_9lW6P0",
-  "titulo": "La Fed sube tipos y Bitcoin corrige: los precios que importan hoy",
-  "publicado": "2026-12-10T00:00:00+00:00",
+  "video_id": "lpU4NStKCjw",
+  "titulo": "Bitcoin: por qué importan los 44.100 y cómo prepararte para 2027",
+  "publicado": "2026-12-11T00:00:00+00:00",
   "niveles": [
-    {
-      "precio": 51585,
-      "tipo": "nivel clave",
-      "menciones": 12,
-      "detalle": "12 menciones. 'semanal, que todavía es alcanzable de los 51,585.'"
-    },
     {
       "precio": 44100,
       "tipo": "nivel clave",
-      "menciones": 12,
-      "detalle": "12 menciones. 'un cierre de sesión por debajo de los 44,100'"
-    },
-    {
-      "precio": 49041,
-      "tipo": "nivel clave",
-      "menciones": 9,
-      "detalle": "9 menciones. 'precio estaba cerca de colocarse en zona de compra como 49,041'"
+      "menciones": 18,
+      "detalle": "18 menciones. 'el escenario igual que el escenario de que empezaran a comprar en 44,100.'"
     },
     {
       "precio": 46385,
-      "tipo": "referencia",
-      "menciones": 6,
-      "detalle": "6 menciones. 'esta semana con el eje central en los 46,385'"
-    },
-    {
-      "precio": 51086,
-      "tipo": "referencia",
-      "menciones": 6,
-      "detalle": "6 menciones. '[se aclara la garganta] de ayer esto se quedó a poco, 51,086.'"
-    },
-    {
-      "precio": 51105,
-      "tipo": "referencia",
-      "menciones": 6,
-      "detalle": "6 menciones. 'un par de dólares, los 51,500, perdón, 51,105.'"
-    },
-    {
-      "precio": 50000,
-      "tipo": "referencia",
-      "menciones": 6,
-      "detalle": "6 menciones. 'ver si se mantiene. Ah, de hecho llegó al nivel psicológico de los 50,000'"
-    },
-    {
-      "precio": 41000,
-      "tipo": "nivel menor",
-      "menciones": 3,
-      "detalle": "3 menciones. 'podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000'"
+      "tipo": "nivel clave",
+      "menciones": 9,
+      "detalle": "9 menciones. 'que ha regresado al eje central, como te decía, para esta semana, los 46,385.'"
     },
     {
       "precio": 40000,
-      "tipo": "nivel menor",
-      "menciones": 3,
-      "detalle": "3 menciones. 'podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000'"
+      "tipo": "referencia",
+      "menciones": 6,
+      "detalle": "6 menciones. 'imagen, pueda perder la zona de los 40.000, los 50.000 han salido rechazados'"
     },
     {
-      "precio": 51000,
+      "precio": 46891,
+      "tipo": "referencia",
+      "menciones": 6,
+      "detalle": "6 menciones. 'semana, 46,385, el de la jornada de hoy, 46,891.'"
+    },
+    {
+      "precio": 6902,
+      "tipo": "referencia",
+      "menciones": 6,
+      "detalle": "6 menciones. 'invertido en algún ETF, este año, fíjate, empezó en 6,902 puntos y no, o'"
+    },
+    {
+      "precio": 14000,
       "tipo": "nivel menor",
       "menciones": 3,
-      "detalle": "3 menciones. 'podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000'"
+      "detalle": "3 menciones. 'Aquí estamos empezando en 2022 cuando el precio subió de los 14.000.'"
+    },
+    {
+      "precio": 109700,
+      "tipo": "nivel menor",
+      "menciones": 3,
+      "detalle": "3 menciones. 'Incluso algo menos y los máximos que consiguió el pasado año de los 109.700,'"
+    },
+    {
+      "precio": 124000,
+      "tipo": "nivel menor",
+      "menciones": 3,
+      "detalle": "3 menciones. 'consiguió el pasado año de los 109.700, bueno, 124.000, 125.000 dólares, pero'"
+    },
+    {
+      "precio": 125000,
+      "tipo": "nivel menor",
+      "menciones": 3,
+      "detalle": "3 menciones. 'consiguió el pasado año de los 109.700, bueno, 124.000, 125.000 dólares, pero'"
+    },
+    {
+      "precio": 66000,
+      "tipo": "nivel menor",
+      "menciones": 3,
+      "detalle": "3 menciones. 'en 2021 estábamos sobre esta misma zona de precios, entre los 66.000 y los 40.'"
     }
   ],
   "n_niveles": 10,
-  "referencia": 51585,
-  "arriba": 0,
-  "abajo": 9,
+  "referencia": 44100,
+  "arriba": 6,
+  "abajo": 3,
   "papel_only": true,
   "nota": "Lectura del video; no es predicción.",
   "fallback": {
@@ -80,15 +80,15 @@
   "escenarios": [
     {
       "nombre": "Rango / consenso del video",
-      "detalle": "Zona entre 40,000 y 51,585 segun los niveles mencionados."
+      "detalle": "Zona entre 6,902 y 125,000 segun los niveles mencionados."
     },
     {
       "nombre": "Ruptura hacia arriba",
-      "detalle": "Superar 51,585 cambia el contexto."
+      "detalle": "Superar 125,000 cambia el contexto."
     },
     {
       "nombre": "Ruptura hacia abajo",
-      "detalle": "Ceder 40,000 abre referencia bajista."
+      "detalle": "Ceder 6,902 abre referencia bajista."
     }
   ],
   "propuesta": {

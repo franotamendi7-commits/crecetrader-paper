@@ -1,71 +1,71 @@
 {
-  "video_id": "DYCX_9lW6P0",
-  "titulo": "La Fed sube tipos y Bitcoin corrige: los precios que importan hoy",
-  "url": "https://www.youtube.com/watch?v=DYCX_9lW6P0",
-  "publicado": "2026-12-10T00:00:00+00:00",
-  "duracion_min": 14.4,
-  "fuente": "transcript real (734 cues) + analisis DYCX_9lW6P0_analisis.json (textual, sin vision)",
-  "sesgo": "Referencia textual. Niveles citados: 40,000 - 51,585. Lectura del texto, no prediccion. PAPER_ONLY.",
-  "tesis": "CreceTrader analiza el mercado. Instrumentos: BTC 30, NQ 9, XAUUSD 3. Timeframes: 4H 7, Weekly 6, Daily 3, Intradia 3. Conceptos: holders (12), tendencia (9), objetivo (9), estructura (1). Niveles mas citados: 51,585 (12), 44,100 (12), 49,041 (9), 46,385 (6), 51,086 (6).",
+  "video_id": "lpU4NStKCjw",
+  "titulo": "Bitcoin: por qué importan los 44.100 y cómo prepararte para 2027",
+  "url": "https://www.youtube.com/watch?v=lpU4NStKCjw",
+  "publicado": "2026-12-11T00:00:00+00:00",
+  "duracion_min": 15.5,
+  "fuente": "transcript real (782 cues) + analisis lpU4NStKCjw_analisis.json (textual, sin vision)",
+  "sesgo": "Referencia textual. Niveles citados: 6,902 - 125,000. Lectura del texto, no prediccion. PAPER_ONLY.",
+  "tesis": "CreceTrader analiza el mercado. Instrumentos: BTC 30, XAUUSD 9, NQ 9, ETH 3. Timeframes: Intradia 19, Daily 12, Weekly 12, 4H 4. Conceptos: liquidez (17), rango (13), entrada (9), holders (6), stop (6). Niveles mas citados: 44,100 (18), 46,385 (9), 40,000 (6), 46,891 (6), 6,902 (6).",
   "niveles": [
-    {
-      "precio": 51585,
-      "tipo": "nivel clave",
-      "detalle": "12 menciones. 'semanal, que todavía es alcanzable de los 51,585.'",
-      "menciones": 12
-    },
     {
       "precio": 44100,
       "tipo": "nivel clave",
-      "detalle": "12 menciones. 'un cierre de sesión por debajo de los 44,100'",
-      "menciones": 12
-    },
-    {
-      "precio": 49041,
-      "tipo": "nivel clave",
-      "detalle": "9 menciones. 'precio estaba cerca de colocarse en zona de compra como 49,041'",
-      "menciones": 9
+      "detalle": "18 menciones. 'el escenario igual que el escenario de que empezaran a comprar en 44,100.'",
+      "menciones": 18
     },
     {
       "precio": 46385,
-      "tipo": "referencia",
-      "detalle": "6 menciones. 'esta semana con el eje central en los 46,385'",
-      "menciones": 6
-    },
-    {
-      "precio": 51086,
-      "tipo": "referencia",
-      "detalle": "6 menciones. '[se aclara la garganta] de ayer esto se quedó a poco, 51,086.'",
-      "menciones": 6
-    },
-    {
-      "precio": 51105,
-      "tipo": "referencia",
-      "detalle": "6 menciones. 'un par de dólares, los 51,500, perdón, 51,105.'",
-      "menciones": 6
-    },
-    {
-      "precio": 50000,
-      "tipo": "referencia",
-      "detalle": "6 menciones. 'ver si se mantiene. Ah, de hecho llegó al nivel psicológico de los 50,000'",
-      "menciones": 6
-    },
-    {
-      "precio": 41000,
-      "tipo": "nivel menor",
-      "detalle": "3 menciones. 'podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000'",
-      "menciones": 3
+      "tipo": "nivel clave",
+      "detalle": "9 menciones. 'que ha regresado al eje central, como te decía, para esta semana, los 46,385.'",
+      "menciones": 9
     },
     {
       "precio": 40000,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'imagen, pueda perder la zona de los 40.000, los 50.000 han salido rechazados'",
+      "menciones": 6
+    },
+    {
+      "precio": 46891,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'semana, 46,385, el de la jornada de hoy, 46,891.'",
+      "menciones": 6
+    },
+    {
+      "precio": 6902,
+      "tipo": "referencia",
+      "detalle": "6 menciones. 'invertido en algún ETF, este año, fíjate, empezó en 6,902 puntos y no, o'",
+      "menciones": 6
+    },
+    {
+      "precio": 14000,
       "tipo": "nivel menor",
-      "detalle": "3 menciones. 'podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000'",
+      "detalle": "3 menciones. 'Aquí estamos empezando en 2022 cuando el precio subió de los 14.000.'",
       "menciones": 3
     },
     {
-      "precio": 51000,
+      "precio": 109700,
       "tipo": "nivel menor",
-      "detalle": "3 menciones. 'podemos dar esta pequeña fase entre los 41,000 40,000 dólares y los 50 51,000'",
+      "detalle": "3 menciones. 'Incluso algo menos y los máximos que consiguió el pasado año de los 109.700,'",
+      "menciones": 3
+    },
+    {
+      "precio": 124000,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'consiguió el pasado año de los 109.700, bueno, 124.000, 125.000 dólares, pero'",
+      "menciones": 3
+    },
+    {
+      "precio": 125000,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'consiguió el pasado año de los 109.700, bueno, 124.000, 125.000 dólares, pero'",
+      "menciones": 3
+    },
+    {
+      "precio": 66000,
+      "tipo": "nivel menor",
+      "detalle": "3 menciones. 'en 2021 estábamos sobre esta misma zona de precios, entre los 66.000 y los 40.'",
       "menciones": 3
     }
   ],
@@ -73,31 +73,31 @@
     {
       "nombre": "Rango / consenso del video",
       "probabilidad": "referencia",
-      "detalle": "Zona entre 40,000 y 51,585 segun los niveles mencionados."
+      "detalle": "Zona entre 6,902 y 125,000 segun los niveles mencionados."
     },
     {
       "nombre": "Ruptura hacia arriba",
       "probabilidad": "vigilada",
-      "detalle": "Superar 51,585 cambia el contexto."
+      "detalle": "Superar 125,000 cambia el contexto."
     },
     {
       "nombre": "Ruptura hacia abajo",
       "probabilidad": "riesgo",
-      "detalle": "Ceder 40,000 abre referencia bajista."
+      "detalle": "Ceder 6,902 abre referencia bajista."
     }
   ],
   "macro": [
-    "Instrumentos: BTC 30, NQ 9, XAUUSD 3.",
-    "Timeframes: 4H 7, Weekly 6, Daily 3, Intradia 3.",
-    "Conceptos: holders (12), tendencia (9), objetivo (9), estructura (1)."
+    "Instrumentos: BTC 30, XAUUSD 9, NQ 9, ETH 3.",
+    "Timeframes: Intradia 19, Daily 12, Weekly 12, 4H 4.",
+    "Conceptos: liquidez (17), rango (13), entrada (9), holders (6), stop (6)."
   ],
   "frases_clave": [
-    "semanal, que todavía es alcanzable de los 51,585.",
-    "un cierre de sesión por debajo de los 44,100",
-    "precio estaba cerca de colocarse en zona de compra como 49,041"
+    "el escenario igual que el escenario de que empezaran a comprar en 44,100.",
+    "que ha regresado al eje central, como te decía, para esta semana, los 46,385.",
+    "imagen, pueda perder la zona de los 40.000, los 50.000 han salido rechazados"
   ],
   "conexion_estrategia": "Referencia del video (textual). No cambia la cartera automaticamente. PAPER_ONLY.",
   "veredicto": "Referencia del video - no es senal operativa automatizada. PAPER_ONLY.",
-  "analizado_at": "2026-12-10T21:00:31.746604+00:00",
+  "analizado_at": "2026-12-11T13:15:39.557663+00:00",
   "procedencia": "extraccion textual de la transcripcion (sin vision)"
 }

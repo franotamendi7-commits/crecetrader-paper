@@ -2,9 +2,9 @@
   "schema": "ytra_estado_v1",
   "paper_only": true,
   "aviso": "PAPER ONLY · no ejecuta órdenes",
-  "estado": "VIDEO NUEVO ANALIZADO",
-  "ultima_revision": "2026-12-10T19:34:15Z",
-  "deteccion_at": "2026-12-10T13:05:44.092541+00:00",
+  "estado": "SIN VIDEO NUEVO",
+  "ultima_revision": "2026-12-11T03:34:22Z",
+  "deteccion_at": "2026-12-10T21:00:30.491988+00:00",
   "analisis_at": "2026-12-10T13:05:44Z",
   "video": {
     "video_id": "DYCX_9lW6P0",

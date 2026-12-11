@@ -1227,6 +1227,16 @@
    "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/DYCX_9lW6P0/DYCX_9lW6P0_transcript.json",
    "estado": "transcrito",
    "fuente": "importacion_diaria"
+  },
+  "lpU4NStKCjw": {
+   "video_id": "lpU4NStKCjw",
+   "title": "Bitcoin: por qué importan los 44.100 y cómo prepararte para 2027",
+   "published": "",
+   "url": "https://www.youtube.com/watch?v=lpU4NStKCjw",
+   "detectado": "2026-12-11T13:15:38.322170+00:00",
+   "transcript": "/Users/franciscootamendi/YouTubeTradingAgent/data_hist/lpU4NStKCjw/lpU4NStKCjw_transcript.json",
+   "estado": "transcrito",
+   "fuente": "importacion_diaria"
   }
  }
 }
